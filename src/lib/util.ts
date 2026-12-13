@@ -3,3 +3,9 @@ export const scholar = (title: string) => 'https://scholar.google.com/scholar?q=
 export const url = (p: string) => import.meta.env.BASE_URL.replace(/\/$/, '') + p;
 /** 필터용 먹이 분류 */
 export const dietKey = (diet: string) => (/^육식/.test(diet) ? '육식' : /^초식/.test(diet) ? '초식' : /^잡식/.test(diet) ? '잡식' : '기타');
+/** 67 → "약 6700만 년 전", 508 → "약 5억 800만 년 전", 0 → "지금" */
+export const fmtAge = (ma: number) => {
+  if (ma === 0) return '지금';
+  const eok = Math.floor(ma / 100), man = (ma % 100) * 100;
+  return `약 ${eok ? `${eok}억${man ? ' ' : ''}` : ''}${man ? `${man}만` : ''} 년 전`;
+};

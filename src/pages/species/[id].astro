@@ -55,7 +55,7 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
     {d.sites.length > 0 && (
       <section>
         <h4>발견 지역</h4>
-        <div class="mapbox"><WorldMap entries={[d]} numbered /></div>
+        <WorldMap entries={[d]} numbered />
         <ol class="sites">{d.sites.map((s) => <li>{s.name}</li>)}</ol>
       </section>
     )}

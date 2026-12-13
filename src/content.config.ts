@@ -14,6 +14,8 @@ const species = defineCollection({
     mean: z.string(),
     era: z.enum(['edi', 'cam', 'ord', 'sil', 'dev', 'car', 'per', 'tri', 'jur', 'cre', 'pal', 'neo', 'qua']),
     ma: z.string(),
+    /** 옛 지도 복원 시점(Ma, 정수). ma 범위의 대표값. 0이면 현재 지형 */
+    age: z.number().int().min(0).max(1000),
     grp: z.string(),
     diet: z.string(),
     /** 미터. 0이면 크기 정보 없음(사건 항목) */
