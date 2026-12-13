@@ -1,18 +1,113 @@
 ---
 import { W, H, LAND, SPHERE, GRAT, project } from '../lib/map';
 import { ERA } from '../data/eras';
-import { url } from '../lib/util';
+import { url, fmtAge } from '../lib/util';
 interface Site { name: string; lon: number; lat: number }
-interface Entry { id: string; ko: string; era: string; sites: Site[] }
+interface Entry { id: string; ko: string; era: string; age: number; sites: Site[] }
 interface Props { entries: Entry[]; numbered?: boolean }
 const { entries, numbered = false } = Astro.props;
 let n = 0;
+const withSites = entries.filter((e) => e.sites.length);
+/** 옛 지도는 복원 시점(age)마다 한 장. 여러 종이 같은 시점을 나눠 씁니다. */
+const ages = [...new Set(withSites.map((e) => e.age))].sort((a, b) => b - a);
+const label = (age: number) => `${fmtAge(age)} · ${withSites.filter((e) => e.age === age).map((e) => e.ko).join(', ')}`;
+const meta = Object.fromEntries(withSites.map((e) => [e.id, { ko: e.ko, c: ERA[e.era].c, href: url(`/species/${e.id}/`) }]));
+const first = ages.includes(67) ? 67 : ages[0];
 ---
-<svg class="wmap" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="현재 세계지도 위 화석 발견 지역">
-  <path d={SPHERE} class="sea" /><path d={GRAT} class="grat" /><path d={LAND} class="land" />
-  {entries.flatMap((e) => e.sites.map((s) => {
-    const [x, y] = project(s.lon, s.lat);
-    if (numbered) { n++; return <g><circle cx={x} cy={y} r="15" fill="var(--acc)" stroke="#fff" stroke-width="3" /><text x={x} y={y + 7} text-anchor="middle" class="mn">{n}</text></g>; }
-    return <a href={url(`/species/${e.id}/`)} class="dot" data-id={e.id}><circle cx={x} cy={y} r="9" fill={ERA[e.era].c} stroke="#1d1612" stroke-width="2" /><title>{e.ko} · {s.name}</title></a>;
-  }))}
-</svg>
+<div class="wmapw" data-wmap data-base={url('/paleogeo/')} data-numbered={numbered ? '1' : undefined} data-meta={JSON.stringify(meta)}>
+  {ages.length > 0 && (
+    <div class="mtog">
+      <div class="seg" role="group" aria-label="지도 종류">
+        <button type="button" data-mode="now" aria-pressed="true">지금 지도</button>
+        <button type="button" data-mode="then" aria-pressed="false">그 시대 지도</button>
+      </div>
+      {ages.length > 1
+        ? <select data-age aria-label="복원할 시기" hidden>{ages.map((a) => <option value={a} selected={a === first}>{label(a)}</option>)}</select>
+        : <input type="hidden" data-age value={ages[0]} />}
+    </div>
+  )}
+  <div class="mapbox">
+  <svg class="wmap" data-layer="now" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="현재 세계지도 위 화석 발견 지역">
+    <path d={SPHERE} class="sea" /><path d={GRAT} class="grat" /><path d={LAND} class="land" />
+    {entries.flatMap((e) => e.sites.map((s) => {
+      const [x, y] = project(s.lon, s.lat);
+      if (numbered) { n++; return <g><circle cx={x} cy={y} r="15" fill="var(--acc)" stroke="#fff" stroke-width="3" /><text x={x} y={y + 7} text-anchor="middle" class="mn">{n}</text></g>; }
+      return <a href={url(`/species/${e.id}/`)} class="dot" data-id={e.id}><circle cx={x} cy={y} r="9" fill={ERA[e.era].c} stroke="#1d1612" stroke-width="2" /><title>{e.ko} · {s.name}</title></a>;
+    }))}
+  </svg>
+  <svg class="wmap" data-layer="then" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="그 시대 대륙 위치에 복원한 화석 발견 지역" hidden>
+    <path d={SPHERE} class="sea" /><path d={GRAT} class="grat" /><path class="land" data-land /><g data-dots></g>
+  </svg>
+  </div>
+  <p class="mnote" data-note hidden></p>
+</div>
+
+<script>
+  import { fmtAge } from '../lib/util';
+  type Dot = { id: string; name: string; xy: [number, number] | null };
+  type PaleoMap = { age: number; land: string; dots: Dot[] };
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = <K extends keyof SVGElementTagNameMap>(tag: K, attrs: Record<string, string | number>) => {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, String(v));
+    return e;
+  };
+  const cache = new Map<string, Promise<PaleoMap>>();
+
+  document.querySelectorAll<HTMLElement>('[data-wmap]').forEach((box) => {
+    const now = box.querySelector<SVGSVGElement>('[data-layer="now"]')!;
+    const then = box.querySelector<SVGSVGElement>('[data-layer="then"]')!;
+    const land = then.querySelector<SVGPathElement>('[data-land]')!;
+    const dots = then.querySelector<SVGGElement>('[data-dots]')!;
+    const note = box.querySelector<HTMLElement>('[data-note]')!;
+    const ageEl = box.querySelector<HTMLSelectElement | HTMLInputElement>('[data-age]');
+    const btns = box.querySelectorAll<HTMLButtonElement>('[data-mode]');
+    const numbered = box.dataset.numbered === '1';
+    const meta = JSON.parse(box.dataset.meta!) as Record<string, { ko: string; c: string; href: string }>;
+    if (!ageEl) return;
+
+    const draw = async () => {
+      const age = ageEl.value;
+      if (!cache.has(age)) cache.set(age, fetch(`${box.dataset.base}${age}.json`).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }));
+      note.hidden = false;
+      note.textContent = '옛 지도를 불러오는 중이에요…';
+      let m: PaleoMap;
+      try { m = await cache.get(age)!; } catch { cache.delete(age); note.textContent = '옛 지도를 불러오지 못했어요. 잠시 뒤 다시 눌러 보세요.'; return; }
+      if (ageEl.value !== age) return;
+      land.setAttribute('d', m.land);
+      dots.replaceChildren();
+      const missing: string[] = [];
+      let k = 0;
+      m.dots.forEach((d) => {
+        if (!meta[d.id]) return;
+        k++;
+        if (!d.xy) { missing.push(`${meta[d.id].ko} · ${d.name}`); return; }
+        const [x, y] = d.xy;
+        if (numbered) {
+          const g = el('g', {});
+          g.append(el('circle', { cx: x, cy: y, r: 15, fill: 'var(--acc)', stroke: '#fff', 'stroke-width': 3 }));
+          const t = el('text', { x, y: y + 7, 'text-anchor': 'middle', class: 'mn' }); t.textContent = String(k);
+          g.append(t); dots.append(g);
+        } else {
+          const a = el('a', { href: meta[d.id].href, class: 'dot', 'data-id': d.id });
+          a.append(el('circle', { cx: x, cy: y, r: 9, fill: meta[d.id].c, stroke: '#1d1612', 'stroke-width': 2 }));
+          const t = el('title', {}); t.textContent = `${meta[d.id].ko} · ${d.name}`;
+          a.append(t); dots.append(a);
+        }
+      });
+      const when = m.age === 0 ? '지금과 거의 같은 시기의' : `${fmtAge(m.age)}의`;
+      note.textContent = `${when} 대륙 위치예요. Merdith 외(2021) 판 운동 모델을 GPlates로 계산했어요. 해안선은 오늘날 해안선을 판과 함께 옮긴 것이라, 그때 바닷물이 덮었던 낮은 땅은 나타나지 않아요.`
+        + (missing.length ? ` 이 모델에 그 시기 위치가 없는 산지는 빼고 그렸어요: ${missing.join(', ')}.` : '');
+    };
+
+    const set = (mode: string) => {
+      btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+      now.toggleAttribute('hidden', mode !== 'now');
+      then.toggleAttribute('hidden', mode !== 'then');
+      if (ageEl instanceof HTMLSelectElement) ageEl.hidden = mode !== 'then';
+      if (mode === 'then') draw(); else note.hidden = true;
+    };
+    btns.forEach((b) => b.addEventListener('click', () => set(b.dataset.mode!)));
+    ageEl.addEventListener('change', draw);
+  });
+</script>

@@ -19,7 +19,9 @@ npm run preview  # 빌드 결과 미리보기
 | `src/content/papers/*.json` | 논문 하나당 파일 하나 (`제1저자-연도`). 저자, 연도, 제목, 학술지, 핵심 발견, 관련 항목 |
 | `src/content.config.ts` | 두 컬렉션의 스키마. 빌드 때 데이터 형식을 검사 |
 | `src/data/` | 지질 시대(ICS), 계통수, 용어 사전, 실루엣과 부위 영역 |
-| `src/lib/map.ts` | Natural Earth 해안선으로 빌드 때 세계지도 SVG 계산 |
+| `src/lib/map.ts` | Natural Earth 해안선으로 빌드 때 세계지도 SVG 계산, 옛 해안선도 같은 도법으로 변환 |
+| `src/data/paleogeo/` | 종별 시점(`age`)의 옛 해안선(`coast-<Ma>.json`)과 복원한 산지 좌표(`sites.json`). `npm run paleogeo`로 생성 |
+| `src/pages/paleogeo/[age].json.ts` | 옛 지도 한 장(해안선 경로+산지 점)을 정적 JSON으로 내보냄. "그 시대 지도"를 켤 때만 받아 옴 |
 | `src/pages/index.astro` | 홈: 시대 띠, 도감(시대별/계통별/전체), 발견 지도, 용어 |
 | `src/pages/species/[id].astro` | 항목별 페이지 (`/species/trex/` 등) |
 | `src/pages/papers.astro` | 논문 서재 |
@@ -30,7 +32,8 @@ npm run preview  # 빌드 결과 미리보기
 1. 근거 논문마다 `src/content/papers/<저자-연도>.json`을 만듭니다.
 2. `src/content/species/<id>.json`을 만들고 `papers`에 논문 키를 적습니다. 기존 파일을 복사해서 고치면 편해요.
 3. 계통수에 새 가지가 필요하면 `src/data/tree.ts`에 추가하고, 항목의 `clade` 배열 마지막 값을 그 가지 키로 둡니다.
-4. `npm run build`가 스키마 오류 없이 끝나는지 확인합니다.
+4. `age`(옛 지도 시점, Ma 정수)를 정하고 `npm run paleogeo`로 옛 해안선과 산지 좌표를 받습니다(인터넷 필요, 결과 파일을 함께 커밋).
+5. `npm run build`가 스키마 오류 없이 끝나는지 확인합니다.
 
 ## 배포
 
@@ -43,3 +46,4 @@ npm run preview  # 빌드 결과 미리보기
 - 연대는 ICS 국제 연대층서표의 어림값, 크기와 표본 수는 공개 연구 기반 어림값입니다.
 - 실루엣과 부위 그림은 단순화한 그림이며 복원도가 아닙니다.
 - 지도 해안선: Natural Earth (퍼블릭 도메인), `world-atlas` 패키지.
+- 옛 지도: Merdith, A. S. et al. (2021) Extending full-plate tectonic models into deep time, *Earth-Science Reviews* 214:103477 의 판 모델(MERDITH2021)을 [GPlates Web Service](https://gws.gplates.org)(EarthByte)로 계산했습니다. 해안선은 현재 해안선을 판과 함께 옮긴 것이라 당시 해수면 변화(내해 등)는 나타나지 않고, 모델에 그 시기 위치가 없는 산지(예: 5억 800만 년 전의 버제스 셰일)는 그리지 않습니다. 화면용으로 0.1°까지 단순화했습니다.

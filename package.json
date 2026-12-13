@@ -8,7 +8,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "paleogeo": "node scripts/fetch-paleogeo.mjs"
   },
   "dependencies": {
     "astro": "^7.5.1",

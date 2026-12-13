@@ -92,6 +92,13 @@ header .wrap{display:flex;align-items:center;gap:12px;padding:8px max(5vw,16px);
 .wmap .ml{font:700 24px "Gothic A1",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:6px}
 .wmap .dot:focus-visible circle{stroke:var(--acc);stroke-width:4}
 .mapbox{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.mtog{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:10px}
+.mtog .seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.mtog .seg button{font:inherit;font-size:14px;font-weight:700;padding:6px 14px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.mtog .seg button[aria-pressed="true"]{background:var(--acc);color:#fff}
+.mtog select{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);max-width:100%}
+.wmap[data-layer="then"] .land{stroke-width:.35}
+.mnote{font-size:13px;line-height:1.6;margin:8px 0 0;opacity:.85}
 .mlg{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:14px;margin-top:10px}.mlg i{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid #1d1612;margin-right:5px;vertical-align:-1px}
 .parts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center}.parts svg{width:100%;height:auto}.parts p{margin:6px 0 0;font-size:15px}
 .pcs{display:flex;flex-wrap:wrap;gap:6px}.pc{font-size:13px;border-radius:999px;padding:3px 10px;font-weight:700}.pc.l2{background:var(--acc);color:#fff}.pc.l1{background:#f2a08c;color:#2a1a10}.pc.l0{border:1.5px dashed var(--soft);color:var(--soft)}
