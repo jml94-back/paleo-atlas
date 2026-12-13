@@ -31,6 +31,21 @@ export const TREE:Clade={
        "l": "Radiodonta"
       },
       {
+       "k": "trilo",
+       "n": "삼엽충",
+       "l": "Trilobita"
+      },
+      {
+       "k": "cheli",
+       "n": "협각류(광익류·거미 무리)",
+       "l": "Chelicerata"
+      },
+      {
+       "k": "myria",
+       "n": "다지류(노래기·지네 무리)",
+       "l": "Myriapoda"
+      },
+      {
        "k": "insect",
        "n": "곤충",
        "l": "Insecta"
@@ -99,6 +114,11 @@ export const TREE:Clade={
              "k": "ichthy",
              "n": "어룡류",
              "l": "Ichthyosauria"
+            },
+            {
+             "k": "squam",
+             "n": "유린류(뱀·도마뱀)",
+             "l": "Squamata"
             },
             {
              "k": "arch",

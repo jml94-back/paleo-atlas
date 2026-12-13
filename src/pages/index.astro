@@ -47,7 +47,7 @@ const events = species.filter((d) => !d.clade.length);
         return <button type="button" data-era={e.k} aria-pressed="false"><span class="nm">{e.n}</span><span class="bar" style={`width:${Math.max(14, ((e.s - e.t) / maxDur) * 100)}%;background:${e.c}`}>{n > 0 && <span class="dots">{Array.from({ length: n }, () => <i></i>)}</span>}</span><span class="ma">{e.s}–{e.t}</span></button>;
       })}
     </div>
-    <p class="note">연대는 ICS 국제 연대층서표 기준의 어림값(백만 년 전, Ma)입니다. 오르도비스기와 실루리아기 항목은 다음 업데이트에 추가할 예정입니다.</p>
+    <p class="note">연대는 ICS 국제 연대층서표 기준의 어림값(백만 년 전, Ma)입니다.</p>
   </div>
 </section>
 
