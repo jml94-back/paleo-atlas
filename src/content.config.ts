@@ -33,6 +33,23 @@ const species = defineCollection({
     specimens: z.object({ tier: z.number().int().min(1).max(4), note: z.string() }).nullable(),
     parts: z.object({ found: z.record(z.string(), z.number().int().min(0).max(2)), note: z.string() }).nullable(),
     sites: z.array(z.object({ name: z.string(), lon: z.number(), lat: z.number() })),
+    /** 깊이 탐구 모드의 자세한 정보. refs 는 papers 컬렉션 키 */
+    detail: z
+      .object({
+        /** 명명: 누가 몇 년에 이름 붙였고, 이름 뜻·사연은 무엇인지. 사건 항목은 null */
+        named: z.object({ by: z.string(), year: z.number().int(), ref: reference('papers').optional(), note: z.string() }).nullable(),
+        /** 모식표본(이름의 기준 표본) 번호와 소장처. 알려지지 않았거나 의미 없으면 null */
+        type: z.string().nullable(),
+        /** 지층과 연대 */
+        strata: z.string(),
+        /** 해부·진단 특징 */
+        traits: z.array(z.string()),
+        /** 수치 추정. refs 가 없으면 v 안에 출처를 적는다 */
+        numbers: z.array(z.object({ k: z.string(), v: z.string(), refs: z.array(reference('papers')).default([]) })),
+        /** 연구사 연표 */
+        history: z.array(z.object({ year: z.number().int(), text: z.string(), refs: z.array(reference('papers')).default([]) })),
+      })
+      .optional(),
   }),
 });
 

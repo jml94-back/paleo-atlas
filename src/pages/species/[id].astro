@@ -17,6 +17,16 @@ const { entry, prev, next } = Astro.props;
 const d = entry.data;
 const e = ERA[d.era];
 const refs = (await getEntries(d.papers)).map((p) => p.data);
+const det = d.detail;
+/** 상세 정보 안에서 쓰는 논문 키 → "저자 연도" 짧은 인용 */
+const allPapers = Object.fromEntries((await getCollection('papers')).map((p) => [p.id, p.data]));
+const cite = (r: { id: string }) => {
+  const p = allPapers[r.id];
+  // "Shubin, N. H., Daeschler, E. B. & Jenkins, F. A." → 성만 뽑기
+  const names = p.authors.replace(/ 외$/, '').split(/ & |, (?=\p{Lu}\p{Ll})/u).map((n) => n.split(',')[0].trim());
+  const who = / 외$/.test(p.authors) || names.length > 2 ? `${names[0]} 외` : names.join(' & ');
+  return { label: `${who} ${p.year}`, href: scholar(p.title), title: p.title };
+};
 const sizeRows: [string, number, boolean][] = [['사람', 1.7, false], [d.ko, d.size, true], ['시내버스', 12, false]];
 const maxSize = Math.max(...sizeRows.map((r) => r[1]));
 ---
@@ -81,6 +91,26 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
     )}
 
     <section class="proonly"><h4>연구 해설</h4><p>{d.pro}</p></section>
+
+    {det && (
+      <section class="proonly detail">
+        <h4>자세한 정보</h4>
+        <dl class="dl">
+          {det.named && <><dt>명명</dt><dd><b>{det.named.by} ({det.named.year})</b>{det.named.ref && <> · <a href={cite(det.named.ref).href} target="_blank" rel="noopener">{cite(det.named.ref).label}</a></>}<br />{det.named.note}</dd></>}
+          {det.type && <><dt>기준 표본</dt><dd>{det.type}</dd></>}
+          <dt>지층과 연대</dt><dd>{det.strata}</dd>
+        </dl>
+        {det.traits.length > 0 && (<><h5>{d.size > 0 ? '몸의 특징' : '주요 증거'}</h5><ul class="traits">{det.traits.map((t) => <li>{t}</li>)}</ul></>)}
+        {det.numbers.length > 0 && (
+          <><h5>숫자로 보기</h5>
+          <table class="nums"><tbody>{det.numbers.map((n) => <tr><th>{n.k}</th><td>{n.v}{n.refs.map((r) => <> <a class="cite" href={cite(r).href} target="_blank" rel="noopener" title={cite(r).title}>[{cite(r).label}]</a></>)}</td></tr>)}</tbody></table></>
+        )}
+        {det.history.length > 0 && (
+          <><h5>연구의 역사</h5>
+          <ol class="hist">{det.history.map((h) => <li><b>{h.year}</b><span>{h.text}{h.refs.map((r) => <> <a class="cite" href={cite(r).href} target="_blank" rel="noopener" title={cite(r).title}>[{cite(r).label}]</a></>)}</span></li>)}</ol></>
+        )}
+      </section>
+    )}
     <section><h4>논쟁 중인 질문</h4><div class="debate">{d.debate}</div></section>
 
     <section>

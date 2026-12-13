@@ -175,6 +175,15 @@ footer b{color:#ffd08a}
 .size .b{height:20px;border-radius:5px;background:var(--soft);min-width:4px}
 .size .b.me{background:var(--acc)}
 ol.refs{padding-left:20px;margin:0}
+.detail h5{font-size:15px;margin:18px 0 8px}
+.detail .dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;margin:0}
+.detail .dl dt{font-size:13px;color:var(--soft);padding-top:2px}.detail .dl dd{margin:0}
+.detail .traits{margin:0;padding-left:20px}.detail .traits li{margin-bottom:4px}
+.detail .nums{border-collapse:collapse;width:100%}.detail .nums th,.detail .nums td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}.detail .nums th{font-weight:700;white-space:nowrap;width:1%}
+.detail .hist{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.detail .hist li{display:grid;grid-template-columns:52px 1fr;gap:8px;padding:4px 0 4px 12px}.detail .hist b{font-variant-numeric:tabular-nums}
+.detail .cite{font-size:13px;white-space:nowrap}
+@media (max-width:560px){.detail .dl{grid-template-columns:1fr}.detail .dl dt{padding-top:6px}}
 ol.refs li{margin-bottom:12px;font-size:15px}
 ol.refs .f{display:block;color:var(--soft);font-size:14px;margin-top:2px}
 .kidonly,.proonly{}
