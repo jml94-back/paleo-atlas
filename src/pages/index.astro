@@ -86,9 +86,9 @@ const events = species.filter((d) => !d.clade.length);
 <section class="band" id="map" style="background:var(--chip)">
   <div class="wrap">
     <h2>어디서 발견됐을까?</h2>
-    <p class="kidonly">점마다 화석이 나온 곳이에요. 점 색은 그 생물이 살았던 시대 색이에요. 점을 누르면 자세히 볼 수 있어요. 위 도감의 필터를 바꾸면 지도도 함께 바뀌어요.</p>
-    <p class="proonly">주요 산지를 현재 좌표로 표시했습니다(Natural Earth 해안선, Natural Earth 1 도법). 도감 필터와 연동됩니다.</p>
-    <div class="mapbox"><WorldMap entries={species} /></div>
+    <p class="kidonly">점마다 화석이 나온 곳이에요. 점 색은 그 생물이 살았던 시대 색이에요. 점을 누르면 자세히 볼 수 있어요. 위 도감의 필터를 바꾸면 지도도 함께 바뀌어요. "그 시대 지도"를 누르면 그 생물이 살던 때 대륙이 어디 있었는지 볼 수 있어요.</p>
+    <p class="proonly">주요 산지를 현재 좌표로 표시했습니다(Natural Earth 해안선, Natural Earth 1 도법). 도감 필터와 연동됩니다. "그 시대 지도"는 종마다 정한 시점(age)으로 Merdith et al. (2021) 판 모델의 해안선과 산지 좌표를 GPlates Web Service로 복원한 것입니다.</p>
+    <WorldMap entries={species} />
     <div class="mlg">{ERAS.filter((e) => species.some((d) => d.era === e.k)).map((e) => <span data-era-key={e.k}><i style={`background:${e.c}`}></i>{e.n}</span>)}</div>
   </div>
 </section>

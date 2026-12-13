@@ -1,4 +1,4 @@
-import { geoNaturalEarth1, geoPath, geoGraticule } from 'd3-geo';
+import { geoNaturalEarth1, geoPath, geoGraticule, geoArea } from 'd3-geo';
 import { feature } from 'topojson-client';
 import land110 from 'world-atlas/land-110m.json';
 
@@ -15,4 +15,16 @@ export const GRAT = round(path(geoGraticule().step([30, 30])()));
 export const project = (lon: number, lat: number) => {
   const p = proj([lon, lat]) ?? [0, 0];
   return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10] as const;
+};
+
+/**
+ * GPlates 해안선(MultiPolygon)을 같은 도법의 SVG 경로로 바꿉니다.
+ * d3-geo는 바깥 고리를 시계 방향으로 읽기 때문에, 반대로 감긴 다각형(넓이가 반구보다 큼)은 뒤집어 줍니다.
+ */
+export const landPath = (geo: { coordinates: number[][][][] }) => {
+  const polys = geo.coordinates.map((rings) => {
+    const p = { type: 'Polygon' as const, coordinates: rings };
+    return geoArea(p) > 2 * Math.PI ? rings.map((r) => [...r].reverse()) : rings;
+  });
+  return round(path({ type: 'MultiPolygon', coordinates: polys }));
 };
