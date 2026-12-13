@@ -1,1 +1,45 @@
-# paleo-atlas
+# paleo-atlas · 지층 고생물 도감
+
+논문을 근거로 정리한 한국어 고생물 도감입니다. 어린이를 위한 쉬운 설명("처음 배우기")과 깊이 공부하는 사람을 위한 분류·연대·표본·참고 논문("깊이 탐구")을 한 사이트에서 오갈 수 있어요. [Astro](https://astro.build)로 만든 정적 사이트입니다.
+
+## 실행
+
+```sh
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # dist/ 에 정적 파일 생성
+npm run preview  # 빌드 결과 미리보기
+```
+
+## 구조
+
+| 경로 | 내용 |
+| --- | --- |
+| `src/content/species/*.json` | 고생물 항목 하나당 파일 하나. 설명, 시대, 계통, 표본 수, 발견 부위, 산지 좌표, 인용 논문 키 |
+| `src/content/papers/*.json` | 논문 하나당 파일 하나 (`제1저자-연도`). 저자, 연도, 제목, 학술지, 핵심 발견, 관련 항목 |
+| `src/content.config.ts` | 두 컬렉션의 스키마. 빌드 때 데이터 형식을 검사 |
+| `src/data/` | 지질 시대(ICS), 계통수, 용어 사전, 실루엣과 부위 영역 |
+| `src/lib/map.ts` | Natural Earth 해안선으로 빌드 때 세계지도 SVG 계산 |
+| `src/pages/index.astro` | 홈: 시대 띠, 도감(시대별/계통별/전체), 발견 지도, 용어 |
+| `src/pages/species/[id].astro` | 항목별 페이지 (`/species/trex/` 등) |
+| `src/pages/papers.astro` | 논문 서재 |
+| `src/scripts/catalog.ts` | 홈의 검색·필터·보기 전환 (브라우저에서 실행되는 유일한 큰 스크립트) |
+
+## 항목 추가하기
+
+1. 근거 논문마다 `src/content/papers/<저자-연도>.json`을 만듭니다.
+2. `src/content/species/<id>.json`을 만들고 `papers`에 논문 키를 적습니다. 기존 파일을 복사해서 고치면 편해요.
+3. 계통수에 새 가지가 필요하면 `src/data/tree.ts`에 추가하고, 항목의 `clade` 배열 마지막 값을 그 가지 키로 둡니다.
+4. `npm run build`가 스키마 오류 없이 끝나는지 확인합니다.
+
+## 배포
+
+- **Vercel**: 저장소를 가져오면 Astro를 자동 인식합니다. 비공개 저장소도 무료로 배포할 수 있어요.
+- **GitHub Pages**: 공개 저장소(또는 유료 플랜)에서 `BASE_PATH=/paleo-atlas SITE_URL=https://<계정>.github.io npm run build`로 빌드합니다.
+
+## 출처와 한계
+
+- 논문 링크는 Google Scholar 제목 검색으로 연결합니다.
+- 연대는 ICS 국제 연대층서표의 어림값, 크기와 표본 수는 공개 연구 기반 어림값입니다.
+- 실루엣과 부위 그림은 단순화한 그림이며 복원도가 아닙니다.
+- 지도 해안선: Natural Earth (퍼블릭 도메인), `world-atlas` 패키지.

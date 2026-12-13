@@ -1,0 +1,18 @@
+---
+import { W, H, LAND, SPHERE, GRAT, project } from '../lib/map';
+import { ERA } from '../data/eras';
+import { url } from '../lib/util';
+interface Site { name: string; lon: number; lat: number }
+interface Entry { id: string; ko: string; era: string; sites: Site[] }
+interface Props { entries: Entry[]; numbered?: boolean }
+const { entries, numbered = false } = Astro.props;
+let n = 0;
+---
+<svg class="wmap" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="현재 세계지도 위 화석 발견 지역">
+  <path d={SPHERE} class="sea" /><path d={GRAT} class="grat" /><path d={LAND} class="land" />
+  {entries.flatMap((e) => e.sites.map((s) => {
+    const [x, y] = project(s.lon, s.lat);
+    if (numbered) { n++; return <g><circle cx={x} cy={y} r="15" fill="var(--acc)" stroke="#fff" stroke-width="3" /><text x={x} y={y + 7} text-anchor="middle" class="mn">{n}</text></g>; }
+    return <a href={url(`/species/${e.id}/`)} class="dot" data-id={e.id}><circle cx={x} cy={y} r="9" fill={ERA[e.era].c} stroke="#1d1612" stroke-width="2" /><title>{e.ko} · {s.name}</title></a>;
+  }))}
+</svg>

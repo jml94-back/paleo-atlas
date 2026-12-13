@@ -1,0 +1,6 @@
+---
+import { SIL } from '../data/silhouettes';
+interface Props { kind: string; class?: string }
+const { kind, class: cls } = Astro.props;
+---
+<svg viewBox="0 0 200 100" aria-hidden="true" class={cls}><path d={SIL[kind]} fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /></svg>
