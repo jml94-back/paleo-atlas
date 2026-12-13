@@ -1,0 +1,19 @@
+---
+import Silhouette from './Silhouette.astro';
+import { ERA } from '../data/eras';
+import { url } from '../lib/util';
+import type { Clade } from '../data/tree';
+interface Props { node: Clade; species: any[] }
+const { node, species } = Astro.props;
+const count = species.filter((d) => d.clade.includes(node.k)).length;
+const here = species.filter((d) => d.clade[d.clade.length - 1] === node.k);
+---
+<li>
+  <div class="node"><b>{node.n}</b><small>{node.l}</small>{node.d && <em>{node.d}</em>}<em>· {count}종</em></div>
+  {here.length > 0 && (
+    <div class="leafs">
+      {here.map((d) => <a class="leaf" href={url(`/species/${d.id}/`)} data-id={d.id}><span class="sw" style={`background:${ERA[d.era].c}`}></span><Silhouette kind={d.silhouette} />{d.ko}</a>)}
+    </div>
+  )}
+  {node.c && <ul>{node.c.map((c) => <Astro.self node={c} species={species} />)}</ul>}
+</li>

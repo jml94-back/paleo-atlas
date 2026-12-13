@@ -1,0 +1,125 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import HeroScene from '../components/HeroScene.astro';
+import SpeciesCard from '../components/SpeciesCard.astro';
+import WorldMap from '../components/WorldMap.astro';
+import TreeNode from '../components/TreeNode.astro';
+import { ERAS } from '../data/eras';
+import { TREE } from '../data/tree';
+import { GLOSSARY } from '../data/glossary';
+import { TIER } from '../data/specimens';
+import { url } from '../lib/util';
+
+const species = (await getCollection('species')).map((s) => s.data).sort((a, b) => a.order - b.order);
+const papers = await getCollection('papers');
+const groups = [...new Set(species.map((d) => d.grp))];
+const maxDur = Math.max(...ERAS.map((e) => e.s - e.t));
+const events = species.filter((d) => !d.clade.length);
+---
+<Base title="지층 고생물 도감" description="논문을 근거로 정리한 한국어 고생물 도감. 어린이용 쉬운 설명과 깊이 탐구용 분류·연대·표본·참고 논문을 시대별, 계통별, 지도로 볼 수 있어요.">
+<section class="hero band" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1>5억 년 넘는 생명의 이야기, 논문으로 읽어요</h1>
+      <p class="lead kidonly">공룡은 정말 깃털이 있었을까? 바다에도 거대한 괴물이 살았을까? 과학자들이 화석을 연구해서 밝혀낸 사실만 골라 쉽게 풀었어요. 모든 이야기에는 근거가 된 논문이 붙어 있어요.</p>
+      <p class="lead proonly">에디아카라기부터 제4기까지 대표 분류군을 지질 시대와 계통으로 정리했습니다. 각 항목에는 분류, 연대, 산지(지도), 발견 표본 수와 부위, 학계 논쟁과 함께 원 논문(저자, 연도, 학술지, 핵심 발견)을 달았습니다.</p>
+      <div class="stats">
+        <div><b>{species.length}</b><span>대표 항목</span></div>
+        <div><b>{papers.length}</b><span>인용 논문</span></div>
+        <div><b>{ERAS.length}</b><span>지질 시대</span></div>
+      </div>
+      <div class="cta"><a class="btn" href="#catalog">도감 펼치기</a><a class="btn ghost" href={url('/papers/')}>논문 서재 보기</a></div>
+    </div>
+    <HeroScene />
+  </div>
+</section>
+
+<section class="strata band" id="time">
+  <div class="wrap">
+    <h2>지층을 눌러 시대별로 보기</h2>
+    <p class="kidonly">땅은 케이크처럼 층층이 쌓여요. 아래층일수록 오래된 시대예요. 띠를 누르면 그 시대에 살았던 생물만 도감에 보여요.</p>
+    <p class="proonly">국제층서위원회(ICS) 연대표의 기(period) 단위입니다. 막대 길이는 각 기의 지속 기간에 비례하고, 점은 이 도감에 실린 항목 수입니다.</p>
+    <div class="tl" id="tl">
+      {[...ERAS].reverse().map((e) => {
+        const n = species.filter((d) => d.era === e.k).length;
+        return <button type="button" data-era={e.k} aria-pressed="false"><span class="nm">{e.n}</span><span class="bar" style={`width:${Math.max(14, ((e.s - e.t) / maxDur) * 100)}%;background:${e.c}`}>{n > 0 && <span class="dots">{Array.from({ length: n }, () => <i></i>)}</span>}</span><span class="ma">{e.s}–{e.t}</span></button>;
+      })}
+    </div>
+    <p class="note">연대는 ICS 국제 연대층서표 기준의 어림값(백만 년 전, Ma)입니다. 오르도비스기와 실루리아기 항목은 다음 업데이트에 추가할 예정입니다.</p>
+  </div>
+</section>
+
+<section class="band" id="catalog">
+  <div class="wrap">
+    <h2>고생물 도감</h2>
+    <div class="tools">
+      <input id="q" type="search" placeholder="이름, 학명, 산지, 논문 저자로 찾기" aria-label="검색" />
+      <select id="fg" aria-label="무리"><option value="">모든 무리</option>{groups.map((g) => <option>{g}</option>)}</select>
+      <select id="fd" aria-label="먹이"><option value="">모든 먹이</option><option>육식</option><option>초식</option><option>잡식</option><option>기타</option></select>
+      <select id="fs" aria-label="표본 수"><option value="">표본 수 전체</option>{[1, 2, 3, 4].map((t) => <option value={t}>{TIER[t]}</option>)}</select>
+    </div>
+    <div class="tabs" role="group" aria-label="보는 방식">
+      <button type="button" data-v="era" aria-pressed="true">시대별</button>
+      <button type="button" data-v="tree" aria-pressed="false">계통별 (계통수)</button>
+      <button type="button" data-v="all" aria-pressed="false">전체 카드</button>
+    </div>
+    <div class="active-f" id="af"></div>
+
+    <div data-view="era">
+      {ERAS.filter((e) => species.some((d) => d.era === e.k)).map((e) => (
+        <div class="era-block" data-era-block={e.k}>
+          <div class="era-h" style={`border-color:${e.c}`}><h3>{e.n}</h3><span class="muted"><i class="sci">{e.e}</i> · 약 {e.s}–{e.t} Ma</span></div>
+          <div class="grid">{species.filter((d) => d.era === e.k).map((d) => <SpeciesCard d={d} />)}</div>
+        </div>
+      ))}
+    </div>
+    <div data-view="tree" hidden>
+      <div class="tree scroll"><ul><TreeNode node={TREE} species={species} /></ul></div>
+      <p class="tree-note">왼쪽 색 띠는 그 생물이 살았던 시대 색이에요. 필터에 맞지 않는 항목은 흐리게 보여요. 계통수는 여러 연구의 합의를 단순화한 것이며, 가지 길이는 시간을 뜻하지 않습니다. 사건 항목({events.map((d) => d.ko).join(', ')})은 계통수에 들어가지 않아 시대별 보기에서 볼 수 있어요.</p>
+    </div>
+    <div data-view="all" hidden><div class="grid">{species.map((d) => <SpeciesCard d={d} />)}</div></div>
+    <div class="empty" id="empty" hidden>조건에 맞는 항목이 없어요. 필터를 지워 보세요.</div>
+  </div>
+</section>
+
+<section class="band" id="map" style="background:var(--chip)">
+  <div class="wrap">
+    <h2>어디서 발견됐을까?</h2>
+    <p class="kidonly">점마다 화석이 나온 곳이에요. 점 색은 그 생물이 살았던 시대 색이에요. 점을 누르면 자세히 볼 수 있어요. 위 도감의 필터를 바꾸면 지도도 함께 바뀌어요.</p>
+    <p class="proonly">주요 산지를 현재 좌표로 표시했습니다(Natural Earth 해안선, Natural Earth 1 도법). 도감 필터와 연동됩니다.</p>
+    <div class="mapbox"><WorldMap entries={species} /></div>
+    <div class="mlg">{ERAS.filter((e) => species.some((d) => d.era === e.k)).map((e) => <span data-era-key={e.k}><i style={`background:${e.c}`}></i>{e.n}</span>)}</div>
+  </div>
+</section>
+
+<section class="how band" id="how">
+  <div class="wrap">
+    <h2>과학자는 어떻게 알아낼까?</h2>
+    <p>화석은 말을 하지 않아요. 과학자들은 아래 방법들로 증거를 모으고, 그 결과를 논문으로 발표해 다른 과학자들의 검증을 받아요.</p>
+    <div class="steps">
+      <div><h3>1. 화석이 되기까지</h3><p>생물이 진흙이나 모래에 빨리 묻히면 뼈 속 빈틈을 광물이 채워 돌처럼 단단해져요. 수백만 년 뒤 땅이 깎이며 드러나요.</p></div>
+      <div><h3>2. 나이 재기</h3><p>화석 위아래 화산재 층에 든 우라늄 같은 원소는 일정한 속도로 변해요. 남은 양을 재면 그 층이 몇 년 전에 생겼는지 알 수 있어요.</p></div>
+      <div><h3>3. 친척 찾기</h3><p>뼈의 특징 수백 가지를 표로 만들어 컴퓨터로 비교하면 누가 누구와 가까운지 계통수를 그릴 수 있어요.</p></div>
+      <div><h3>4. 색깔 알아내기</h3><p>깃털 화석 속 색소 알갱이(멜라노솜)의 모양을 현미경으로 보면 원래 색을 추정할 수 있어요.</p><cite>Zhang 외 2010, Nature</cite></div>
+      <div><h3>5. 성장 기록 읽기</h3><p>뼈를 얇게 잘라 보면 나무 나이테 같은 성장선이 있어요. 몇 살에 죽었는지, 얼마나 빨리 컸는지 알 수 있어요.</p><cite>Erickson 외 2004, Nature</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="words" style="background:var(--chip)">
+  <div class="wrap">
+    <h2>용어 사전</h2>
+    <dl class="gl">{GLOSSARY.map(([t, x]) => <div><dt>{t}</dt><dd>{x}</dd></div>)}</dl>
+  </div>
+</section>
+
+<script type="application/json" id="search-index" set:html={JSON.stringify(Object.fromEntries(species.map((d) => [d.id, {
+  era: d.era, grp: d.grp, diet: d.diet, tier: d.specimens?.tier ?? 0,
+  text: [d.ko, d.sci, d.mean, d.loc, d.grp, d.kid, d.pro, ...papers.filter((p) => p.data.species.includes(d.id)).map((p) => `${p.data.authors} ${p.data.title} ${p.data.journal}`)].join(' ').toLowerCase(),
+}])))} />
+<script>
+  import { initCatalog } from '../scripts/catalog';
+  initCatalog();
+</script>
+</Base>

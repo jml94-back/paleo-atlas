@@ -1,0 +1,98 @@
+---
+import { getCollection, getEntries } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Silhouette from '../../components/Silhouette.astro';
+import PartsFigure from '../../components/PartsFigure.astro';
+import WorldMap from '../../components/WorldMap.astro';
+import { ERAS, ERA } from '../../data/eras';
+import { CLADES } from '../../data/tree';
+import { TIER } from '../../data/specimens';
+import { fmtSize, scholar, url } from '../../lib/util';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('species')).sort((a, b) => a.data.order - b.data.order);
+  return all.map((s, i) => ({ params: { id: s.data.id }, props: { entry: s, prev: all[i - 1]?.data ?? null, next: all[i + 1]?.data ?? null } }));
+}
+const { entry, prev, next } = Astro.props;
+const d = entry.data;
+const e = ERA[d.era];
+const refs = (await getEntries(d.papers)).map((p) => p.data);
+const sizeRows: [string, number, boolean][] = [['사람', 1.7, false], [d.ko, d.size, true], ['시내버스', 12, false]];
+const maxSize = Math.max(...sizeRows.map((r) => r[1]));
+---
+<Base title={d.ko} description={`${d.ko}(${d.sci}): ${d.kid}`}>
+  <div class="sp-head" style={`background:${e.c}`}>
+    <div class="wrap">
+      <div>
+        <a class="back" href={url('/#catalog')}>← 도감으로</a>
+        <h1 style="margin:10px 0 6px">{d.ko}</h1>
+        <div><i class="sci">{d.sci}</i> · 이름 뜻: {d.mean}</div>
+      </div>
+      <Silhouette kind={d.silhouette} />
+    </div>
+  </div>
+  <div class="sp-body">
+    <section class="facts">
+      <div><span>시대</span><b>{e.n}</b><br /><small>{d.ma}</small></div>
+      <div><span>무리</span><b>{d.grp}</b></div>
+      <div><span>먹이</span><b>{d.diet}</b></div>
+      {d.size > 0 && <div><span>{d.sizeLabel}</span><b>{fmtSize(d.size)}</b></div>}
+      <div><span>발견 장소</span><b>{d.loc}</b></div>
+    </section>
+
+    {d.specimens && (
+      <section>
+        <h4>발견된 표본</h4>
+        <div class="spec">
+          <span class="mt" aria-label={TIER[d.specimens.tier]}>{[1, 2, 3, 4].map((i) => <i class={i <= d.specimens!.tier ? 'on' : ''}></i>)}</span>
+          <b>{TIER[d.specimens.tier]}</b><br />{d.specimens.note}
+        </div>
+      </section>
+    )}
+
+    {d.parts && <PartsFigure id={d.id} kind={d.silhouette} parts={d.parts} />}
+
+    {d.sites.length > 0 && (
+      <section>
+        <h4>발견 지역</h4>
+        <div class="mapbox"><WorldMap entries={[d]} numbered /></div>
+        <ol class="sites">{d.sites.map((s) => <li>{s.name}</li>)}</ol>
+      </section>
+    )}
+
+    <section class="kidonly">
+      <h4>한눈에 알아보기</h4>
+      <p>{d.kid}</p>
+      <div class="fun"><b>놀라운 사실</b> {d.fun}</div>
+    </section>
+
+    {d.size > 0 && (
+      <section class="size kidonly">
+        <h4>크기 비교 ({d.sizeLabel})</h4>
+        {sizeRows.map(([n, v, me]) => <div class="r"><span>{n} {fmtSize(v)}</span><div class={me ? 'b me' : 'b'} style={`width:${(v / maxSize) * 100}%`}></div></div>)}
+      </section>
+    )}
+
+    {d.clade.length > 0 && (
+      <section class="proonly">
+        <h4>계통 위치</h4>
+        <div class="clade">{d.clade.map((k, i) => <>{i > 0 && ' › '}<span>{CLADES[k].n} <i class="sci">{CLADES[k].l}</i></span></>)}</div>
+      </section>
+    )}
+
+    <section class="proonly"><h4>연구 해설</h4><p>{d.pro}</p></section>
+    <section><h4>논쟁 중인 질문</h4><div class="debate">{d.debate}</div></section>
+
+    <section>
+      <h4><span class="kidonly">이 이야기의 근거가 된 논문</span><span class="proonly">참고 논문</span></h4>
+      <ol class="refs">
+        {refs.map((r) => <li>{r.authors} ({r.year}). <a href={scholar(r.title)} target="_blank" rel="noopener">{r.title}</a>. <i>{r.journal}</i>.<span class="f">→ {r.finding}</span></li>)}
+      </ol>
+    </section>
+
+    <nav class="pager" aria-label="이전, 다음 항목">
+      {prev ? <a href={url(`/species/${prev.id}/`)}>← {prev.ko}</a> : <span></span>}
+      {next && <a href={url(`/species/${next.id}/`)}>{next.ko} →</a>}
+    </nav>
+  </div>
+</Base>

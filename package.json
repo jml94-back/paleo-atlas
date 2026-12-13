@@ -1,0 +1,23 @@
+{
+  "name": "paleo-atlas",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "논문 기반 고생물 도감",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "astro": "^7.5.1",
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.1",
+    "@types/topojson-client": "^3.1.5"
+  }
+}

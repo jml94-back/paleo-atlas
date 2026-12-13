@@ -1,0 +1,28 @@
+---
+import { SIL, REG, PART_LABEL } from '../data/silhouettes';
+interface Props { id: string; kind: string; parts: { found: Record<string, number>; note: string } }
+const { id, kind, parts } = Astro.props;
+const R = REG[kind] ?? {};
+const keys = Object.keys(parts.found).filter((k) => R[k]);
+const order = [...keys].sort((a, b) => parts.found[a] - parts.found[b]).filter((k) => parts.found[k] > 0);
+const col = (l: number) => (l > 1 ? 'var(--acc)' : '#f2a08c');
+const label = (k: string) => PART_LABEL[k.replace(/2$/, '')];
+const seen = new Set<string>();
+const chips = keys.filter((k) => { const l = label(k); if (seen.has(l)) return false; seen.add(l); return true; });
+const STATE = ['없음', '일부', '발견'];
+---
+<section>
+  <h4>어느 부위가 발견됐을까?</h4>
+  <div class="parts">
+    <svg viewBox="-6 0 212 100" role="img" aria-label="발견된 몸 부위 그림">
+      <defs>{keys.map((k) => { const [x, y, w, h] = R[k]; return <clipPath id={`c-${id}-${k}`}><rect x={x} y={y} width={w} height={h} /></clipPath>; })}</defs>
+      <path d={SIL[kind]} fill="var(--line)" fill-rule="evenodd" stroke="var(--soft)" stroke-width="1.5" stroke-dasharray="4 3" stroke-linejoin="round" />
+      {order.map((k) => <g clip-path={`url(#c-${id}-${k})`}><path d={SIL[kind]} fill={col(parts.found[k])} fill-rule="evenodd" stroke={col(parts.found[k])} stroke-width="2" stroke-linejoin="round" /></g>)}
+    </svg>
+    <div>
+      <div class="pcs">{chips.map((k) => <span class={`pc l${parts.found[k]}`}>{label(k)} · {STATE[parts.found[k]]}</span>)}</div>
+      <p>{parts.note}</p>
+      <p class="muted" style="font-size:13px">진한 색은 발견된 부위, 연한 색은 일부만 발견된 부위, 점선 회색은 아직 발견되지 않아 친척을 참고해 복원한 부위예요. 가장 완전한 표본들을 기준으로 단순화한 그림이에요.</p>
+    </div>
+  </div>
+</section>

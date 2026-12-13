@@ -1,0 +1,53 @@
+{
+  "id": "quetzalcoatlus",
+  "order": 19,
+  "ko": "케찰코아틀루스",
+  "sci": "Quetzalcoatlus northropi",
+  "mean": "아즈텍 신 케찰코아틀",
+  "era": "cre",
+  "ma": "약 6800만~6600만 년 전",
+  "grp": "익룡",
+  "diet": "육식(땅 위 작은 동물)",
+  "size": 10,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "ptero"
+  ],
+  "loc": "미국 텍사스 자벨리나층",
+  "kid": "날개를 펴면 작은 비행기만 한, 하늘을 난 가장 큰 동물 중 하나예요. 익룡은 공룡과 친척이지만 공룡은 아니에요.",
+  "fun": "땅에서는 기린만큼 키가 컸어요. 네 발로 걸으며 땅 위의 작은 동물을 쪼아 먹었을 거래요.",
+  "pro": "아즈다르코과 익룡. 긴 목과 뻣뻣한 부리를 근거로 지상 먹이 활동(terrestrial stalking) 모델이 제시되었다. 이륙은 앞다리로 도약하는 네 발 이륙이 유력하다.",
+  "debate": "이 정도 크기의 동물이 실제로 얼마나 오래 날 수 있었는지는 체중 추정에 따라 결론이 갈린다.",
+  "sizeLabel": "날개 편 길이",
+  "silhouette": "ptero",
+  "papers": [
+    "lawson-1975",
+    "witton-2008",
+    "habib-2008"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "이 종(Q. northropi)은 날개뼈 일부 1점뿐이에요. 작은 친척종 Q. lawsoni는 수백 개의 뼈가 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "wing": 1,
+      "head": 0,
+      "body": 0
+    },
+    "note": "이 종은 날개뼈 일부뿐이에요. 머리와 목의 모양은 작은 친척종 Q. lawsoni 표본을 참고해 복원해요."
+  },
+  "sites": [
+    {
+      "name": "미국 텍사스 빅벤드",
+      "lon": -103.3,
+      "lat": 29.2
+    }
+  ]
+}

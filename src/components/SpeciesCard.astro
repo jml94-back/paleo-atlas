@@ -1,0 +1,25 @@
+---
+import Silhouette from './Silhouette.astro';
+import { ERA } from '../data/eras';
+import { TIER } from '../data/specimens';
+import { fmtSize, url } from '../lib/util';
+interface Props { d: any }
+const { d } = Astro.props;
+const e = ERA[d.era];
+const first = d.kid.split('. ')[0].replace(/\.$/, '') + '.';
+---
+<a class="card" href={url(`/species/${d.id}/`)} data-id={d.id}>
+  <div class="pic" style={`background:${e.c}`}><Silhouette kind={d.silhouette} /></div>
+  <div class="tx">
+    <h3>{d.ko}</h3>
+    <div class="sub"><i class="sci">{d.sci}</i></div>
+    <p class="kidonly">{first}</p>
+    <p class="proonly">{d.ma} · {d.loc}</p>
+    <div class="tags">
+      <span class="tag">{e.n}</span><span class="tag">{d.grp}</span>
+      {d.size > 0 && <span class="tag">{d.sizeLabel} {fmtSize(d.size)}</span>}
+      {d.specimens && <span class="tag">표본 {TIER[d.specimens.tier]}</span>}
+      <span class="tag proonly">논문 {d.papers.length}편</span>
+    </div>
+  </div>
+</a>
