@@ -1,0 +1,25 @@
+/** PBDB 분류 이름 → 우리말. 없는 이름은 라틴어 그대로 보여 준다 */
+export const KO: Record<string, string> = {
+  Arthropoda: '절지동물', Mollusca: '연체동물', Chordata: '척삭동물', Brachiopoda: '완족동물', Cnidaria: '자포동물',
+  Echinodermata: '극피동물', Bryozoa: '태형동물', Porifera: '해면동물', Hemichordata: '반삭동물', Annelida: '환형동물',
+  Hyolitha: '히올리테스류', Problematica: '소속 불명', Nematoda: '선형동물', Priapulida: '새예동물', Chaetognatha: '모악동물',
+  Onychophora: '유조동물', Ctenophora: '빗해파리', Platyhelminthes: '편형동물', Tardigrada: '완보동물', Phoronida: '추형동물',
+  Trilobita: '삼엽충', Ostracoda: '개형충', Insecta: '곤충', Arachnida: '거미류', Merostomata: '투구게류', Eurypterida: '광익류',
+  Malacostraca: '연갑류(게·새우)', Maxillopoda: '악각류(따개비 등)', Branchiopoda: '새각류', Diplopoda: '노래기류', Chilopoda: '지네류',
+  Gastropoda: '복족류(고둥)', Bivalvia: '이매패류(조개)', Cephalopoda: '두족류(암모나이트·앵무조개)', Scaphopoda: '굴족류', Polyplacophora: '다판류(군부)',
+  Monoplacophora: '단판류', Rostroconchia: '로스트로콩크류', Tentaculita: '텐타쿨리테스류',
+  Reptilia: '파충류(공룡 포함)', Mammalia: '포유류', Aves: '조류', Actinopterygii: '조기어류', Chondrichthyes: '연골어류', Amphibia: '양서류',
+  Sarcopterygii: '육기어류', Placodermi: '판피류', Osteichthyes: '경골어류', Conodonta: '코노돈트', Acanthodii: '극어류',
+  Agnatha: '무악류', Pteraspidomorphi: '익갑류', Osteostraci: '골갑류', Thelodonti: '텔로돈트류', Cephalaspidomorphi: '두갑류',
+  Graptolithina: '필석류', Pterobranchia: '익새류',
+  Anthozoa: '산호류', Hydrozoa: '히드로충류', Scyphozoa: '해파리류',
+  Crinoidea: '바다나리류', Echinoidea: '성게류', Asteroidea: '불가사리류', Ophiuroidea: '거미불가사리류', Holothuroidea: '해삼류',
+  Blastoidea: '해뢰류', Rhombifera: '능형류', Diploporita: '쌍공류', Edrioasteroidea: '에드리오아스테로이드류', Stylophora: '스틸로포라류', Eocrinoidea: '에오크리노이드류',
+  Rhynchonellata: '완족류(린코넬라강)', Strophomenata: '완족류(스트로포메나강)', Lingulata: '완족류(개맛강)', Craniata: '완족류(크라니아강)',
+  Demospongiae: '보통해면류', Hexactinellida: '육방해면류', Calcarea: '석회해면류', Stromatoporoidea: '층공충류',
+  Stenolaemata: '협후류(태형동물)', Gymnolaemata: '나후류(태형동물)',
+  Polychaeta: '다모류',
+  Ornithischia: '조반류 공룡', Saurischia: '용반류 공룡(새 포함)', Artiopoda: '아르티오포다류', Thecostraca: '따개비류',
+  Pteraspidomorpha: '익갑류', Helcionelloida: '헬시오넬로이드류', Tergomya: '테르고미아류', Synapsida: '단궁류', Ichthyosauria: '어룡류',
+};
+export const ko = (s: string) => (s ? KO[s] ?? s : '');

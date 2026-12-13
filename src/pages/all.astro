@@ -1,0 +1,162 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { ERAS } from '../data/eras';
+import { KO } from '../data/pbdb-ko';
+import { url } from '../lib/util';
+/** 우리 도감에 대표 페이지가 있는 종: 학명(또는 속명) → 페이지 주소 */
+const ours = Object.fromEntries((await getCollection('species')).filter((s) => s.data.clade.length).map((s) => [s.data.sci, url(`/species/${s.data.id}/`)]));
+---
+<Base title="전체 종 찾아보기" description="Paleobiology Database에서 멸종한 동물 종을 모두 받아, 근거 문헌이 2편 이상인 종을 검색하고 시대·분류별로 볼 수 있어요.">
+<section class="band">
+  <div class="wrap">
+    <h1>전체 종 찾아보기</h1>
+    <p class="kidonly">지금까지 화석으로 이름이 붙은 멸종 동물을 모두 모았어요. 과학자들의 연구(문헌)가 2편 넘게 나온 종만 보여 줘요. 이름을 검색하거나 무리를 골라 보세요.</p>
+    <p class="proonly">Paleobiology Database(PBDB)의 Metazoa 종 단위 유효 학명 가운데 멸종 종을 모아, 명명·분류 의견·산출 기록을 낸 서로 다른 문헌이 2편 이상인 종만 실었습니다. 동의어의 문헌은 유효 학명으로 합쳤습니다.</p>
+    <p class="count" id="pb-meta">불러오는 중…</p>
+
+    <div class="tools">
+      <input id="pb-q" type="search" placeholder="학명으로 찾기 (예: Tyrannosaurus, Ammonites)" aria-label="학명 검색" />
+      <select id="pb-era" aria-label="시대"><option value="">모든 시대</option>{[...ERAS].map((e) => <option value={`${e.s}-${e.t}`}>{e.n}</option>)}</select>
+      <select id="pb-sort" aria-label="정렬"><option value="ref">문헌 많은 순</option><option value="name">이름순</option><option value="old">오래된 순</option></select>
+    </div>
+    <div class="pb-groups" id="pb-groups" role="group" aria-label="무리"></div>
+    <p class="count" id="pb-count"></p>
+    <ol class="pb-list" id="pb-list"></ol>
+    <nav class="pb-pager" id="pb-pager" aria-label="쪽"></nav>
+    <p class="note">자료: <a href="https://paleobiodb.org" target="_blank" rel="noopener">The Paleobiology Database</a> (CC BY 4.0). 자동으로 모은 기본 정보라 분류나 연대가 최신 연구와 다를 수 있어요. 우리말 설명과 그림이 있는 종은 "도감 페이지" 링크가 붙어요.</p>
+  </div>
+</section>
+
+<script type="application/json" id="pb-ctx" set:html={JSON.stringify({ base: url('/pbdb/'), ours, ko: KO, eras: ERAS.map((e) => [e.n, e.s, e.t]) })} />
+<script>
+  type Ctx = { base: string; ours: Record<string, string>; ko: Record<string, string>; eras: [string, number, number][] };
+  type Group = { file: string; phl: string; cll: string; n: number };
+  type Manifest = { fetched: string; minRefs: number; total: number; cols: string[]; groups: Group[] };
+  // [id, 학명, 명명자, 강, 목, 과, 처음 시기, 마지막 시기, 처음(Ma), 마지막(Ma), 산출 기록 수, 문헌 수]
+  type Row = [number, string, string, string, string, string, string, string, number | null, number | null, number, number];
+
+  const API = 'https://paleobiodb.org/data1.2';
+  const ctx: Ctx = JSON.parse(document.getElementById('pb-ctx')!.textContent!);
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const ko = (s: string) => (s ? ctx.ko[s] ?? s : '');
+  const PAGE = 50;
+  const st = { g: -1, q: '', era: '', sort: 'ref', page: 0 };
+  let man: Manifest;
+  const groupCache = new Map<number, Promise<Row[]>>();
+  let names: Promise<[number, string, number][]> | null = null;
+
+  const loadGroup = (i: number) => {
+    if (!groupCache.has(i)) groupCache.set(i, fetch(ctx.base + man.groups[i].file).then((r) => r.json()));
+    return groupCache.get(i)!;
+  };
+  const eraOf = (ma: number | null) => (ma == null ? '' : ctx.eras.find(([, s, t]) => ma <= s && ma > t)?.[0] ?? '');
+  const ma = (v: number | null) => (v == null ? '?' : v >= 10 ? Math.round(v) : v);
+  const oursLink = (name: string) => ctx.ours[name] ?? ctx.ours[name.split(' ')[0]];
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+  function rowHtml(r: Row, gi: number) {
+    const [id, name, att, cll, odl, fml, tei, tli, fea, lla, noc, nref] = r;
+    const g = man.groups[gi];
+    const when = [eraOf(fea), eraOf(lla)].filter((x, i, a) => x && a.indexOf(x) === i).join('~');
+    const tax = [ko(g.phl), ko(cll), odl, fml].filter(Boolean).join(' › ');
+    const mine = oursLink(name);
+    return `<li data-id="${id}">
+      <div class="pb-h"><i class="sci">${esc(name)}</i> <span class="muted">${esc(att)}</span>${mine ? ` <a class="pb-ours" href="${mine}">도감 페이지</a>` : ''}</div>
+      <div class="pb-m">${esc(tax)}</div>
+      <div class="pb-m">${when ? `${when} · ` : ''}약 ${ma(fea)}–${ma(lla)} Ma${tei ? ` (${esc(tei)}${tli && tli !== tei ? `–${esc(tli)}` : ''})` : ''} · 문헌 ${nref}편 · 산출 기록 ${noc}건</div>
+      <div class="pb-a"><button type="button" data-refs="${id}">문헌 보기</button> <a href="https://paleobiodb.org/classic/basicTaxonInfo?taxon_no=${id}" target="_blank" rel="noopener">PBDB에서 보기</a></div>
+      <div class="pb-refs" hidden></div>
+    </li>`;
+  }
+
+  async function render() {
+    const list = $('pb-list');
+    const [lo, hi] = st.era ? st.era.split('-').map(Number) : [Infinity, -Infinity];
+    const inEra = (r: Row) => !st.era || ((r[8] ?? 0) > hi && (r[9] ?? 0) < lo);
+    let items: { r: Row; gi: number }[] = [];
+    if (st.q.length >= 2) {
+      $('pb-count').textContent = '찾는 중…';
+      names ??= fetch(ctx.base + 'names.json').then((r) => r.json());
+      const q = st.q.toLowerCase();
+      const hit = (await names).filter(([, n, gi]) => n.toLowerCase().includes(q) && (st.g < 0 || gi === st.g)).slice(0, 400);
+      const need = [...new Set(hit.map((h) => h[2]))];
+      const rows = await Promise.all(need.map(loadGroup));
+      const byId = new Map<number, { r: Row; gi: number }>();
+      need.forEach((gi, k) => rows[k].forEach((r) => byId.set(r[0], { r, gi })));
+      items = hit.map(([id]) => byId.get(id)!).filter(Boolean);
+    } else if (st.g >= 0) {
+      $('pb-count').textContent = '불러오는 중…';
+      items = (await loadGroup(st.g)).map((r) => ({ r, gi: st.g }));
+    } else {
+      list.innerHTML = '';
+      $('pb-pager').innerHTML = '';
+      $('pb-count').textContent = '위에서 무리를 고르거나 학명을 검색해 보세요.';
+      return;
+    }
+    items = items.filter((x) => inEra(x.r));
+    const cmp = {
+      ref: (a: Row, b: Row) => b[11] - a[11] || a[1].localeCompare(b[1]),
+      name: (a: Row, b: Row) => a[1].localeCompare(b[1]),
+      old: (a: Row, b: Row) => (b[8] ?? 0) - (a[8] ?? 0),
+    }[st.sort as 'ref']!;
+    items.sort((a, b) => cmp(a.r, b.r));
+    const pages = Math.max(1, Math.ceil(items.length / PAGE));
+    st.page = Math.min(st.page, pages - 1);
+    const shown = items.slice(st.page * PAGE, (st.page + 1) * PAGE);
+    $('pb-count').textContent = `${items.length.toLocaleString()}종${st.q.length >= 2 && items.length >= 400 ? ' 넘음 (검색어를 더 자세히 적어 보세요)' : ''}`;
+    list.innerHTML = shown.map((x) => rowHtml(x.r, x.gi)).join('');
+    const pg = $('pb-pager');
+    pg.innerHTML = pages > 1 ? `<button type="button" data-p="${st.page - 1}" ${st.page === 0 ? 'disabled' : ''}>이전</button><span>${st.page + 1} / ${pages}</span><button type="button" data-p="${st.page + 1}" ${st.page >= pages - 1 ? 'disabled' : ''}>다음</button>` : '';
+  }
+
+  async function showRefs(btn: HTMLButtonElement) {
+    const box = btn.closest('li')!.querySelector<HTMLElement>('.pb-refs')!;
+    if (!box.hidden) { box.hidden = true; return; }
+    box.hidden = false;
+    box.textContent = '문헌을 불러오는 중…';
+    try {
+      const r = await fetch(`${API}/taxa/refs.json?taxon_id=${btn.dataset.refs}&select=taxonomy,occs&taxon_status=all`).then((x) => x.json());
+      const refs = (r.records as Record<string, string>[]).sort((a, b) => +b.pby - +a.pby);
+      box.innerHTML = `<ol>${refs.map((x) => {
+        const who = [x.al1, x.al2].filter(Boolean).join(' & ') + (x.oau || x.al3 ? ' 외' : '');
+        const q = encodeURIComponent(`"${x.tit ?? ''}"`);
+        return `<li>${esc(who)} (${esc(x.pby ?? '')}). <a href="https://scholar.google.com/scholar?q=${q}" target="_blank" rel="noopener">${esc(x.tit ?? '(제목 없음)')}</a>. <i>${esc(x.pbt ?? '')}</i></li>`;
+      }).join('')}</ol>`;
+    } catch {
+      box.textContent = 'PBDB에서 문헌을 불러오지 못했어요. 잠시 뒤 다시 눌러 보세요.';
+    }
+  }
+
+  (async () => {
+    man = await fetch(ctx.base + 'manifest.json').then((r) => r.json());
+    $('pb-meta').textContent = `${man.total.toLocaleString()}종 · 문헌 ${man.minRefs}편 이상 · ${man.fetched} 기준`;
+    const gb = $('pb-groups');
+    const TOP = 16;
+    gb.innerHTML = man.groups.map((g, i) => `<button type="button" data-g="${i}" aria-pressed="false"${i >= TOP ? ' class="more" hidden' : ''}>${esc(g.cll ? ko(g.cll) : man.groups.some((x) => x.phl === g.phl && x.cll) ? `${ko(g.phl)} (강 미상)` : ko(g.phl))} <small>${g.n.toLocaleString()}</small></button>`).join('') + `<button type="button" data-more>무리 ${man.groups.length - TOP}개 더 보기</button>`;
+    gb.addEventListener('click', (e) => {
+      if ((e.target as HTMLElement).closest('[data-more]')) {
+        const open = gb.querySelector<HTMLElement>('.more')!.hidden;
+        gb.querySelectorAll<HTMLElement>('.more').forEach((x) => (x.hidden = !open));
+        gb.querySelector('[data-more]')!.textContent = open ? '접기' : `무리 ${man.groups.length - TOP}개 더 보기`;
+        return;
+      }
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-g]');
+      if (!b) return;
+      st.g = st.g === +b.dataset.g! ? -1 : +b.dataset.g!;
+      st.page = 0;
+      gb.querySelectorAll<HTMLButtonElement>('[data-g]').forEach((x) => x.setAttribute('aria-pressed', String(+x.dataset.g! === st.g)));
+      render();
+    });
+    let t = 0;
+    $<HTMLInputElement>('pb-q').addEventListener('input', (e) => { clearTimeout(t); t = window.setTimeout(() => { st.q = (e.target as HTMLInputElement).value.trim(); st.page = 0; render(); }, 250); });
+    $<HTMLSelectElement>('pb-era').addEventListener('change', (e) => { st.era = (e.target as HTMLSelectElement).value; st.page = 0; render(); });
+    $<HTMLSelectElement>('pb-sort').addEventListener('change', (e) => { st.sort = (e.target as HTMLSelectElement).value; render(); });
+    $('pb-pager').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-p]'); if (b) { st.page = +b.dataset.p!; render(); $('pb-count').scrollIntoView(); } });
+    $('pb-list').addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-refs]'); if (b) showRefs(b); });
+    const q = new URLSearchParams(location.search).get('q');
+    if (q) { $<HTMLInputElement>('pb-q').value = q; st.q = q; }
+    render();
+  })();
+</script>
+</Base>

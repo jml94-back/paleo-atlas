@@ -27,6 +27,10 @@ npm run preview  # 빌드 결과 미리보기
 | `src/pages/papers.astro` | 논문 서재 |
 | `src/scripts/catalog.ts` | 홈의 검색·필터·보기 전환 (브라우저에서 실행되는 유일한 큰 스크립트) |
 
+## 전체 종 데이터(PBDB)
+
+`/all/` 페이지는 [Paleobiology Database](https://paleobiodb.org)(CC BY 4.0)에서 받은 멸종 동물 종 가운데 근거 문헌이 2편 이상인 종을 보여 줍니다. `npm run pbdb`가 PBDB API에서 종 목록과 종별 문헌을 받아 `public/pbdb/`(문·강 단위로 나눈 JSON, 검색용 `names.json`, `manifest.json`)를 만듭니다. 원본은 `.cache/pbdb/`에 저장되며 커밋하지 않습니다. 종별 문헌 목록은 페이지에서 PBDB API로 바로 불러옵니다.
+
 ## 항목 추가하기
 
 1. 근거 논문마다 `src/content/papers/<저자-연도>.json`을 만듭니다.

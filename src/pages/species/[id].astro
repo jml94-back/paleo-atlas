@@ -127,6 +127,7 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
 
     <section>
       <h4><span class="kidonly">이 이야기의 근거가 된 논문</span><span class="proonly">참고 논문</span></h4>
+      {d.clade.length > 0 && <p class="muted" style="font-size:14px">공개 데이터베이스의 기본 정보와 전체 문헌 목록: <a href={url(`/all/?q=${encodeURIComponent(d.sci)}`)}>전체 종 찾아보기에서 {d.sci} 보기</a></p>}
       <ol class="refs">
         {refs.map((r) => <li>{r.authors} ({r.year}). <a href={scholar(r.title)} target="_blank" rel="noopener">{r.title}</a>. <i>{r.journal}</i>.<span class="f">→ {r.finding}</span></li>)}
       </ol>

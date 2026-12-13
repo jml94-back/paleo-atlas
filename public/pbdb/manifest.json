@@ -1,0 +1,545 @@
+{
+ "source": "The Paleobiology Database (paleobiodb.org)",
+ "license": "CC BY 4.0",
+ "fetched": "2026-12-13",
+ "minRefs": 2,
+ "total": 90281,
+ "cols": [
+  "id",
+  "name",
+  "att",
+  "cll",
+  "odl",
+  "fml",
+  "tei",
+  "tli",
+  "fea",
+  "lla",
+  "noc",
+  "nref"
+ ],
+ "groups": [
+  {
+   "file": "g0.json",
+   "phl": "Arthropoda",
+   "cll": "Insecta",
+   "n": 17048
+  },
+  {
+   "file": "g1.json",
+   "phl": "Mollusca",
+   "cll": "Gastropoda",
+   "n": 9835
+  },
+  {
+   "file": "g2.json",
+   "phl": "Chordata",
+   "cll": "Mammalia",
+   "n": 8154
+  },
+  {
+   "file": "g3.json",
+   "phl": "Mollusca",
+   "cll": "Cephalopoda",
+   "n": 7980
+  },
+  {
+   "file": "g4.json",
+   "phl": "Mollusca",
+   "cll": "Bivalvia",
+   "n": 6267
+  },
+  {
+   "file": "g5.json",
+   "phl": "Brachiopoda",
+   "cll": "Rhynchonellata",
+   "n": 4893
+  },
+  {
+   "file": "g6.json",
+   "phl": "Arthropoda",
+   "cll": "Trilobita",
+   "n": 4048
+  },
+  {
+   "file": "g7.json",
+   "phl": "Cnidaria",
+   "cll": "",
+   "n": 3587
+  },
+  {
+   "file": "g8.json",
+   "phl": "Chordata",
+   "cll": "Reptilia",
+   "n": 3469
+  },
+  {
+   "file": "g9.json",
+   "phl": "Chordata",
+   "cll": "Osteichthyes",
+   "n": 3422
+  },
+  {
+   "file": "g10.json",
+   "phl": "Arthropoda",
+   "cll": "Malacostraca",
+   "n": 2783
+  },
+  {
+   "file": "g11.json",
+   "phl": "Brachiopoda",
+   "cll": "Strophomenata",
+   "n": 2652
+  },
+  {
+   "file": "g12.json",
+   "phl": "Echinodermata",
+   "cll": "",
+   "n": 2612
+  },
+  {
+   "file": "g13.json",
+   "phl": "Chordata",
+   "cll": "Chondrichthyes",
+   "n": 1465
+  },
+  {
+   "file": "g14.json",
+   "phl": "Bryozoa",
+   "cll": "",
+   "n": 1241
+  },
+  {
+   "file": "g15.json",
+   "phl": "Arthropoda",
+   "cll": "Arachnida",
+   "n": 1206
+  },
+  {
+   "file": "g16.json",
+   "phl": "Porifera",
+   "cll": "",
+   "n": 1172
+  },
+  {
+   "file": "g17.json",
+   "phl": "Arthropoda",
+   "cll": "Ostracoda",
+   "n": 1030
+  },
+  {
+   "file": "g18.json",
+   "phl": "Chordata",
+   "cll": "Aves",
+   "n": 830
+  },
+  {
+   "file": "g19.json",
+   "phl": "Chordata",
+   "cll": "Conodonta",
+   "n": 559
+  },
+  {
+   "file": "g20.json",
+   "phl": "Chordata",
+   "cll": "Amphibia",
+   "n": 496
+  },
+  {
+   "file": "g21.json",
+   "phl": "Arthropoda",
+   "cll": "Artiopoda",
+   "n": 405
+  },
+  {
+   "file": "g22.json",
+   "phl": "Chordata",
+   "cll": "Ornithischia",
+   "n": 402
+  },
+  {
+   "file": "g23.json",
+   "phl": "Brachiopoda",
+   "cll": "Lingulata",
+   "n": 376
+  },
+  {
+   "file": "g24.json",
+   "phl": "Arthropoda",
+   "cll": "",
+   "n": 366
+  },
+  {
+   "file": "g25.json",
+   "phl": "Chordata",
+   "cll": "Saurischia",
+   "n": 353
+  },
+  {
+   "file": "g26.json",
+   "phl": "Chordata",
+   "cll": "Placodermi",
+   "n": 342
+  },
+  {
+   "file": "g27.json",
+   "phl": "Mollusca",
+   "cll": "Tergomya",
+   "n": 296
+  },
+  {
+   "file": "g28.json",
+   "phl": "Hemichordata",
+   "cll": "",
+   "n": 278
+  },
+  {
+   "file": "g29.json",
+   "phl": "Mollusca",
+   "cll": "Rostroconchia",
+   "n": 275
+  },
+  {
+   "file": "g30.json",
+   "phl": "Chordata",
+   "cll": "Actinopterygii",
+   "n": 257
+  },
+  {
+   "file": "g31.json",
+   "phl": "Mollusca",
+   "cll": "Helcionelloida",
+   "n": 247
+  },
+  {
+   "file": "g32.json",
+   "phl": "Chordata",
+   "cll": "Pteraspidomorpha",
+   "n": 179
+  },
+  {
+   "file": "g33.json",
+   "phl": "Hyolitha",
+   "cll": "",
+   "n": 134
+  },
+  {
+   "file": "g34.json",
+   "phl": "Chordata",
+   "cll": "Acanthodii",
+   "n": 124
+  },
+  {
+   "file": "g35.json",
+   "phl": "Arthropoda",
+   "cll": "Thecostraca",
+   "n": 116
+  },
+  {
+   "file": "g36.json",
+   "phl": "분류 미상",
+   "cll": "",
+   "n": 115
+  },
+  {
+   "file": "g37.json",
+   "phl": "Problematica",
+   "cll": "",
+   "n": 91
+  },
+  {
+   "file": "g38.json",
+   "phl": "Chordata",
+   "cll": "Thelodonti",
+   "n": 85
+  },
+  {
+   "file": "g39.json",
+   "phl": "Mollusca",
+   "cll": "",
+   "n": 84
+  },
+  {
+   "file": "g40.json",
+   "phl": "Arthropoda",
+   "cll": "Myriapoda",
+   "n": 78
+  },
+  {
+   "file": "g41.json",
+   "phl": "Arthropoda",
+   "cll": "Xiphosura",
+   "n": 70
+  },
+  {
+   "file": "g42.json",
+   "phl": "Mollusca",
+   "cll": "Paragastropoda",
+   "n": 68
+  },
+  {
+   "file": "g43.json",
+   "phl": "Mollusca",
+   "cll": "Scaphopoda",
+   "n": 68
+  },
+  {
+   "file": "g44.json",
+   "phl": "Chordata",
+   "cll": "Osteostraci",
+   "n": 67
+  },
+  {
+   "file": "g45.json",
+   "phl": "Chordata",
+   "cll": "Galeaspidomorphi",
+   "n": 65
+  },
+  {
+   "file": "g46.json",
+   "phl": "Brachiopoda",
+   "cll": "Craniata",
+   "n": 57
+  },
+  {
+   "file": "g47.json",
+   "phl": "Annelida",
+   "cll": "",
+   "n": 52
+  },
+  {
+   "file": "g48.json",
+   "phl": "Brachiopoda",
+   "cll": "",
+   "n": 49
+  },
+  {
+   "file": "g49.json",
+   "phl": "Lophotrochozoa",
+   "cll": "",
+   "n": 47
+  },
+  {
+   "file": "g50.json",
+   "phl": "Arthropoda",
+   "cll": "Collembola",
+   "n": 42
+  },
+  {
+   "file": "g51.json",
+   "phl": "Mollusca",
+   "cll": "Polyplacophora",
+   "n": 38
+  },
+  {
+   "file": "g52.json",
+   "phl": "Nematoda",
+   "cll": "",
+   "n": 35
+  },
+  {
+   "file": "g53.json",
+   "phl": "Priapulida",
+   "cll": "",
+   "n": 33
+  },
+  {
+   "file": "g54.json",
+   "phl": "Arthropoda",
+   "cll": "Thylacocephala",
+   "n": 21
+  },
+  {
+   "file": "g55.json",
+   "phl": "Arthropoda",
+   "cll": "Branchiopoda",
+   "n": 20
+  },
+  {
+   "file": "g56.json",
+   "phl": "Brachiopoda",
+   "cll": "Chileata",
+   "n": 19
+  },
+  {
+   "file": "g57.json",
+   "phl": "Chordata",
+   "cll": "",
+   "n": 18
+  },
+  {
+   "file": "g58.json",
+   "phl": "Proarticulata",
+   "cll": "",
+   "n": 17
+  },
+  {
+   "file": "g59.json",
+   "phl": "Brachiopoda",
+   "cll": "Kutorginata",
+   "n": 16
+  },
+  {
+   "file": "g60.json",
+   "phl": "Chaetognatha",
+   "cll": "",
+   "n": 15
+  },
+  {
+   "file": "g61.json",
+   "phl": "Onychophora",
+   "cll": "",
+   "n": 13
+  },
+  {
+   "file": "g62.json",
+   "phl": "Brachiopoda",
+   "cll": "Paterinata",
+   "n": 12
+  },
+  {
+   "file": "g63.json",
+   "phl": "Arthropoda",
+   "cll": "Megacheira",
+   "n": 11
+  },
+  {
+   "file": "g64.json",
+   "phl": "Arthropoda",
+   "cll": "Nektaspidida",
+   "n": 11
+  },
+  {
+   "file": "g65.json",
+   "phl": "Brachiopoda",
+   "cll": "Obolellata",
+   "n": 9
+  },
+  {
+   "file": "g66.json",
+   "phl": "Arthropoda",
+   "cll": "Pycnogonida",
+   "n": 7
+  },
+  {
+   "file": "g67.json",
+   "phl": "Arthropoda",
+   "cll": "Chilopoda",
+   "n": 6
+  },
+  {
+   "file": "g68.json",
+   "phl": "Chordata",
+   "cll": "Anaspida",
+   "n": 6
+  },
+  {
+   "file": "g69.json",
+   "phl": "Chordata",
+   "cll": "Cyclostomi",
+   "n": 6
+  },
+  {
+   "file": "g70.json",
+   "phl": "Chordata",
+   "cll": "Vetulicolida",
+   "n": 5
+  },
+  {
+   "file": "g71.json",
+   "phl": "Ctenophora",
+   "cll": "",
+   "n": 5
+  },
+  {
+   "file": "g72.json",
+   "phl": "Arthropoda",
+   "cll": "Marrellomorpha",
+   "n": 3
+  },
+  {
+   "file": "g73.json",
+   "phl": "Arthropoda",
+   "cll": "Symphyla",
+   "n": 3
+  },
+  {
+   "file": "g74.json",
+   "phl": "Chordata",
+   "cll": "Ascidiacea",
+   "n": 3
+  },
+  {
+   "file": "g75.json",
+   "phl": "Arthropoda",
+   "cll": "Remipedia",
+   "n": 1
+  },
+  {
+   "file": "g76.json",
+   "phl": "Arthropoda",
+   "cll": "Pauropoda",
+   "n": 1
+  },
+  {
+   "file": "g77.json",
+   "phl": "Arthropoda",
+   "cll": "Ichthyostraca",
+   "n": 1
+  },
+  {
+   "file": "g78.json",
+   "phl": "Chordata",
+   "cll": "Banffozoa",
+   "n": 1
+  },
+  {
+   "file": "g79.json",
+   "phl": "Chordata",
+   "cll": "Galeaspida",
+   "n": 1
+  },
+  {
+   "file": "g80.json",
+   "phl": "Chordata",
+   "cll": "Petromyzontida",
+   "n": 1
+  },
+  {
+   "file": "g81.json",
+   "phl": "Mollusca",
+   "cll": "Monoplacophora",
+   "n": 1
+  },
+  {
+   "file": "g82.json",
+   "phl": "Nemertea",
+   "cll": "",
+   "n": 1
+  },
+  {
+   "file": "g83.json",
+   "phl": "Tardigrada",
+   "cll": "",
+   "n": 1
+  },
+  {
+   "file": "g84.json",
+   "phl": "Entoprocta",
+   "cll": "",
+   "n": 1
+  },
+  {
+   "file": "g85.json",
+   "phl": "Acanthocephala",
+   "cll": "",
+   "n": 1
+  },
+  {
+   "file": "g86.json",
+   "phl": "Pogonophora",
+   "cll": "",
+   "n": 1
+  }
+ ]
+}
