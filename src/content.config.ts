@@ -66,4 +66,23 @@ const papers = defineCollection({
   }),
 });
 
-export const collections = { species, papers };
+/** 속설 검증: src/content/myths/<id>.json */
+const myths = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/myths' }),
+  schema: z.object({
+    id: z.string(),
+    order: z.number().int(),
+    /** 인터넷에 떠도는 이야기 그대로 */
+    claim: z.string(),
+    verdict: z.enum(['true', 'partly', 'false']),
+    /** 한 줄 판정 */
+    short: z.string(),
+    kid: z.string(),
+    pro: z.string(),
+    species: z.array(reference('species')),
+    /** 근거 논문. 정의에 관한 속설처럼 논문이 따로 필요 없으면 빈 배열 */
+    papers: z.array(reference('papers')),
+  }),
+});
+
+export const collections = { species, papers, myths };

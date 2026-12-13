@@ -7,7 +7,8 @@ import WorldMap from '../../components/WorldMap.astro';
 import { ERAS, ERA } from '../../data/eras';
 import { CLADES } from '../../data/tree';
 import { TIER } from '../../data/specimens';
-import { fmtSize, scholar, url } from '../../lib/util';
+import { fmtSize, scholar, url, shortCite } from '../../lib/util';
+import { VERDICT } from '../../data/verdicts';
 
 export async function getStaticPaths() {
   const all = (await getCollection('species')).sort((a, b) => a.data.order - b.data.order);
@@ -18,14 +19,12 @@ const d = entry.data;
 const e = ERA[d.era];
 const refs = (await getEntries(d.papers)).map((p) => p.data);
 const det = d.detail;
+const myths = (await getCollection('myths')).map((m) => m.data).filter((m) => m.species.some((s) => s.id === d.id)).sort((a, b) => a.order - b.order);
 /** 상세 정보 안에서 쓰는 논문 키 → "저자 연도" 짧은 인용 */
 const allPapers = Object.fromEntries((await getCollection('papers')).map((p) => [p.id, p.data]));
 const cite = (r: { id: string }) => {
   const p = allPapers[r.id];
-  // "Shubin, N. H., Daeschler, E. B. & Jenkins, F. A." → 성만 뽑기
-  const names = p.authors.replace(/ 외$/, '').split(/ & |, (?=\p{Lu}\p{Ll})/u).map((n) => n.split(',')[0].trim());
-  const who = / 외$/.test(p.authors) || names.length > 2 ? `${names[0]} 외` : names.join(' & ');
-  return { label: `${who} ${p.year}`, href: scholar(p.title), title: p.title };
+  return { label: shortCite(p.authors, p.year), href: scholar(p.title), title: p.title };
 };
 const sizeRows: [string, number, boolean][] = [['사람', 1.7, false], [d.ko, d.size, true], ['시내버스', 12, false]];
 const maxSize = Math.max(...sizeRows.map((r) => r[1]));
@@ -111,6 +110,13 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
         )}
       </section>
     )}
+    {myths.length > 0 && (
+      <section>
+        <h4>이런 이야기, 사실일까?</h4>
+        <ul class="sp-myths">{myths.map((m) => <li><a href={url(`/myths/#${m.id}`)}><span class="vd" style={`background:${VERDICT[m.verdict].c}`}>{VERDICT[m.verdict].n}</span>“{m.claim}”</a></li>)}</ul>
+      </section>
+    )}
+
     <section><h4>논쟁 중인 질문</h4><div class="debate">{d.debate}</div></section>
 
     <section>

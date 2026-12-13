@@ -1,0 +1,47 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { VERDICT } from '../data/verdicts';
+import { scholar, url, shortCite } from '../lib/util';
+const species = Object.fromEntries((await getCollection('species')).map((s) => [s.data.id, s.data]));
+const papers = Object.fromEntries((await getCollection('papers')).map((p) => [p.id, p.data]));
+const myths = (await getCollection('myths')).map((m) => m.data).sort((a, b) => a.order - b.order);
+const count = (v: string) => myths.filter((m) => m.verdict === v).length;
+---
+<Base title="속설 검증" description="인터넷에 떠도는 공룡·고생물 이야기를 논문 근거로 사실, 일부 사실, 틀림으로 판정했어요.">
+<section class="band">
+  <div class="wrap">
+    <h1>속설 검증</h1>
+    <p class="kidonly">인터넷이나 영화에서 들은 공룡 이야기, 정말일까요? 과학자들의 연구를 바탕으로 하나씩 확인해 봤어요.</p>
+    <p class="proonly">널리 퍼진 주장을 골라 근거 논문으로 판정했습니다. "일부 사실"은 주장의 핵심 일부만 맞거나 학계 의견이 갈리는 경우입니다.</p>
+    <div class="mfilter" role="group" aria-label="판정으로 거르기">
+      <button type="button" data-v="" aria-pressed="true">전체 {myths.length}</button>
+      {(['true', 'partly', 'false'] as const).map((v) => <button type="button" data-v={v} aria-pressed="false"><i style={`background:${VERDICT[v].c}`}></i>{VERDICT[v].n} {count(v)}</button>)}
+    </div>
+    <div class="myths">
+      {myths.map((m) => (
+        <article class="myth" id={m.id} data-v={m.verdict}>
+          <header>
+            <span class="vd" style={`background:${VERDICT[m.verdict].c}`}>{VERDICT[m.verdict].n}</span>
+            <h2>“{m.claim}”</h2>
+          </header>
+          <p class="short">{m.short}</p>
+          <p class="kidonly">{m.kid}</p>
+          <p class="proonly">{m.pro}</p>
+          {m.species.length > 0 && <p class="rel">관련 항목 {m.species.map((s) => <a href={url(`/species/${s.id}/`)}>{species[s.id].ko}</a>)}</p>}
+          {m.papers.length > 0
+            ? <p class="src">근거 {m.papers.map((r) => { const p = papers[r.id]; return <a href={scholar(p.title)} target="_blank" rel="noopener" title={p.title}>{shortCite(p.authors, p.year)}</a>; })}</p>
+            : <p class="src">근거 생물 분류의 정의에 관한 내용이에요.</p>}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+<script>
+  const btns = document.querySelectorAll<HTMLButtonElement>('.mfilter button');
+  btns.forEach((b) => b.addEventListener('click', () => {
+    btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    document.querySelectorAll<HTMLElement>('.myth').forEach((m) => { m.hidden = !!b.dataset.v && m.dataset.v !== b.dataset.v; });
+  }));
+</script>
+</Base>

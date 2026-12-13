@@ -1,0 +1,14 @@
+{
+  "order": 3,
+  "id": "pterosaur-ichthyosaur-dinosaur",
+  "claim": "익룡과 어룡도 공룡이다",
+  "verdict": "false",
+  "short": "같은 시대에 살았지만 공룡과는 다른 무리예요.",
+  "kid": "하늘을 나는 익룡과 바다의 어룡은 공룡과 같은 시대에 살았지만 공룡이 아니에요. 공룡은 다리가 몸 아래로 곧게 뻗어 땅 위를 걷는 동물이에요. 익룡은 공룡의 사촌, 어룡은 그보다 먼 친척이에요.",
+  "pro": "공룡(Dinosauria)은 골반과 다리 구조로 정의되는 무리로, 땅 위를 걷는 동물이다. 익룡은 공룡과 함께 조중룡류(Ornithodira)에 드는 자매 무리이고, 어룡은 그보다 훨씬 먼 바다 파충류다. 반대로 새는 공룡 안에 든다.",
+  "species": [
+    "quetzalcoatlus",
+    "stenopterygius"
+  ],
+  "papers": []
+}

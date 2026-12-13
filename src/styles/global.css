@@ -207,3 +207,21 @@ html[data-mode=pro] .kidonly{display:none}
 td a+a::before{content:", "}
 .wmap .mn{font:800 20px "Gothic A1",sans-serif;fill:#fff}
 .sites{margin:8px 0 0;padding-left:22px;font-size:15px}
+
+/* 속설 검증 */
+.mfilter{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.mfilter button{font:inherit;font-size:14px;font-weight:700;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.mfilter button i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.mfilter button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.myths{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.myth{background:var(--chip);border-radius:16px;padding:18px 20px;scroll-margin-top:90px}
+.myth:target{outline:3px solid var(--acc)}
+.myth header{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.myth h2{font-size:19px;line-height:1.4;margin:0}
+.vd{display:inline-block;color:#fff;font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.myth .short{font-weight:700;margin:10px 0 6px}
+.myth p{margin:6px 0}
+.myth .rel,.myth .src{font-size:14px;color:var(--soft)}
+.myth .rel a,.myth .src a{margin-left:8px}
+.sp-myths{list-style:none;margin:0;padding:0}
+.sp-myths li{margin-bottom:8px}.sp-myths .vd{margin-right:8px}
