@@ -22,6 +22,15 @@
   "pro": "방사치목(Radiodonta)의 대표 속으로 절지동물 줄기군에 속한다. 앞부속지, 원형 구기(oral cone), 측엽이 하나의 개체임이 Whittington & Briggs(1985)에서 정리되었다.",
   "debate": "단단한 삼엽충을 부숴 먹었다는 통념과 달리, 2023년 생체역학 모델링은 앞부속지가 단단한 먹이보다 빠르고 부드러운 먹이 사냥에 적합했다고 본다.",
   "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
   "silhouette": "arthro",
   "papers": [
     "whiteaves-1892",

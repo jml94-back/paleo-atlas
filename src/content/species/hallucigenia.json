@@ -22,6 +22,15 @@
   "pro": "엽족동물(lobopodian)로 유조동물(발톱벌레)과 가까운 범절지동물 줄기군. Conway Morris(1977)의 최초 복원은 상하가 뒤집혔고, Ramsköld & Hou(1991)가 바로잡았다. Smith & Caron(2015)이 머리 쪽을 확정하고 인두 이빨을 보고했다.",
   "debate": "유조동물 줄기군 안에서의 정확한 위치는 연구에 따라 다르다.",
   "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "기타",
+    "size": "소형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
   "silhouette": "worm",
   "papers": [
     "conway-morris-1977",

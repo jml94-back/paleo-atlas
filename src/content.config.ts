@@ -21,6 +21,16 @@ const species = defineCollection({
     /** 미터. 0이면 크기 정보 없음(사건 항목) */
     size: z.number(),
     sizeLabel: z.string(),
+    /** 도감 태그. 크기 구분 기준은 src/data/tags.ts 의 SIZE_RULE */
+    tags: z.object({
+      diet: z.enum(['육식', '초식', '잡식', '기타']).nullable(),
+      size: z.enum(['소형', '중형', '대형']).nullable(),
+      habitat: z.array(z.enum(['육상', '해양', '물가', '비행'])),
+      traits: z.array(z.enum(['깃털', '역대 최대급', '한국 발견', '대멸종 생존', '대멸종'])),
+      /** 학계에서 논쟁 중인 태그 묶음. 카드에 점선과 설명으로 표시 */
+      disputed: z.array(z.enum(['diet', 'size', 'habitat'])),
+      note: z.string().optional(),
+    }),
     silhouette: z.string(),
     /** 계통 경로. 마지막 값이 계통수에서 붙는 가지. 빈 배열이면 계통수 밖(사건) */
     clade: z.array(z.string()),

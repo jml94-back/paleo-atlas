@@ -1,5 +1,5 @@
 /** 홈 도감: 검색·필터·보기 전환. 서버에서 그린 카드/계통수/지도 점을 data-id로 숨기거나 흐리게 한다 */
-type Entry = { era: string; grp: string; diet: string; tier: number; text: string };
+type Entry = { era: string; grp: string; tier: number; tags: string[]; text: string };
 const ERA_NAMES: Record<string, string> = {};
 const TIER = ['', '단 1점', '몇~십여 점', '수십~수백 점', '수천 점 이상'];
 
@@ -7,16 +7,22 @@ export function initCatalog() {
   const idx: Record<string, Entry> = JSON.parse(document.getElementById('search-index')!.textContent || '{}');
   document.querySelectorAll<HTMLButtonElement>('#tl button').forEach((b) => (ERA_NAMES[b.dataset.era!] = b.querySelector('.nm')!.textContent || ''));
   const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
-  const st = { era: '', q: '', g: '', d: '', s: '', view: 'era' };
+  const st = { era: '', q: '', g: '', s: '', view: 'era' };
+  /** 고른 태그 "묶음:값". 묶음 안은 또는, 묶음끼리는 그리고 */
+  const tags = new Set<string>(new URLSearchParams(location.search).getAll('tag'));
   try { const v = localStorage.getItem('paleo-view'); if (v === 'era' || v === 'tree' || v === 'all') st.view = v; } catch (e) {}
 
-  const dietKey = (x: string) => (/^육식/.test(x) ? '육식' : /^초식/.test(x) ? '초식' : /^잡식/.test(x) ? '잡식' : '기타');
+  const tagOk = (have: string[]) => {
+    const byGroup = new Map<string, string[]>();
+    tags.forEach((t) => { const g = t.split(':')[0]; byGroup.set(g, [...(byGroup.get(g) ?? []), t]); });
+    return [...byGroup.values()].every((want) => want.some((t) => have.includes(t)));
+  };
   const match = (id: string) => {
     const d = idx[id];
     if (!d) return false;
     if (st.era && d.era !== st.era) return false;
     if (st.g && d.grp !== st.g) return false;
-    if (st.d && dietKey(d.diet) !== st.d) return false;
+    if (tags.size && !tagOk(d.tags)) return false;
     if (st.s && String(d.tier) !== st.s) return false;
     if (st.q && !d.text.includes(st.q.toLowerCase())) return false;
     return true;
@@ -38,7 +44,8 @@ export function initCatalog() {
     const chips: [string, string][] = [];
     if (st.era) chips.push(['era', ERA_NAMES[st.era]]);
     if (st.g) chips.push(['g', st.g]);
-    if (st.d) chips.push(['d', st.d]);
+    tags.forEach((t) => chips.push(['tag:' + t, '#' + t.split(':')[1]]));
+    document.querySelectorAll<HTMLButtonElement>('#tagbar [data-tag]').forEach((b) => b.setAttribute('aria-pressed', String(tags.has(b.dataset.tag!))));
     if (st.s) chips.push(['s', '표본 ' + TIER[+st.s]]);
     if (st.q) chips.push(['q', `"${st.q}"`]);
     const af = $('#af');
@@ -65,16 +72,25 @@ export function initCatalog() {
   });
   $<HTMLInputElement>('#q').addEventListener('input', (e) => { st.q = (e.target as HTMLInputElement).value.trim(); render(); });
   $<HTMLSelectElement>('#fg').addEventListener('change', (e) => { st.g = (e.target as HTMLSelectElement).value; render(); });
-  $<HTMLSelectElement>('#fd').addEventListener('change', (e) => { st.d = (e.target as HTMLSelectElement).value; render(); });
+  $('#tagbar').addEventListener('click', (ev) => {
+    const b = (ev.target as HTMLElement).closest<HTMLButtonElement>('[data-tag]');
+    if (!b) return;
+    const t = b.dataset.tag!;
+    if (tags.has(t)) tags.delete(t); else tags.add(t);
+    render();
+  });
   $<HTMLSelectElement>('#fs').addEventListener('change', (e) => { st.s = (e.target as HTMLSelectElement).value; render(); });
   $('#af').addEventListener('click', (ev) => {
     const b = (ev.target as HTMLElement).closest<HTMLButtonElement>('button');
     if (!b) return;
-    const k = b.dataset.clear as keyof typeof st;
+    const c = b.dataset.clear!;
+    if (c.startsWith('tag:')) { tags.delete(c.slice(4)); render(); return; }
+    const k = c as keyof typeof st;
     st[k] = '';
-    const field = { q: '#q', g: '#fg', d: '#fd', s: '#fs' }[k as string];
+    const field = { q: '#q', g: '#fg', s: '#fs' }[k as string];
     if (field) $<HTMLInputElement>(field).value = '';
     render();
   });
   render();
+  if (tags.size) $('#catalog').scrollIntoView();
 }

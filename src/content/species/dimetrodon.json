@@ -24,6 +24,15 @@
   "pro": "단궁류 반룡류(pelycosaur) 스페나코돈과. 측두창이 하나인 단궁류로 포유류 계통에 속한다. 이빨 미세구조 연구에서 톱니형 이빨이 시간에 따라 다양해졌음이 밝혀졌다.",
   "debate": "돛의 기능: 체온 조절(Bramwell & Fellgett 1973) 가설이 유명하지만, 과시용 신호라는 해석도 꾸준히 제기된다.",
   "sizeLabel": "몸길이(큰 종)",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
   "silhouette": "sail",
   "papers": [
     "cope-1878",

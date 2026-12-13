@@ -17,6 +17,15 @@
   "pro": "Alvarez 외(1980)가 경계층 이리듐 이상을 근거로 충돌설을 제안했고, 칙술루브 충돌구 확인(Hildebrand 외 1991)과 종합 검토(Schulte 외 2010)로 주원인으로 자리 잡았다.",
   "debate": "인도 데칸 트랩 화산 분출의 역할: 고정밀 연대 측정 두 연구(Schoene 외 2019, Sprain 외 2019)가 분출 시기와 멸종의 관계를 서로 다르게 해석했다.",
   "sizeLabel": "",
+  "tags": {
+    "diet": null,
+    "size": null,
+    "habitat": [],
+    "traits": [
+      "대멸종"
+    ],
+    "disputed": []
+  },
   "silhouette": "meteor",
   "papers": [
     "alvarez-1980",

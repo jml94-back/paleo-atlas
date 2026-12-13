@@ -10,6 +10,7 @@ import { TREE } from '../data/tree';
 import { GLOSSARY } from '../data/glossary';
 import { TIER } from '../data/specimens';
 import { url } from '../lib/util';
+import { TAG_GROUPS, TAG_SYNONYMS, SIZE_RULE, tagList } from '../data/tags';
 
 const species = (await getCollection('species')).map((s) => s.data).sort((a, b) => a.order - b.order);
 const papers = await getCollection('papers');
@@ -56,8 +57,19 @@ const events = species.filter((d) => !d.clade.length);
     <div class="tools">
       <input id="q" type="search" placeholder="이름, 학명, 산지, 논문 저자로 찾기" aria-label="검색" />
       <select id="fg" aria-label="무리"><option value="">모든 무리</option>{groups.map((g) => <option>{g}</option>)}</select>
-      <select id="fd" aria-label="먹이"><option value="">모든 먹이</option><option>육식</option><option>초식</option><option>잡식</option><option>기타</option></select>
       <select id="fs" aria-label="표본 수"><option value="">표본 수 전체</option>{[1, 2, 3, 4].map((t) => <option value={t}>{TIER[t]}</option>)}</select>
+    </div>
+    <div class="tagbar" id="tagbar">
+      {TAG_GROUPS.map((g) => (
+        <div class="tg" role="group" aria-label={g.n}>
+          <span class="tgn">{g.n}</span>
+          {g.vals.map((v) => {
+            const n = species.filter((d) => tagList(d.tags).some(([k, x]) => k === g.k && x === v)).length;
+            return n > 0 && <button type="button" data-tag={`${g.k}:${v}`} aria-pressed="false">#{v} <small>{n}</small></button>;
+          })}
+        </div>
+      ))}
+      <p class="tagnote">같은 묶음에서 여러 개를 고르면 "또는", 다른 묶음끼리는 "그리고"로 찾아요. 물음표(?)가 붙은 태그는 학계에서 논쟁 중이에요. 크기: {SIZE_RULE}</p>
     </div>
     <div class="tabs" role="group" aria-label="보는 방식">
       <button type="button" data-v="era" aria-pressed="true">시대별</button>
@@ -115,8 +127,9 @@ const events = species.filter((d) => !d.clade.length);
 </section>
 
 <script type="application/json" id="search-index" set:html={JSON.stringify(Object.fromEntries(species.map((d) => [d.id, {
-  era: d.era, grp: d.grp, diet: d.diet, tier: d.specimens?.tier ?? 0,
-  text: [d.ko, d.sci, d.mean, d.loc, d.grp, d.kid, d.pro, ...papers.filter((p) => p.data.species.includes(d.id)).map((p) => `${p.data.authors} ${p.data.title} ${p.data.journal}`)].join(' ').toLowerCase(),
+  era: d.era, grp: d.grp, tier: d.specimens?.tier ?? 0,
+  tags: tagList(d.tags).map(([k, v]) => `${k}:${v}`),
+  text: [d.ko, d.sci, d.mean, d.loc, d.grp, d.diet, d.kid, d.pro, ...tagList(d.tags).map(([, v]) => TAG_SYNONYMS[v] ?? v), ...papers.filter((p) => p.data.species.includes(d.id)).map((p) => `${p.data.authors} ${p.data.title} ${p.data.journal}`)].join(' ').toLowerCase(),
 }])))} />
 <script>
   import { initCatalog } from '../scripts/catalog';

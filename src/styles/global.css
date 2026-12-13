@@ -225,3 +225,18 @@ td a+a::before{content:", "}
 .myth .rel a,.myth .src a{margin-left:8px}
 .sp-myths{list-style:none;margin:0;padding:0}
 .sp-myths li{margin-bottom:8px}.sp-myths .vd{margin-right:8px}
+
+/* 태그 */
+.tagbar{display:flex;flex-direction:column;gap:8px;margin:12px 0 4px}
+.tg{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tgn{font-size:13px;font-weight:800;color:var(--soft);min-width:56px}
+.tg button{font:inherit;font-size:14px;font-weight:700;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.tg button small{font-weight:400;color:var(--soft);margin-left:2px}
+.tg button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}.tg button[aria-pressed="true"] small{color:#fff}
+.tagnote{font-size:13px;color:var(--soft);margin:2px 0 0}
+.ttags{margin-top:6px}
+.tt{display:inline-block;font-size:13px;font-weight:700;color:var(--acc);margin-right:8px}
+.tt.dis{border-bottom:1px dashed currentColor}
+.sp-tags{display:flex;flex-wrap:wrap;gap:6px 4px;align-items:center}
+.sp-tags .tt{font-size:15px;text-decoration:none}
+.sp-tags .tnote{flex-basis:100%;font-size:14px;color:var(--soft);margin:4px 0 0}

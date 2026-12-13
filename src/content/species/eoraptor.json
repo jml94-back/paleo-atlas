@@ -27,6 +27,18 @@
   "pro": "최초 기재(Sereno 외 1993)에서는 기저 용반류 또는 수각류로 보았으나, Eodromaeus 기재와 함께 이뤄진 계통 분석(Martinez 외 2011)에서 기저 용각아목으로 재배치되었다.",
   "debate": "초기 공룡의 계통은 표본이 적어 분석마다 위치가 흔들린다.",
   "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "잡식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "diet"
+    ],
+    "note": "이빨 모양으로 잡식을 추정해요."
+  },
   "silhouette": "theropod",
   "papers": [
     "sereno-1993",

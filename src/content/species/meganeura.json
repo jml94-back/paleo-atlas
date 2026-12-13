@@ -22,6 +22,17 @@
   "pro": "원시 잠자리류 메가니소프테라(griffinfly). 고생대 후기 대기 산소 농도 상승이 곤충 거대화를 가능하게 했다는 가설(Graham 외 1995)의 상징적 사례.",
   "debate": "Clapham & Karr(2012)는 곤충 최대 크기가 쥐라기 말 이후 산소와 무관하게 줄었고, 새(나는 포식자)의 등장이 영향을 줬다고 분석했다.",
   "sizeLabel": "날개 편 길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "비행"
+    ],
+    "traits": [
+      "역대 최대급"
+    ],
+    "disputed": []
+  },
   "silhouette": "insect",
   "papers": [
     "graham-1995",

@@ -21,6 +21,15 @@
   "pro": "판피류(Placodermi) 관절목(Arthrodira). 4절 링크 모델로 계산한 입 벌림 속도와 교합력이 현생 어류 최상위권으로 평가되었다.",
   "debate": "몸길이: 오래 쓰인 6~10 m 추정에 대해 Engelman(2023)은 머리-몸 비율 기반 새 방법으로 약 3.4 m를 제시했다.",
   "sizeLabel": "몸길이(최신 추정)",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
   "silhouette": "placo",
   "papers": [
     "anderson-2007",

@@ -25,6 +25,15 @@
   "pro": "어룡류 Thunnosauria. 연조직 보존 표본에서 피하 지방층(blubber)과 역그늘 색소 분포가 확인되어 항온성과 위장색을 시사했다. 어룡류 태생은 트라이아스기 초 Chaohusaurus 배아 화석에서도 확인된다.",
   "debate": "해양 파충류 태생의 기원이 육상에서 시작됐는지(머리부터 출산)에 대한 해석이 이어진다.",
   "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
   "silhouette": "ichthy",
   "papers": [
     "lindgren-2018",

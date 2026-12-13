@@ -28,6 +28,20 @@
   "pro": "기저 신각룡류(Neoceratopsia). 꼬리 신경극이 매우 높은 것이 특징이며, 아시아 각룡류 진화를 이해하는 표본으로 다뤄진다.",
   "debate": "높은 꼬리 신경극의 기능(수영, 과시 등)은 확정되지 않았다.",
   "sizeLabel": "몸길이(추정)",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [
+      "한국 발견"
+    ],
+    "disputed": [
+      "habitat"
+    ],
+    "note": "높은 꼬리 가시로 헤엄을 쳤을 가능성도 제기되었어요."
+  },
   "silhouette": "cera",
   "papers": [
     "lee-2011"

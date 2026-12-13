@@ -9,6 +9,7 @@ import { CLADES } from '../../data/tree';
 import { TIER } from '../../data/specimens';
 import { fmtSize, scholar, url, shortCite } from '../../lib/util';
 import { VERDICT } from '../../data/verdicts';
+import { tagList } from '../../data/tags';
 
 export async function getStaticPaths() {
   const all = (await getCollection('species')).sort((a, b) => a.data.order - b.data.order);
@@ -47,6 +48,11 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
       <div><span>먹이</span><b>{d.diet}</b></div>
       {d.size > 0 && <div><span>{d.sizeLabel}</span><b>{fmtSize(d.size)}</b></div>}
       <div><span>발견 장소</span><b>{d.loc}</b></div>
+    </section>
+
+    <section class="sp-tags">
+      {tagList(d.tags).map(([g, v]) => { const dis = d.tags.disputed.includes(g); return <a class={dis ? 'tt dis' : 'tt'} href={url(`/?tag=${encodeURIComponent(`${g}:${v}`)}#catalog`)} title={`#${v} 태그가 붙은 생물 보기`}>#{v}{dis && '?'}</a>; })}
+      {d.tags.note && <p class="tnote">{d.tags.note}</p>}
     </section>
 
     {d.specimens && (

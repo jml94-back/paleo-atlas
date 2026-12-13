@@ -28,6 +28,15 @@
   "pro": "각룡과 카스모사우루스아과. 두개골 병변 분석에서 동종 간 뿔 싸움 증거가 보고되었다.",
   "debate": "Scannella & Horner(2010)는 토로사우루스가 트리케라톱스의 다 자란 모습이라고 주장했고, Longrich & Field(2012)는 별개 속이라고 반박했다.",
   "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "대형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
   "silhouette": "cera",
   "papers": [
     "marsh-1889",

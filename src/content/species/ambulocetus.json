@@ -26,6 +26,15 @@
   "pro": "초기 고래류(Archaeoceti). 뒷다리로 헤엄치는 운동 방식이 보고되었다. 인도의 Indohyus 연구는 고래가 수생 경향의 우제류에서 기원했음을 보여 준다.",
   "debate": "초기 고래류 사이의 정확한 분기 순서는 계속 수정되고 있다.",
   "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
   "silhouette": "whale",
   "papers": [
     "thewissen-1994",

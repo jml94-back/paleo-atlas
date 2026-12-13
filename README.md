@@ -30,7 +30,7 @@ npm run preview  # 빌드 결과 미리보기
 ## 항목 추가하기
 
 1. 근거 논문마다 `src/content/papers/<저자-연도>.json`을 만듭니다.
-2. `src/content/species/<id>.json`을 만들고 `papers`에 논문 키를 적습니다. 기존 파일을 복사해서 고치면 편해요.
+2. `src/content/species/<id>.json`을 만들고 `papers`에 논문 키를 적습니다. 기존 파일을 복사해서 고치면 편해요. `tags`(먹이·크기·사는 곳·특징)는 `src/data/tags.ts`의 기준을 따르고, 학계에서 논쟁 중인 묶음은 `disputed`와 `note`에 적습니다.
 3. 깊이 탐구 모드의 `detail`(명명, 기준 표본, 지층, 특징, 숫자, 연구사)을 채웁니다. 숫자와 연구사 항목에는 근거 논문 키(`refs`)를 답니다. 근거 논문이 서재에 없으면 숫자 옆에 출처를 직접 적습니다.
 4. 계통수에 새 가지가 필요하면 `src/data/tree.ts`에 추가하고, 항목의 `clade` 배열 마지막 값을 그 가지 키로 둡니다.
 5. `age`(옛 지도 시점, Ma 정수)를 정하고 `npm run paleogeo`로 옛 해안선과 산지 좌표를 받습니다(인터넷 필요, 결과 파일을 함께 커밋).
