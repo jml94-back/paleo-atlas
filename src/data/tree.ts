@@ -60,6 +60,11 @@ export const TREE:Clade={
    "l": "Vertebrata",
    "c": [
     {
+     "k": "agnath",
+     "n": "갑주어(턱 없는 물고기)",
+     "l": "Pteraspidomorphi"
+    },
+    {
      "k": "placo",
      "n": "판피류",
      "l": "Placodermi"
@@ -98,7 +103,19 @@ export const TREE:Clade={
               {
                "k": "mam",
                "n": "포유류",
-               "l": "Mammalia"
+               "l": "Mammalia",
+               "c": [
+                {
+                 "k": "ceta",
+                 "n": "고래류",
+                 "l": "Cetacea"
+                },
+                {
+                 "k": "prim",
+                 "n": "영장류",
+                 "l": "Primates"
+                }
+               ]
               }
              ]
             }
@@ -160,6 +177,12 @@ export const TREE:Clade={
                  "n": "조반목",
                  "l": "Ornithischia",
                  "c": [
+                  {
+                   "k": "thyreo",
+                   "n": "곡룡류",
+                   "l": "Ankylosauria",
+                   "d": "갑옷공룡"
+                  },
                   {
                    "k": "cera",
                    "n": "각룡류",
