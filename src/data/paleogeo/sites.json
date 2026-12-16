@@ -1,7 +1,7 @@
 {
  "model": "MERDITH2021",
  "source": "https://gws.gplates.org",
- "fetched": "2026-12-13",
+ "fetched": "2026-12-16",
  "sites": {
   "aegirocassis": {
    "age": 478,
@@ -55,6 +55,19 @@
     [
      -36.8,
      35.5
+    ]
+   ]
+  },
+  "deinocheirus": {
+   "age": 70,
+   "sites": [
+    [
+     97.4,
+     42.8
+    ],
+    [
+     96.7,
+     43
     ]
    ]
   },
@@ -119,6 +132,19 @@
     ]
    ]
   },
+  "gigantopithecus": {
+   "age": 0,
+   "sites": [
+    [
+     107.4,
+     22.4
+    ],
+    [
+     107,
+     23.9
+    ]
+   ]
+  },
   "guiyu": {
    "age": 425,
    "sites": [
@@ -132,6 +158,28 @@
    "age": 508,
    "sites": [
     null
+   ]
+  },
+  "helicoprion": {
+   "age": 270,
+   "sites": [
+    [
+     -31.5,
+     19.1
+    ]
+   ]
+  },
+  "ichthyotitan": {
+   "age": 202,
+   "sites": [
+    [
+     14,
+     33.3
+    ],
+    [
+     14.1,
+     33.4
+    ]
    ]
   },
   "inostrancevia": {
@@ -255,12 +303,27 @@
     ]
    ]
   },
+  "opabinia": {
+   "age": 508,
+   "sites": [
+    null
+   ]
+  },
   "patagotitan": {
    "age": 101,
    "sites": [
     [
      -35.4,
      -44.5
+    ]
+   ]
+  },
+  "perucetus": {
+   "age": 39,
+   "sites": [
+    [
+     -64.7,
+     -19.7
     ]
    ]
   },
@@ -286,12 +349,30 @@
     ]
    ]
   },
+  "sacabambaspis": {
+   "age": 460,
+   "sites": [
+    [
+     -163.7,
+     -32.1
+    ]
+   ]
+  },
   "sinosauropteryx": {
    "age": 125,
    "sites": [
     [
      141.9,
      50.2
+    ]
+   ]
+  },
+  "spicomellus": {
+   "age": 166,
+   "sites": [
+    [
+     11.1,
+     21
     ]
    ]
   },
