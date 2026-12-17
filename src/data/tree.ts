@@ -11,6 +11,17 @@ export const TREE:Clade={
    "l": "계통 위치 논쟁 중"
   },
   {
+   "k": "lopho",
+   "n": "촉수담륜동물(연체동물·환형동물 무리)",
+   "l": "Lophotrochozoa"
+  },
+  {
+   "k": "chord",
+   "n": "척삭동물 줄기 무리",
+   "l": "Chordata",
+   "d": "척추동물의 먼 친척"
+  },
+  {
    "k": "ecdy",
    "n": "탈피동물",
    "l": "Ecdysozoa",
@@ -179,9 +190,9 @@ export const TREE:Clade={
                  "c": [
                   {
                    "k": "thyreo",
-                   "n": "곡룡류",
-                   "l": "Ankylosauria",
-                   "d": "갑옷공룡"
+                   "n": "장순아목",
+                   "l": "Thyreophora",
+                   "d": "갑옷·골판 공룡"
                   },
                   {
                    "k": "cera",
