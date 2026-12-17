@@ -144,6 +144,16 @@ export const TREE:Clade={
              "l": "Ichthyosauria"
             },
             {
+             "k": "plesio",
+             "n": "수장룡",
+             "l": "Plesiosauria"
+            },
+            {
+             "k": "testud",
+             "n": "거북",
+             "l": "Testudinata"
+            },
+            {
              "k": "squam",
              "n": "유린류(뱀·도마뱀)",
              "l": "Squamata"
