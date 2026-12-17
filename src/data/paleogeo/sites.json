@@ -3,6 +3,15 @@
  "source": "https://gws.gplates.org",
  "fetched": "2026-12-17",
  "sites": {
+  "abelisaurus": {
+   "age": 81,
+   "sites": [
+    [
+     -45.2,
+     -42.5
+    ]
+   ]
+  },
   "acanthostega": {
    "age": 365,
    "sites": [
@@ -18,6 +27,24 @@
     [
      -42.7,
      36.7
+    ]
+   ]
+  },
+  "acrophoca": {
+   "age": 7,
+   "sites": [
+    [
+     -73.5,
+     -16.8
+    ]
+   ]
+  },
+  "acutiramus": {
+   "age": 420,
+   "sites": [
+    [
+     -88.2,
+     -28
     ]
    ]
   },
@@ -57,6 +84,24 @@
     ]
    ]
   },
+  "aetiocetus": {
+   "age": 25,
+   "sites": [
+    [
+     -109.4,
+     47.4
+    ]
+   ]
+  },
+  "afrovenator": {
+   "age": 164,
+   "sites": [
+    [
+     12.7,
+     1.2
+    ]
+   ]
+  },
   "alamosaurus": {
    "age": 67,
    "sites": [
@@ -70,12 +115,30 @@
     ]
    ]
   },
+  "albertonectes": {
+   "age": 74,
+   "sites": [
+    [
+     -69.7,
+     57.6
+    ]
+   ]
+  },
   "albertosaurus": {
    "age": 70,
    "sites": [
     [
      -69,
      60.5
+    ]
+   ]
+  },
+  "alioramus": {
+   "age": 70,
+   "sites": [
+    [
+     96.9,
+     42.5
     ]
    ]
   },
@@ -128,6 +191,15 @@
     ]
    ]
   },
+  "amplectobelua": {
+   "age": 518,
+   "sites": [
+    [
+     99.3,
+     -21.4
+    ]
+   ]
+  },
   "anchiornis": {
    "age": 160,
    "sites": [
@@ -159,6 +231,15 @@
     ]
    ]
   },
+  "anhanguera": {
+   "age": 110,
+   "sites": [
+    [
+     -1.1,
+     -7.6
+    ]
+   ]
+  },
   "ankylosaurus": {
    "age": 67,
    "sites": [
@@ -178,6 +259,24 @@
     null
    ]
   },
+  "anteosaurus": {
+   "age": 261,
+   "sites": [
+    [
+     -30.1,
+     -56.5
+    ]
+   ]
+  },
+  "anurognathus": {
+   "age": 150,
+   "sites": [
+    [
+     37.9,
+     31.1
+    ]
+   ]
+  },
   "anzu": {
    "age": 66,
    "sites": [
@@ -193,6 +292,15 @@
     [
      -33.6,
      34.9
+    ]
+   ]
+  },
+  "appalachiosaurus": {
+   "age": 77,
+   "sites": [
+    [
+     -50.8,
+     33.9
     ]
    ]
   },
@@ -304,6 +412,15 @@
     ]
    ]
   },
+  "asteriornis": {
+   "age": 67,
+   "sites": [
+    [
+     12.5,
+     40
+    ]
+   ]
+  },
   "astraspis": {
    "age": 455,
    "sites": [
@@ -323,6 +440,24 @@
     [
      99.7,
      12.5
+    ]
+   ]
+  },
+  "aucasaurus": {
+   "age": 81,
+   "sites": [
+    [
+     -46,
+     -41.4
+    ]
+   ]
+  },
+  "aurornis": {
+   "age": 160,
+   "sites": [
+    [
+     149.7,
+     54.9
     ]
    ]
   },
@@ -355,6 +490,12 @@
      -50.7,
      -43.7
     ]
+   ]
+  },
+  "aysheaia": {
+   "age": 508,
+   "sites": [
+    null
    ]
   },
   "bagaceratops": {
@@ -429,6 +570,15 @@
     ]
    ]
   },
+  "bistahieversor": {
+   "age": 75,
+   "sites": [
+    [
+     -72,
+     43.8
+    ]
+   ]
+  },
   "borealopelta": {
    "age": 111,
    "sites": [
@@ -444,6 +594,19 @@
     [
      -50.2,
      -28.3
+    ]
+   ]
+  },
+  "brachauchenius": {
+   "age": 92,
+   "sites": [
+    [
+     -54,
+     42.3
+    ],
+    [
+     4.8,
+     21.9
     ]
    ]
   },
@@ -469,6 +632,15 @@
     ]
    ]
   },
+  "bradysaurus": {
+   "age": 263,
+   "sites": [
+    [
+     -29.8,
+     -57.1
+    ]
+   ]
+  },
   "brontosaurus": {
    "age": 152,
    "sites": [
@@ -485,6 +657,12 @@
      -36.5,
      -41.5
     ]
+   ]
+  },
+  "burgessia": {
+   "age": 508,
+   "sites": [
+    null
    ]
   },
   "camarasaurus": {
@@ -621,6 +799,15 @@
     ]
    ]
   },
+  "chaohusaurus": {
+   "age": 248,
+   "sites": [
+    [
+     128,
+     30.8
+    ]
+   ]
+  },
   "charnia": {
    "age": 560,
    "sites": [
@@ -636,6 +823,15 @@
     [
      -66.8,
      58
+    ]
+   ]
+  },
+  "chindesaurus": {
+   "age": 212,
+   "sites": [
+    [
+     -39.1,
+     7.7
     ]
    ]
   },
@@ -746,12 +942,56 @@
     ]
    ]
   },
+  "cotylorhynchus": {
+   "age": 275,
+   "sites": [
+    [
+     -26,
+     6.9
+    ],
+    [
+     -26.2,
+     6.3
+    ]
+   ]
+  },
+  "crassigyrinus": {
+   "age": 330,
+   "sites": [
+    [
+     9.7,
+     4
+    ],
+    [
+     9.5,
+     4.2
+    ]
+   ]
+  },
   "cryolophosaurus": {
    "age": 190,
    "sites": [
     [
      52.4,
      -61.3
+    ]
+   ]
+  },
+  "ctenochasma": {
+   "age": 150,
+   "sites": [
+    [
+     37.7,
+     31.1
+    ]
+   ]
+  },
+  "cymbospondylus": {
+   "age": 243,
+   "sites": [
+    [
+     -38.8,
+     18.8
     ]
    ]
   },
@@ -805,6 +1045,15 @@
     [
      10.9,
      39.8
+    ]
+   ]
+  },
+  "darwinopterus": {
+   "age": 160,
+   "sites": [
+    [
+     149.7,
+     54.9
     ]
    ]
   },
@@ -874,6 +1123,15 @@
     ]
    ]
   },
+  "desmostylus": {
+   "age": 15,
+   "sites": [
+    [
+     -113.4,
+     40.1
+    ]
+   ]
+  },
   "diabloceratops": {
    "age": 81,
    "sites": [
@@ -905,12 +1163,34 @@
     ]
    ]
   },
+  "dicynodon": {
+   "age": 254,
+   "sites": [
+    [
+     -23.7,
+     -58.4
+    ]
+   ]
+  },
   "didelphodon": {
    "age": 67,
    "sites": [
     [
      -67.1,
      54.7
+    ]
+   ]
+  },
+  "diictodon": {
+   "age": 255,
+   "sites": [
+    [
+     -25.9,
+     -57
+    ],
+    [
+     9.6,
+     -50.8
     ]
    ]
   },
@@ -1012,6 +1292,15 @@
     ]
    ]
   },
+  "dolichorhynchops": {
+   "age": 85,
+   "sites": [
+    [
+     -60.1,
+     43.4
+    ]
+   ]
+  },
   "dorudon": {
    "age": 37,
    "sites": [
@@ -1052,6 +1341,15 @@
     ]
    ]
   },
+  "dromornis": {
+   "age": 8,
+   "sites": [
+    [
+     134.9,
+     -25.3
+    ]
+   ]
+  },
   "dryosaurus": {
    "age": 151,
    "sites": [
@@ -1062,6 +1360,15 @@
     [
      -36.6,
      37.6
+    ]
+   ]
+  },
+  "dryptosaurus": {
+   "age": 67,
+   "sites": [
+    [
+     -40.8,
+     38.5
     ]
    ]
   },
@@ -1114,12 +1421,30 @@
     ]
    ]
   },
+  "effigia": {
+   "age": 210,
+   "sites": [
+    [
+     -36.3,
+     8.6
+    ]
+   ]
+  },
   "einiosaurus": {
    "age": 75,
    "sites": [
     [
      -69.6,
      56.7
+    ]
+   ]
+  },
+  "ekrixinatosaurus": {
+   "age": 100,
+   "sites": [
+    [
+     -35,
+     -39.6
     ]
    ]
   },
@@ -1138,6 +1463,19 @@
     [
      44.5,
      48.7
+    ]
+   ]
+  },
+  "enaliarctos": {
+   "age": 23,
+   "sites": [
+    [
+     -107.1,
+     37.7
+    ],
+    [
+     -111.4,
+     41.6
     ]
    ]
   },
@@ -1160,6 +1498,24 @@
     [
      86.5,
      -1.9
+    ]
+   ]
+  },
+  "eoabelisaurus": {
+   "age": 178,
+   "sites": [
+    [
+     -17.7,
+     -49.9
+    ]
+   ]
+  },
+  "eoalulavis": {
+   "age": 126,
+   "sites": [
+    [
+     20.2,
+     29.2
     ]
    ]
   },
@@ -1199,6 +1555,15 @@
     ]
    ]
   },
+  "eotyrannus": {
+   "age": 127,
+   "sites": [
+    [
+     25.3,
+     38.7
+    ]
+   ]
+  },
   "epidexipteryx": {
    "age": 160,
    "sites": [
@@ -1217,12 +1582,30 @@
     ]
    ]
   },
+  "erythrosuchus": {
+   "age": 246,
+   "sites": [
+    [
+     -14.5,
+     -59.1
+    ]
+   ]
+  },
   "estemmenosuchus": {
    "age": 267,
    "sites": [
     [
      46,
      40.9
+    ]
+   ]
+  },
+  "eudimorphodon": {
+   "age": 217,
+   "sites": [
+    [
+     24.5,
+     22.7
     ]
    ]
   },
@@ -1241,6 +1624,24 @@
     [
      -66.8,
      58
+    ]
+   ]
+  },
+  "euparkeria": {
+   "age": 247,
+   "sites": [
+    [
+     -15.2,
+     -59
+    ]
+   ]
+  },
+  "eurhinosaurus": {
+   "age": 181,
+   "sites": [
+    [
+     28.7,
+     38.1
     ]
    ]
   },
@@ -1275,6 +1676,15 @@
     ]
    ]
   },
+  "eustreptospondylus": {
+   "age": 162,
+   "sites": [
+    [
+     24.5,
+     35.6
+    ]
+   ]
+  },
   "falcarius": {
    "age": 135,
    "sites": [
@@ -1293,6 +1703,12 @@
     ]
    ]
   },
+  "fukuiraptor": {
+   "age": 120,
+   "sites": [
+    null
+   ]
+  },
   "fuxianhuia": {
    "age": 520,
    "sites": [
@@ -1308,6 +1724,15 @@
     [
      97.6,
      42.7
+    ]
+   ]
+  },
+  "gansus": {
+   "age": 118,
+   "sites": [
+    [
+     115.8,
+     42.6
     ]
    ]
   },
@@ -1342,12 +1767,39 @@
     ]
    ]
   },
+  "genyornis": {
+   "age": 0,
+   "sites": [
+    [
+     140.1,
+     -29.7
+    ]
+   ]
+  },
+  "germanodactylus": {
+   "age": 150,
+   "sites": [
+    [
+     37.9,
+     31.1
+    ]
+   ]
+  },
   "giganotosaurus": {
    "age": 100,
    "sites": [
     [
      -35,
      -40.5
+    ]
+   ]
+  },
+  "gigantophis": {
+   "age": 38,
+   "sites": [
+    [
+     30.1,
+     16.9
     ]
    ]
   },
@@ -1391,12 +1843,30 @@
     ]
    ]
   },
+  "globidens": {
+   "age": 75,
+   "sites": [
+    [
+     -59,
+     48.8
+    ]
+   ]
+  },
   "glyptodon": {
    "age": 0,
    "sites": [
     [
      -59.1,
      -34.6
+    ]
+   ]
+  },
+  "gojirasaurus": {
+   "age": 212,
+   "sites": [
+    [
+     -34,
+     7.1
     ]
    ]
   },
@@ -1511,6 +1981,12 @@
      -31.5,
      19.1
     ]
+   ]
+  },
+  "helmetia": {
+   "age": 508,
+   "sites": [
+    null
    ]
   },
   "henodus": {
@@ -1633,12 +2109,36 @@
     ]
    ]
   },
+  "hurdia": {
+   "age": 508,
+   "sites": [
+    null
+   ]
+  },
   "hyaenodon": {
    "age": 34,
    "sites": [
     [
      -82.3,
      44.4
+    ]
+   ]
+  },
+  "hydrodamalis": {
+   "age": 0,
+   "sites": [
+    [
+     166.2,
+     55
+    ]
+   ]
+  },
+  "hylonomus": {
+   "age": 318,
+   "sites": [
+    [
+     -3.5,
+     -5
     ]
    ]
   },
@@ -1675,6 +2175,15 @@
     [
      25.3,
      39
+    ]
+   ]
+  },
+  "iberomesornis": {
+   "age": 126,
+   "sites": [
+    [
+     20.2,
+     29.2
     ]
    ]
   },
@@ -1731,6 +2240,15 @@
     ]
    ]
   },
+  "ilokelesia": {
+   "age": 95,
+   "sites": [
+    [
+     -37.9,
+     -41
+    ]
+   ]
+  },
   "indohyus": {
    "age": 47,
    "sites": [
@@ -1780,12 +2298,57 @@
     ]
    ]
   },
+  "janjucetus": {
+   "age": 25,
+   "sites": [
+    [
+     148.2,
+     -47.1
+    ]
+   ]
+  },
+  "jeholopterus": {
+   "age": 162,
+   "sites": [
+    [
+     151.3,
+     56.1
+    ]
+   ]
+  },
+  "jeholornis": {
+   "age": 120,
+   "sites": [
+    [
+     141.2,
+     48.4
+    ]
+   ]
+  },
+  "jinfengopteryx": {
+   "age": 122,
+   "sites": [
+    [
+     137.4,
+     48.1
+    ]
+   ]
+  },
   "juramaia": {
    "age": 160,
    "sites": [
     [
      149.7,
      54.9
+    ]
+   ]
+  },
+  "juratyrant": {
+   "age": 150,
+   "sites": [
+    [
+     27.7,
+     31.5
     ]
    ]
   },
@@ -1825,12 +2388,30 @@
     ]
    ]
   },
+  "kerygmachela": {
+   "age": 518,
+   "sites": [
+    [
+     -113,
+     -9.2
+    ]
+   ]
+  },
   "khaan": {
    "age": 73,
    "sites": [
     [
      97.4,
      43.5
+    ]
+   ]
+  },
+  "kileskus": {
+   "age": 166,
+   "sites": [
+    [
+     94.4,
+     69.1
     ]
    ]
   },
@@ -1844,6 +2425,15 @@
     [
      -94.4,
      -22.9
+    ]
+   ]
+  },
+  "kolponomos": {
+   "age": 20,
+   "sites": [
+    [
+     -111,
+     50.7
     ]
    ]
   },
@@ -1897,6 +2487,33 @@
     [
      143.3,
      -55.4
+    ]
+   ]
+  },
+  "kumimanu": {
+   "age": 58,
+   "sites": [
+    [
+     -158.3,
+     -50.6
+    ]
+   ]
+  },
+  "kutchicetus": {
+   "age": 46,
+   "sites": [
+    [
+     64.8,
+     2.9
+    ]
+   ]
+  },
+  "lagerpeton": {
+   "age": 235,
+   "sites": [
+    [
+     -33,
+     -41.9
     ]
    ]
   },
@@ -2027,12 +2644,30 @@
     null
    ]
   },
+  "lythronax": {
+   "age": 81,
+   "sites": [
+    [
+     -73.2,
+     44.7
+    ]
+   ]
+  },
   "macrauchenia": {
    "age": 0,
    "sites": [
     [
      -67.7,
      -49.3
+    ]
+   ]
+  },
+  "maiacetus": {
+   "age": 48,
+   "sites": [
+    [
+     66.3,
+     7.8
     ]
    ]
   },
@@ -2090,6 +2725,15 @@
     [
      -38,
      -41.1
+    ]
+   ]
+  },
+  "marasuchus": {
+   "age": 235,
+   "sites": [
+    [
+     -33,
+     -41.9
     ]
    ]
   },
@@ -2181,6 +2825,15 @@
     ]
    ]
   },
+  "megalograptus": {
+   "age": 450,
+   "sites": [
+    [
+     -120.1,
+     -17.2
+    ]
+   ]
+  },
   "megalosaurus": {
    "age": 166,
    "sites": [
@@ -2235,12 +2888,34 @@
     ]
    ]
   },
+  "meiolania": {
+   "age": 0,
+   "sites": [
+    [
+     159.1,
+     -31.5
+    ]
+   ]
+  },
   "mesohippus": {
    "age": 33,
    "sites": [
     [
      -83.4,
      44.3
+    ]
+   ]
+  },
+  "mesosaurus": {
+   "age": 278,
+   "sites": [
+    [
+     -31.7,
+     -47.8
+    ],
+    [
+     -26.8,
+     -54.3
     ]
    ]
   },
@@ -2254,6 +2929,15 @@
     [
      26.2,
      33.7
+    ]
+   ]
+  },
+  "microdictyon": {
+   "age": 518,
+   "sites": [
+    [
+     99.3,
+     -21.4
     ]
    ]
   },
@@ -2281,6 +2965,15 @@
     [
      16,
      25.7
+    ]
+   ]
+  },
+  "mixopterus": {
+   "age": 425,
+   "sites": [
+    [
+     -60.6,
+     -11.3
     ]
    ]
   },
@@ -2326,6 +3019,15 @@
     [
      14.1,
      34.1
+    ]
+   ]
+  },
+  "moros": {
+   "age": 96,
+   "sites": [
+    [
+     -65.7,
+     44.6
     ]
    ]
   },
@@ -2428,6 +3130,30 @@
     ]
    ]
   },
+  "nyctosaurus": {
+   "age": 85,
+   "sites": [
+    [
+     -59.9,
+     43.3
+    ]
+   ]
+  },
+  "odaraia": {
+   "age": 508,
+   "sites": [
+    null
+   ]
+  },
+  "odobenocetops": {
+   "age": 7,
+   "sites": [
+    [
+     -73.5,
+     -16.8
+    ]
+   ]
+  },
   "odontochelys": {
    "age": 220,
    "sites": [
@@ -2464,10 +3190,28 @@
     ]
    ]
   },
+  "onychodictyon": {
+   "age": 518,
+   "sites": [
+    [
+     99.3,
+     -21.4
+    ]
+   ]
+  },
   "opabinia": {
    "age": 508,
    "sites": [
     null
+   ]
+  },
+  "ophiacodon": {
+   "age": 290,
+   "sites": [
+    [
+     -29.8,
+     1.7
+    ]
    ]
   },
   "ophthalmosaurus": {
@@ -2488,6 +3232,24 @@
     ]
    ]
   },
+  "ornithocheirus": {
+   "age": 110,
+   "sites": [
+    [
+     22.5,
+     43.1
+    ]
+   ]
+  },
+  "ornitholestes": {
+   "age": 154,
+   "sites": [
+    [
+     -33.5,
+     36.2
+    ]
+   ]
+  },
   "ornithomimus": {
    "age": 70,
    "sites": [
@@ -2503,6 +3265,15 @@
     [
      -70.3,
      55.8
+    ]
+   ]
+  },
+  "osteodontornis": {
+   "age": 10,
+   "sites": [
+    [
+     -111.3,
+     34.5
     ]
    ]
   },
@@ -2561,6 +3332,15 @@
     ]
    ]
   },
+  "palaeeudyptes": {
+   "age": 36,
+   "sites": [
+    [
+     -68.6,
+     -67
+    ]
+   ]
+  },
   "palaeoloxodon": {
    "age": 0,
    "sites": [
@@ -2571,6 +3351,15 @@
     [
      0.3,
      51.5
+    ]
+   ]
+  },
+  "paleoparadoxia": {
+   "age": 15,
+   "sites": [
+    [
+     132.1,
+     39.5
     ]
    ]
   },
@@ -2640,12 +3429,30 @@
     ]
    ]
   },
+  "patagopteryx": {
+   "age": 84,
+   "sites": [
+    [
+     -44.3,
+     -42.3
+    ]
+   ]
+  },
   "patagotitan": {
    "age": 101,
    "sites": [
     [
      -35.4,
      -44.5
+    ]
+   ]
+  },
+  "pederpes": {
+   "age": 348,
+   "sites": [
+    [
+     -10.3,
+     -11.4
     ]
    ]
   },
@@ -2685,12 +3492,39 @@
     ]
    ]
   },
+  "petrolacosaurus": {
+   "age": 302,
+   "sites": [
+    [
+     -26.2,
+     0.9
+    ]
+   ]
+  },
+  "pezophaps": {
+   "age": 0,
+   "sites": [
+    [
+     63.4,
+     -19.7
+    ]
+   ]
+  },
   "phorusrhacos": {
    "age": 17,
    "sites": [
     [
      -67.8,
      -53.9
+    ]
+   ]
+  },
+  "piatnitzkysaurus": {
+   "age": 178,
+   "sites": [
+    [
+     -17.8,
+     -49.9
     ]
    ]
   },
@@ -2710,6 +3544,15 @@
     [
      105,
      42.7
+    ]
+   ]
+  },
+  "pisanosaurus": {
+   "age": 229,
+   "sites": [
+    [
+     -30.2,
+     -43
     ]
    ]
   },
@@ -2766,6 +3609,15 @@
     ]
    ]
   },
+  "platypterygius": {
+   "age": 105,
+   "sites": [
+    [
+     145.2,
+     -54.7
+    ]
+   ]
+  },
   "plesiadapis": {
    "age": 57,
    "sites": [
@@ -2788,6 +3640,15 @@
     ]
    ]
   },
+  "pliosaurus": {
+   "age": 155,
+   "sites": [
+    [
+     26.1,
+     33.1
+    ]
+   ]
+  },
   "polacanthus": {
    "age": 127,
    "sites": [
@@ -2797,12 +3658,61 @@
     ]
    ]
   },
+  "polycotylus": {
+   "age": 83,
+   "sites": [
+    [
+     -60.3,
+     43.6
+    ],
+    [
+     -49.8,
+     34.2
+    ]
+   ]
+  },
   "postosuchus": {
    "age": 215,
    "sites": [
     [
      -32.4,
      4.7
+    ]
+   ]
+  },
+  "preondactylus": {
+   "age": 215,
+   "sites": [
+    [
+     27.2,
+     22.7
+    ]
+   ]
+  },
+  "presbyornis": {
+   "age": 51,
+   "sites": [
+    [
+     -82,
+     44.8
+    ]
+   ]
+  },
+  "proceratosaurus": {
+   "age": 166,
+   "sites": [
+    [
+     23.3,
+     35.7
+    ]
+   ]
+  },
+  "procolophon": {
+   "age": 250,
+   "sites": [
+    [
+     -16.9,
+     -58.3
     ]
    ]
   },
@@ -2838,6 +3748,15 @@
     [
      20.4,
      38.2
+    ]
+   ]
+  },
+  "prognathodon": {
+   "age": 68,
+   "sites": [
+    [
+     12.8,
+     40
     ]
    ]
   },
@@ -2961,6 +3880,15 @@
     ]
    ]
   },
+  "puijila": {
+   "age": 21,
+   "sites": [
+    [
+     -60.2,
+     72.6
+    ]
+   ]
+  },
   "pukyongosaurus": {
    "age": 113,
    "sites": [
@@ -2988,12 +3916,39 @@
     ]
    ]
   },
+  "qianzhousaurus": {
+   "age": 67,
+   "sites": [
+    [
+     115.9,
+     28.4
+    ]
+   ]
+  },
   "quetzalcoatlus": {
    "age": 67,
    "sites": [
     [
      -72.8,
      36.5
+    ]
+   ]
+  },
+  "quinkana": {
+   "age": 0,
+   "sites": [
+    [
+     144.5,
+     -17.1
+    ]
+   ]
+  },
+  "rahonavis": {
+   "age": 68,
+   "sites": [
+    [
+     46.4,
+     -34.4
     ]
    ]
   },
@@ -3021,6 +3976,15 @@
     [
      -73,
      58.7
+    ]
+   ]
+  },
+  "remingtonocetus": {
+   "age": 45,
+   "sites": [
+    [
+     64.5,
+     3.3
     ]
    ]
   },
@@ -3055,12 +4019,39 @@
     ]
    ]
   },
+  "rhomaleosaurus": {
+   "age": 181,
+   "sites": [
+    [
+     17.8,
+     39.6
+    ]
+   ]
+  },
   "riojasaurus": {
    "age": 215,
    "sites": [
     [
      -22.5,
      -42.5
+    ]
+   ]
+  },
+  "robertia": {
+   "age": 263,
+   "sites": [
+    [
+     -30.2,
+     -56.6
+    ]
+   ]
+  },
+  "rodhocetus": {
+   "age": 47,
+   "sites": [
+    [
+     67.2,
+     8.8
     ]
    ]
   },
@@ -3097,6 +4088,15 @@
     [
      -46,
      -29.5
+    ]
+   ]
+  },
+  "sapeornis": {
+   "age": 122,
+   "sites": [
+    [
+     141.4,
+     49.1
     ]
    ]
   },
@@ -3137,6 +4137,33 @@
     [
      -45.6,
      35.4
+    ]
+   ]
+  },
+  "saurornithoides": {
+   "age": 75,
+   "sites": [
+    [
+     101.8,
+     44.8
+    ]
+   ]
+  },
+  "saurosuchus": {
+   "age": 229,
+   "sites": [
+    [
+     -30.1,
+     -43.1
+    ]
+   ]
+  },
+  "scaphognathus": {
+   "age": 151,
+   "sites": [
+    [
+     37.7,
+     31.4
     ]
    ]
   },
@@ -3212,6 +4239,15 @@
     ]
    ]
   },
+  "shuvosaurus": {
+   "age": 220,
+   "sites": [
+    [
+     -32.3,
+     4.5
+    ]
+   ]
+  },
   "shuvuuia": {
    "age": 75,
    "sites": [
@@ -3221,10 +4257,28 @@
     ]
    ]
   },
+  "siamotyrannus": {
+   "age": 130,
+   "sites": [
+    [
+     125.5,
+     24.3
+    ]
+   ]
+  },
   "sidneyia": {
    "age": 505,
    "sites": [
     null
+   ]
+  },
+  "silesaurus": {
+   "age": 230,
+   "sites": [
+    [
+     29.9,
+     32.1
+    ]
    ]
   },
   "simosuchus": {
@@ -3233,6 +4287,15 @@
     [
      46,
      -34.8
+    ]
+   ]
+  },
+  "sinocalliopteryx": {
+   "age": 125,
+   "sites": [
+    [
+     141.8,
+     50.2
     ]
    ]
   },
@@ -3263,6 +4326,15 @@
     ]
    ]
   },
+  "sinovenator": {
+   "age": 125,
+   "sites": [
+    [
+     142,
+     50
+    ]
+   ]
+  },
   "sinraptor": {
    "age": 160,
    "sites": [
@@ -3281,12 +4353,39 @@
     ]
    ]
   },
+  "skorpiovenator": {
+   "age": 95,
+   "sites": [
+    [
+     -37.6,
+     -41.3
+    ]
+   ]
+  },
+  "slimonia": {
+   "age": 430,
+   "sites": [
+    [
+     -73.4,
+     -15.4
+    ]
+   ]
+  },
   "smilodon": {
    "age": 0,
    "sites": [
     [
      -118.4,
      34.1
+    ]
+   ]
+  },
+  "sphenacodon": {
+   "age": 290,
+   "sites": [
+    [
+     -33.1,
+     7.4
     ]
    ]
   },
@@ -3405,6 +4504,19 @@
     ]
    ]
   },
+  "styxosaurus": {
+   "age": 85,
+   "sites": [
+    [
+     -59.5,
+     43.2
+    ],
+    [
+     -56.3,
+     47.4
+    ]
+   ]
+  },
   "suchomimus": {
    "age": 112,
    "sites": [
@@ -3423,12 +4535,34 @@
     ]
    ]
   },
+  "sylviornis": {
+   "age": 0,
+   "sites": [
+    [
+     165,
+     -21.3
+    ],
+    [
+     167.5,
+     -22.6
+    ]
+   ]
+  },
   "tanystropheus": {
    "age": 242,
    "sites": [
     [
      28,
      12
+    ]
+   ]
+  },
+  "tapejara": {
+   "age": 112,
+   "sites": [
+    [
+     -0.3,
+     -7.4
     ]
    ]
   },
@@ -3447,6 +4581,15 @@
     [
      -36.2,
      8.5
+    ]
+   ]
+  },
+  "teleocrater": {
+   "age": 245,
+   "sites": [
+    [
+     19.7,
+     -48.7
     ]
    ]
   },
@@ -3474,6 +4617,51 @@
     [
      -50.4,
      49.9
+    ]
+   ]
+  },
+  "teratophoneus": {
+   "age": 76,
+   "sites": [
+    [
+     -74.7,
+     45.5
+    ]
+   ]
+  },
+  "teratornis": {
+   "age": 0,
+   "sites": [
+    [
+     -118.4,
+     34.1
+    ]
+   ]
+  },
+  "thalassocnus": {
+   "age": 6,
+   "sites": [
+    [
+     -73.6,
+     -16.7
+    ]
+   ]
+  },
+  "thalassodromeus": {
+   "age": 110,
+   "sites": [
+    [
+     -1.1,
+     -7.6
+    ]
+   ]
+  },
+  "thalassomedon": {
+   "age": 95,
+   "sites": [
+    [
+     -59.8,
+     42.7
     ]
    ]
   },
@@ -3561,12 +4749,43 @@
     ]
    ]
   },
+  "timurlengia": {
+   "age": 91,
+   "sites": [
+    [
+     69.4,
+     38.6
+    ]
+   ]
+  },
+  "titanis": {
+   "age": 3,
+   "sites": [
+    [
+     -81,
+     29.7
+    ],
+    [
+     -96,
+     28.2
+    ]
+   ]
+  },
   "titanoboa": {
    "age": 59,
    "sites": [
     [
      -53.9,
      4.6
+    ]
+   ]
+  },
+  "titanophoneus": {
+   "age": 265,
+   "sites": [
+    [
+     46.4,
+     36.5
     ]
    ]
   },
@@ -3657,6 +4876,15 @@
     ]
    ]
   },
+  "tropeognathus": {
+   "age": 112,
+   "sites": [
+    [
+     -0.3,
+     -7.4
+    ]
+   ]
+  },
   "tsintaosaurus": {
    "age": 75,
    "sites": [
@@ -3711,6 +4939,28 @@
     ]
    ]
   },
+  "typothorax": {
+   "age": 215,
+   "sites": [
+    [
+     -39,
+     7.5
+    ],
+    [
+     -34,
+     6.8
+    ]
+   ]
+  },
+  "tyrannotitan": {
+   "age": 108,
+   "sites": [
+    [
+     -32.2,
+     -43.6
+    ]
+   ]
+  },
   "uintatherium": {
    "age": 46,
    "sites": [
@@ -3738,12 +4988,40 @@
     ]
    ]
   },
+  "utatsusaurus": {
+   "age": 248,
+   "sites": [
+    null
+   ]
+  },
+  "varanops": {
+   "age": 276,
+   "sites": [
+    [
+     -28.3,
+     5.3
+    ],
+    [
+     -27.2,
+     6.1
+    ]
+   ]
+  },
   "varanus": {
    "age": 0,
    "sites": [
     [
      151.3,
      -27.2
+    ]
+   ]
+  },
+  "vegavis": {
+   "age": 69,
+   "sites": [
+    [
+     -69.1,
+     -61
     ]
    ]
   },
@@ -3774,10 +5052,43 @@
     ]
    ]
   },
+  "waimanu": {
+   "age": 61,
+   "sites": [
+    [
+     -154.6,
+     -49.8
+    ]
+   ]
+  },
+  "waptia": {
+   "age": 508,
+   "sites": [
+    null
+   ]
+  },
+  "westlothiana": {
+   "age": 341,
+   "sites": [
+    [
+     -1.4,
+     -3.7
+    ]
+   ]
+  },
   "wiwaxia": {
    "age": 508,
    "sites": [
     null
+   ]
+  },
+  "wonambi": {
+   "age": 0,
+   "sites": [
+    [
+     140.8,
+     -37
+    ]
    ]
   },
   "xenacanthus": {
@@ -3786,6 +5097,24 @@
     [
      24.6,
      7.9
+    ]
+   ]
+  },
+  "xiaotingia": {
+   "age": 160,
+   "sites": [
+    [
+     149.7,
+     54.9
+    ]
+   ]
+  },
+  "xiongguanlong": {
+   "age": 120,
+   "sites": [
+    [
+     117.2,
+     43.3
     ]
    ]
   },
@@ -3825,12 +5154,36 @@
     ]
    ]
   },
+  "yohoia": {
+   "age": 508,
+   "sites": [
+    null
+   ]
+  },
   "yutyrannus": {
    "age": 125,
    "sites": [
     [
      141.9,
      50
+    ]
+   ]
+  },
+  "zanabazar": {
+   "age": 70,
+   "sites": [
+    [
+     96.8,
+     43
+    ]
+   ]
+  },
+  "zhejiangopterus": {
+   "age": 81,
+   "sites": [
+    [
+     125,
+     33.2
     ]
    ]
   },
