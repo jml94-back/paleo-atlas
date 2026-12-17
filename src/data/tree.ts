@@ -11,6 +11,17 @@ export const TREE:Clade={
    "l": "계통 위치 논쟁 중"
   },
   {
+   "k": "lopho",
+   "n": "촉수담륜동물(연체동물·환형동물 무리)",
+   "l": "Lophotrochozoa"
+  },
+  {
+   "k": "chord",
+   "n": "척삭동물 줄기 무리",
+   "l": "Chordata",
+   "d": "척추동물의 먼 친척"
+  },
+  {
    "k": "ecdy",
    "n": "탈피동물",
    "l": "Ecdysozoa",
@@ -60,6 +71,11 @@ export const TREE:Clade={
    "l": "Vertebrata",
    "c": [
     {
+     "k": "agnath",
+     "n": "갑주어(턱 없는 물고기)",
+     "l": "Pteraspidomorphi"
+    },
+    {
      "k": "placo",
      "n": "판피류",
      "l": "Placodermi"
@@ -98,7 +114,19 @@ export const TREE:Clade={
               {
                "k": "mam",
                "n": "포유류",
-               "l": "Mammalia"
+               "l": "Mammalia",
+               "c": [
+                {
+                 "k": "ceta",
+                 "n": "고래류",
+                 "l": "Cetacea"
+                },
+                {
+                 "k": "prim",
+                 "n": "영장류",
+                 "l": "Primates"
+                }
+               ]
               }
              ]
             }
@@ -116,6 +144,16 @@ export const TREE:Clade={
              "l": "Ichthyosauria"
             },
             {
+             "k": "plesio",
+             "n": "수장룡",
+             "l": "Plesiosauria"
+            },
+            {
+             "k": "testud",
+             "n": "거북",
+             "l": "Testudinata"
+            },
+            {
              "k": "squam",
              "n": "유린류(뱀·도마뱀)",
              "l": "Squamata"
@@ -125,6 +163,11 @@ export const TREE:Clade={
              "n": "지배파충류",
              "l": "Archosauria",
              "c": [
+              {
+               "k": "croc",
+               "n": "악어류",
+               "l": "Crocodylomorpha"
+              },
               {
                "k": "ptero",
                "n": "익룡",
@@ -160,6 +203,12 @@ export const TREE:Clade={
                  "n": "조반목",
                  "l": "Ornithischia",
                  "c": [
+                  {
+                   "k": "thyreo",
+                   "n": "장순아목",
+                   "l": "Thyreophora",
+                   "d": "갑옷·골판 공룡"
+                  },
                   {
                    "k": "cera",
                    "n": "각룡류",
