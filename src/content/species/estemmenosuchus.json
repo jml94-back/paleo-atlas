@@ -1,0 +1,110 @@
+{
+  "id": "estemmenosuchus",
+  "order": 37,
+  "ko": "에스템메노수쿠스",
+  "sci": "Estemmenosuchus uralensis",
+  "mean": "왕관 쓴 악어",
+  "era": "per",
+  "ma": "약 2억 6700만 년 전",
+  "age": 267,
+  "grp": "수궁류(공두류)",
+  "diet": "초식",
+  "size": 4.5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther"
+  ],
+  "loc": "러시아 페름 지방 오초르 근처 에조보",
+  "kid": "머리 양옆과 위로 울퉁불퉁한 뿔이 솟은 커다란 동물이에요. 이름은 악어지만 사실 포유류 쪽 먼 친척이에요.",
+  "fun": "화석에 피부 자국이 남아 있어서, 비늘이나 털 없이 매끈하고 샘이 많은 피부였을 거래요.",
+  "pro": "페름기 중기 러시아 우랄 서쪽 오초르 군집의 에스템메노수쿠스과 공두류. Tchudinov(1960)가 명명했다. 몸길이 최대 4.5 m, 머리뼈 68 cm. 큰 송곳니와 작은 어금니 모양 이빨이 함께 있다. Chudinov(1968)는 피부 자국을 보고해 비늘 없이 샘이 많은 피부로 해석했다. Ivakhnenko(2000)는 원시 수치류와 비교해 분류를 검토했다.",
+  "debate": "Anoplosuchus·Zopherosuchus를 이 종과 같은 동물로 보는 의견(Ivakhnenko)에 모든 학자가 동의하지는 않는다.",
+  "sizeLabel": "몸길이(최대)",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "dicyno",
+  "papers": [
+    "ivakhnenko-2000",
+    "chudinov-1968"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "에조보에서 머리뼈와 몸 뼈가 꽤 많이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈가 잘 남았고, 피부 자국까지 보고되었어요."
+  },
+  "sites": [
+    {
+      "name": "러시아 페름 지방 에조보(오초르 근처)",
+      "lon": 54.72,
+      "lat": 57.89
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Tchudinov",
+      "year": 1960,
+      "note": "그리스어 estemmenos(왕관을 쓴)·souchos(악어). 종명은 우랄 지방에서 왔다."
+    },
+    "type": null,
+    "strata": "러시아 우랄 서쪽 벨레베이층, 오초르 군집대(페름기 중기, 약 2억 6700만 년 전).",
+    "traits": [
+      "머리에 위와 옆으로 솟은 뿔 모양 돌기가 있다.",
+      "큰 송곳니와 작은 어금니 모양 이빨이 함께 있다.",
+      "피부에 비늘이 없고 샘이 많았던 것으로 보인다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "최대 약 4.5 m",
+        "refs": []
+      },
+      {
+        "k": "머리뼈 길이",
+        "v": "최대 약 68 cm",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1960,
+        "text": "추디노프가 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 1968,
+        "text": "피부 자국이 보고되었다.",
+        "refs": [
+          "chudinov-1968"
+        ]
+      },
+      {
+        "year": 2000,
+        "text": "원시 수치류와 비교해 분류를 검토했다.",
+        "refs": [
+          "ivakhnenko-2000"
+        ]
+      }
+    ]
+  }
+}

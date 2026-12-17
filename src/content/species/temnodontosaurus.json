@@ -1,0 +1,127 @@
+{
+  "id": "temnodontosaurus",
+  "order": 62,
+  "ko": "템노돈토사우루스",
+  "sci": "Temnodontosaurus platyodon",
+  "mean": "자르는 이빨 도마뱀",
+  "era": "jur",
+  "ma": "약 2억~1억 9600만 년 전",
+  "age": 198,
+  "grp": "어룡",
+  "diet": "육식",
+  "size": 9,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "ichthy"
+  ],
+  "loc": "영국 도싯주 라임레지스",
+  "kid": "전기 쥐라기 바다의 최상위 포식자였던 큰 어룡이에요. 눈이 축구공만큼 커서 먹이를 잘 찾았어요.",
+  "fun": "눈알을 둘러싼 뼈 고리가 25 cm가 넘어요. 지금까지 잰 동물 눈 가운데 가장 큰 축에 들어요.",
+  "pro": "전기 쥐라기 헤탕기아절~시네무리아절 영국의 대형 어룡. Conybeare(1822)가 이빨로 Ichthyosaurus platyodon을 명명했고, 1889년 리데커가 템노돈토사우루스 속을 세웠다. McGowan(1974)은 잃어버린 이빨 기준 표본 대신 라임레지스의 완전한 골격(BMNH 2003)을 신기준표본으로 제안했고, 이 개체는 몸길이 6.38 m, 턱 길이 148 cm다. Martin 외(2012)는 주둥이가 가는 새 종을 보고하며 이 속이 큰 먹이 사냥꾼부터 부드러운 먹이 사냥꾼까지 다양했다고 주장했다.",
+  "debate": "템노돈토사우루스 속의 여러 종이 실제로 한 무리인지, 큰 개체 일부가 다른 종인지를 두고 연구가 이어지고 있다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "대형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "conybeare-1822",
+    "mcgowan-1974",
+    "martin-2012"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "라임레지스 일대에서 머리뼈와 골격이 여러 점 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fin": 2,
+      "tail": 2
+    },
+    "note": "신기준표본은 거의 완전한 골격이에요."
+  },
+  "sites": [
+    {
+      "name": "영국 도싯주 라임레지스",
+      "lon": -2.94,
+      "lat": 50.73
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Conybeare",
+      "year": 1822,
+      "ref": "conybeare-1822",
+      "note": "속 이름은 그리스어 temno(자르다)·odous(이빨)·sauros(도마뱀). 종명 platyodon은 '납작한 이빨'이라는 뜻이다."
+    },
+    "type": "NHMUK PV OR 2003 (영국 런던 자연사박물관), McGowan(1974)이 제안한 신기준표본, 거의 완전한 골격.",
+    "strata": "영국 라임레지스 하부 라이어스(헤탕기아절 후기~시네무리아절 전기).",
+    "traits": [
+      "눈이 아주 크다.",
+      "턱이 길고 날카로운 이빨이 많다.",
+      "앞뒤 지느러미가 좁고 길다."
+    ],
+    "numbers": [
+      {
+        "k": "신기준표본 몸길이",
+        "v": "6.38 m",
+        "refs": [
+          "mcgowan-1974"
+        ]
+      },
+      {
+        "k": "신기준표본 턱 길이",
+        "v": "148 cm",
+        "refs": [
+          "mcgowan-1974"
+        ]
+      },
+      {
+        "k": "공막 고리 지름",
+        "v": "25 cm 이상",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1822,
+        "text": "이빨로 Ichthyosaurus platyodon이 명명되었다.",
+        "refs": [
+          "conybeare-1822"
+        ]
+      },
+      {
+        "year": 1889,
+        "text": "리데커가 템노돈토사우루스 속을 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 1974,
+        "text": "신기준표본이 제안되었다.",
+        "refs": [
+          "mcgowan-1974"
+        ]
+      },
+      {
+        "year": 2012,
+        "text": "속 안의 생태 다양성이 논의되었다.",
+        "refs": [
+          "martin-2012"
+        ]
+      }
+    ]
+  }
+}

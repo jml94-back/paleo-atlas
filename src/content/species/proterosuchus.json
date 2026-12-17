@@ -1,0 +1,117 @@
+{
+  "id": "proterosuchus",
+  "order": 43,
+  "ko": "프로테로수쿠스",
+  "sci": "Proterosuchus fergusi",
+  "mean": "앞선 악어",
+  "era": "tri",
+  "ma": "약 2억 5200만~2억 5000만 년 전",
+  "age": 251,
+  "grp": "초기 지배파충형류(프로테로수쿠스류)",
+  "diet": "육식",
+  "size": 3.5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch"
+  ],
+  "loc": "남아프리카공화국 카루 분지(리스트로사우루스 군집대)",
+  "kid": "대멸종 직후 땅에 살았던 악어처럼 생긴 사냥꾼이에요. 위턱 끝이 갈고리처럼 아래로 휘어 있었어요.",
+  "fun": "한때 '카스마토사우루스'라는 다른 이름으로도 불렸지만, 연구 결과 같은 동물로 밝혀져 먼저 붙은 이름인 프로테로수쿠스로 합쳐졌어요.",
+  "pro": "페름기 말 대멸종 직후 트라이아스기 최초기 카루 분지의 지배파충형류로 몸길이 약 3.5~4 m. Broom(1903)이 타르카스타드 화석으로 명명했다. Ezcurra & Butler(2015)는 원래 기준 표본이 진단할 수 없다고 보고 신기준표본 RC 846을 지정했으며, Chasmatosaurus vanhoepeni 등을 P. fergusi의 동물이명으로 처리했다. Botha-Brink & Smith(2011)는 뼈 조직에서 어릴 때 빠른 섬유층판골 성장이 나이 들며 느린 층판대상골로 바뀌는 양상을 보였다.",
+  "debate": "프로테로수쿠스류가 물가 생활을 했는지 육상 생활을 했는지는 의견이 갈린다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "croc",
+  "papers": [
+    "broom-1903",
+    "ezcurra-2015",
+    "botha-brink-2011"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "머리뼈와 부분 골격이 여럿 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈가 특히 잘 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "남아프리카공화국 타르카스타드 근처",
+      "lon": 26.26,
+      "lat": -32.01
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Broom",
+      "year": 1903,
+      "ref": "broom-1903",
+      "note": "그리스어 proteros(앞선)·souchos(악어). 종명은 표본을 기증한 존 퍼거스(John Fergus)를 기렸다."
+    },
+    "type": "원래 기준 표본은 진단 불가로 판단되어 Ezcurra & Butler(2015)가 신기준표본 RC 846을 지정했다.",
+    "strata": "남아프리카공화국 보퍼트층군 리스트로사우루스 군집대(트라이아스기 최초기).",
+    "traits": [
+      "위턱 앞끝이 아래로 갈고리처럼 휘었다.",
+      "주둥이가 길고 이빨이 뒤로 휘었다.",
+      "뼈 조직을 보면 어릴 때 아주 빠르게 자랐다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 3.5~4 m",
+        "refs": []
+      },
+      {
+        "k": "동물이명",
+        "v": "Chasmatosaurus vanhoepeni, Elaphrosuchus rubidgei",
+        "refs": [
+          "ezcurra-2015"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1903,
+        "text": "타르카스타드 화석으로 명명되었다.",
+        "refs": [
+          "broom-1903"
+        ]
+      },
+      {
+        "year": 2011,
+        "text": "뼈 조직으로 성장 속도 변화를 분석했다.",
+        "refs": [
+          "botha-brink-2011"
+        ]
+      },
+      {
+        "year": 2015,
+        "text": "종을 재정리하고 신기준표본을 지정했다.",
+        "refs": [
+          "ezcurra-2015"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "mesohippus",
+  "order": 204,
+  "ko": "메소히푸스",
+  "sci": "Mesohippus bairdi",
+  "mean": "중간 말",
+  "era": "pal",
+  "ma": "약 3700만~3200만 년 전",
+  "age": 33,
+  "grp": "기제류(말과)",
+  "diet": "초식",
+  "size": 0.6,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "미국 사우스다코타·네브래스카 배드랜즈(화이트리버층군)",
+  "kid": "양만 한 크기의 옛날 말이에요. 발가락이 세 개였고 가운데 발가락이 가장 컸어요.",
+  "fun": "처음엔 유럽의 옛 동물 '팔라이오테리움'의 한 종으로 이름 붙었어요. 나중에 말 무리로 옮겨졌어요.",
+  "pro": "에오세 후기~올리고세 초기 북아메리카의 말. Leidy(1850)가 네브래스카 배드랜드 화석을 Palaeotherium bairdii로 기재했고, Marsh(1875)가 세운 Mesohippus 속으로 옮겨졌다. 어깨높이 약 60 cm로 에오히푸스보다 크고 다리가 길며, 앞발도 발가락 3개가 된 가장 이른 말 가운데 하나다.",
+  "debate": "메소히푸스 속에 붙은 13개 남짓한 종이 실제로 몇 종인지, 미오히푸스와의 경계가 어디인지 논의가 있다.",
+  "sizeLabel": "어깨높이",
+  "tags": {
+    "diet": "초식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "leidy-1850b",
+    "marsh-1875"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "화이트리버층에서 골격과 이빨이 아주 많이 나와요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "완전한 골격이 여럿 있어요."
+  },
+  "sites": [
+    {
+      "name": "미국 사우스다코타주 배드랜즈",
+      "lon": -102.3,
+      "lat": 43.8
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Leidy(Palaeotherium bairdii로)",
+      "year": 1850,
+      "ref": "leidy-1850b",
+      "note": "속명은 그리스어 meso(중간)·hippos(말)로 마시(1875)가 세웠다. 종명은 박물학자 스펜서 베어드를 기렸다."
+    },
+    "type": null,
+    "strata": "북아메리카 화이트리버층군(에오세 후기~올리고세 초기).",
+    "traits": [
+      "앞발·뒷발 모두 발가락이 3개다.",
+      "가운데 발가락이 가장 크고 길다.",
+      "에오히푸스보다 다리가 길고 얼굴이 길다."
+    ],
+    "numbers": [
+      {
+        "k": "어깨높이",
+        "v": "약 60 cm",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1850,
+        "text": "Palaeotherium bairdii로 기재되었다.",
+        "refs": [
+          "leidy-1850b"
+        ]
+      },
+      {
+        "year": 1875,
+        "text": "메소히푸스 속이 세워졌다.",
+        "refs": [
+          "marsh-1875"
+        ]
+      }
+    ]
+  }
+}

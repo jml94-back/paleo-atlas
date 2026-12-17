@@ -1,0 +1,110 @@
+{
+  "id": "metriorhynchus",
+  "order": 80,
+  "ko": "메트리오린쿠스",
+  "sci": "Metriorhynchus superciliosus",
+  "mean": "적당한 주둥이",
+  "era": "jur",
+  "ma": "약 1억 6600만~1억 5700만 년 전",
+  "age": 164,
+  "grp": "해양 악어형류(메트리오린쿠스과)",
+  "diet": "육식",
+  "size": 3.5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "croc"
+  ],
+  "loc": "영국 옥스퍼드 점토층, 프랑스 노르망디",
+  "kid": "바다에서 평생을 보낸 날씬한 악어 친척이에요. 몸에 딱딱한 비늘판이 없어 물속에서 매끄럽게 헤엄쳤어요.",
+  "fun": "이 종은 2020년에 '탈라토수쿠스'라는 새 이름의 속으로 옮겨졌어요. 같은 동물을 두고 이름이 바뀐 셈이에요.",
+  "pro": "중기~후기 쥐라기 유럽 바다의 메트리오린쿠스과 악어형류. 1852년 Crocodilus superciliosus로 처음 기술됐다. Adams-Tresman(1987)은 잉글랜드 중부 칼로비아절 옥스퍼드 점토층의 메트리오린쿠스 표본을 기술했다. Young 외(2020)는 메트리오린쿠스의 복잡한 분류 역사를 정리하며 이 종을 새 속 탈라토수쿠스(Thalattosuchus)로 옮겼다.",
+  "debate": "르 모르 외(2022)는 탈라토수쿠스를 다시 메트리오린쿠스에 합치자고 제안해 속 이름을 두고 논쟁이 있다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "croc",
+  "papers": [
+    "adams-tresman-1987",
+    "young-2020"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "영국·프랑스의 칼로비아절 지층에서 머리뼈와 골격이 많이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fin": 1,
+      "tail": 1
+    },
+    "note": "머리뼈와 몸통 골격이 잘 남은 표본이 여럿 있어요."
+  },
+  "sites": [
+    {
+      "name": "영국 잉글랜드 피터버러",
+      "lon": -0.24,
+      "lat": 52.57
+    },
+    {
+      "name": "프랑스 노르망디 바슈누아르 절벽",
+      "lon": -0.03,
+      "lat": 49.32
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Blainville (Eudes-Deslongchamps)",
+      "year": 1852,
+      "note": "속 이름은 그리스어 metrios(적당한)·rhynchos(주둥이). 종명은 라틴어 supercilium(눈썹)에서 와 눈 위가 두드러진 모습을 가리킨다."
+    },
+    "type": null,
+    "strata": "영국 옥스퍼드 점토층 등 중기~후기 쥐라기(칼로비아절 중심).",
+    "traits": [
+      "몸에 뼈 비늘판이 없다.",
+      "앞다리가 작은 지느러미로 바뀌었다.",
+      "꼬리 끝이 아래로 꺾여 지느러미를 받쳤다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 3~4.5 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1852,
+        "text": "Crocodilus superciliosus로 처음 기술되었다.",
+        "refs": []
+      },
+      {
+        "year": 1987,
+        "text": "잉글랜드 중부 칼로비아절 표본이 기술되었다.",
+        "refs": [
+          "adams-tresman-1987"
+        ]
+      },
+      {
+        "year": 2020,
+        "text": "새 속 탈라토수쿠스로 옮겨졌다.",
+        "refs": [
+          "young-2020"
+        ]
+      }
+    ]
+  }
+}

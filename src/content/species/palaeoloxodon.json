@@ -1,0 +1,130 @@
+{
+  "id": "palaeoloxodon",
+  "order": 242,
+  "ko": "곧은엄니코끼리",
+  "sci": "Palaeoloxodon antiquus",
+  "mean": "옛 마름모 이빨, 오래된",
+  "era": "qua",
+  "ma": "플라이스토세 중·후기",
+  "age": 0,
+  "grp": "코끼리과",
+  "diet": "초식",
+  "size": 4,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "유럽(독일 노이마르크노르트, 영국 그레이스 등)",
+  "kid": "엄니가 곧게 뻗은 아주 큰 유럽 코끼리예요. 다 자란 수컷은 오늘날 아프리카코끼리보다 훨씬 컸어요.",
+  "fun": "약 12만 년 전 독일 노이마르크노르트에서는 네안데르탈인이 이 코끼리를 사냥한 흔적이 발견됐어요. 한 마리에서 고기가 4톤 넘게 나왔어요.",
+  "pro": "1847년 팰코너와 코틀리가 Elephas antiquus로 명명했다. Larramendi(2016)는 다 자란 수컷이 어깨높이 약 4 m, 몸무게 10~15톤에 이르러 가장 큰 육상 포유류 가운데 하나였다고 계산했다. Meyer 외(2017)는 옛 DNA로 아시아코끼리가 아니라 아프리카둥근귀코끼리와 가깝다는 결과를 냈다. Gaudzinski-Windheuser 외(2023)는 노이마르크노르트의 최소 57개체 뼈에 남은 자른 흔적으로 네안데르탈인이 다 자란 수컷을 골라 사냥했다고 해석했다.",
+  "debate": "아시아코끼리와 가깝다는 옛 형태 분류와 아프리카둥근귀코끼리와 가깝다는 DNA 결과가 맞서 있다.",
+  "sizeLabel": "어깨높이",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [
+      "역대 최대급"
+    ],
+    "disputed": []
+  },
+  "silhouette": "mammoth",
+  "papers": [
+    "larramendi-2016",
+    "meyer-2017",
+    "gaudzinski-windheuser-2023"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "유럽 전역에서 수백 개체 이상이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "노이마르크노르트에서만 최소 57개체가 나왔어요."
+  },
+  "sites": [
+    {
+      "name": "독일 노이마르크노르트",
+      "lon": 11.93,
+      "lat": 51.32
+    },
+    {
+      "name": "영국 에식스 그레이스",
+      "lon": 0.33,
+      "lat": 51.48
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Falconer & Cautley",
+      "year": 1847,
+      "note": "처음엔 Elephas (Euelephas) antiquus. 라틴어 antiquus(오래된). 모식 표본은 출처가 불확실한 아래턱으로 영국 그레이스에서 왔을 가능성이 있다."
+    },
+    "type": null,
+    "strata": "유럽 플라이스토세 중·후기 간빙기 호수·하천 퇴적층.",
+    "traits": [
+      "엄니가 길고 거의 곧다.",
+      "이마에 두툼한 뼈 볏이 있다.",
+      "따뜻한 간빙기 숲에서 살았다."
+    ],
+    "numbers": [
+      {
+        "k": "다 자란 수컷 어깨높이",
+        "v": "약 4 m",
+        "refs": [
+          "larramendi-2016"
+        ]
+      },
+      {
+        "k": "다 자란 수컷 몸무게",
+        "v": "약 10~15톤",
+        "refs": [
+          "larramendi-2016"
+        ]
+      },
+      {
+        "k": "노이마르크노르트 개체 수",
+        "v": "최소 57마리",
+        "refs": [
+          "gaudzinski-windheuser-2023"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1847,
+        "text": "팰코너와 코틀리가 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 2017,
+        "text": "옛 DNA로 아프리카둥근귀코끼리와 가까움이 보고됐다.",
+        "refs": [
+          "meyer-2017"
+        ]
+      },
+      {
+        "year": 2023,
+        "text": "네안데르탈인의 사냥 증거가 보고됐다.",
+        "refs": [
+          "gaudzinski-windheuser-2023"
+        ]
+      }
+    ]
+  }
+}
