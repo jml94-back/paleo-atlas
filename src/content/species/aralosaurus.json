@@ -1,0 +1,93 @@
+{
+  "id": "aralosaurus",
+  "order": 495,
+  "ko": "아랄로사우루스",
+  "sci": "Aralosaurus tuberiferus",
+  "mean": "아랄해 도마뱀",
+  "era": "cre",
+  "ma": "백악기 후기",
+  "age": 84,
+  "grp": "조각류(오리주둥이 공룡)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith"
+  ],
+  "loc": "카자흐스탄(아랄해 북동쪽)",
+  "kid": "옛 아랄해 근처 카자흐스탄에서 발견된 오리주둥이 공룡이에요. 코 위에 혹 같은 부분이 있었어요.",
+  "fun": "종명 투베리페루스는 '혹을 지닌'이라는 뜻이에요. 코뼈 위의 불룩한 부분 때문에 붙은 이름이에요.",
+  "pro": "카자흐스탄 백악기 후기 지층의 하드로사우루스과. Rozhdestvensky(1968)가 머리뼈를 바탕으로 명명했고, 처음에는 코 위에 혹이 있는 하드로사우루스아과로 여겨졌다. Godefroit 외(2004)는 머리뼈를 다시 검토해 오리주둥이 공룡 안에서의 위치를 재평가했고, 람베오사우루스류와 가까울 가능성을 제시했다.",
+  "debate": "코 위 혹이 속이 찬 혹인지, 람베오사우루스류처럼 속이 빈 볏의 시작인지를 두고 해석이 갈린다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "hadro",
+  "papers": [
+    "rozhdestvensky-1968",
+    "godefroit-2004b"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "주로 머리뼈 한 점을 바탕으로 알려졌어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1
+    },
+    "note": "머리뼈 일부가 중심이고 몸 뼈는 거의 알려지지 않았어요."
+  },
+  "sites": [
+    {
+      "name": "카자흐스탄 아랄해 북동쪽 지역",
+      "lon": 63.5,
+      "lat": 46.5
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Rozhdestvensky",
+      "year": 1968,
+      "ref": "rozhdestvensky-1968",
+      "note": "아랄해와 그리스어 sauros(도마뱀). 종명은 라틴어로 '혹을 지닌'."
+    },
+    "type": null,
+    "strata": "카자흐스탄의 백악기 후기 지층.",
+    "traits": [
+      "코뼈 위가 불룩하게 솟아 있다.",
+      "주둥이가 오리처럼 넓적하다.",
+      "이빨이 겹겹이 쌓인 치열을 가졌다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1968,
+        "text": "카자흐스탄의 머리뼈로 명명되었다.",
+        "refs": [
+          "rozhdestvensky-1968"
+        ]
+      },
+      {
+        "year": 2004,
+        "text": "머리뼈가 재검토되어 계통 위치가 다시 평가되었다.",
+        "refs": [
+          "godefroit-2004b"
+        ]
+      }
+    ]
+  }
+}

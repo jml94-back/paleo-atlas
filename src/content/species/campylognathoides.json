@@ -1,0 +1,113 @@
+{
+  "id": "campylognathoides",
+  "order": 216,
+  "ko": "캄필로그나토이데스",
+  "sci": "Campylognathoides zitteli",
+  "mean": "캄필로그나투스(휜 턱)를 닮은 것",
+  "era": "jur",
+  "ma": "약 1억 8300만~1억 8000만 년 전",
+  "age": 182,
+  "grp": "익룡(캄필로그나토이데스류)",
+  "diet": "육식",
+  "size": 1.75,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "ptero"
+  ],
+  "loc": "독일 바덴뷔르템베르크주 홀츠마덴 일대(포시도니아 셰일)",
+  "kid": "눈이 아주 크고 날개가 긴 쥐라기 익룡이에요. 바다 위를 날며 먹이를 잡았어요.",
+  "fun": "원래 이름 '캄필로그나투스'를 아프리카의 벌레가 먼저 쓰고 있어서, '닮은 것'이란 뜻을 붙여 이름을 바꿨어요.",
+  "pro": "독일 포시도니아 셰일(토아르시아절)의 익룡으로 C. zitteli(날개 편 길이 약 1.75 m)와 작은 C. liasicus가 있다. Wellnhofer(1974)는 카네기 박물관의 거의 완전한 표본(CM 11424)을 기술했다. 눈구멍이 크고 날개 손가락이 길다. Cooper, Smith & Martill(2024)은 위 내용물 화석을 근거로 도리그나투스와 함께 먹이 습성을 분석했다.",
+  "debate": "인도에서 보고된 'C. indicus'는 물고기 화석일 수도 있어 의문명으로 취급된다.",
+  "sizeLabel": "날개 편 길이(C. zitteli)",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양",
+      "비행"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "ptero",
+  "papers": [
+    "wellnhofer-1974",
+    "cooper-2024"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "홀츠마덴 셰일에서 나온 표본 몇~십여 점이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "wing": 2,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "셰일에 눌린 채 거의 통째로 남은 표본이 있어요."
+  },
+  "sites": [
+    {
+      "name": "독일 홀츠마덴",
+      "lon": 9.53,
+      "lat": 48.63
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Strand (대체 속명)",
+      "year": 1928,
+      "note": "Quenstedt(1858)가 Pterodactylus liasicus로, Plieninger(1894)가 Campylognathus로 불렀으나 곤충 속명과 겹쳐 Strand(1928)가 바꿨다. 종명은 지질학자 치텔을 기렸다."
+    },
+    "type": "SMNS 9787 (독일 슈투트가르트 자연사박물관, C. zitteli).",
+    "strata": "독일 포시도니아 셰일(쥐라기 전기 토아르시아절 초).",
+    "traits": [
+      "눈구멍이 크다.",
+      "아래턱이 살짝 휘었다.",
+      "날개 손가락이 길어 날개가 길다."
+    ],
+    "numbers": [
+      {
+        "k": "날개 편 길이(C. zitteli)",
+        "v": "약 1.75 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1858,
+        "text": "Pterodactylus liasicus로 처음 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 1928,
+        "text": "Campylognathoides로 이름이 바뀌었다.",
+        "refs": []
+      },
+      {
+        "year": 1974,
+        "text": "피츠버그 표본이 자세히 기술되었다.",
+        "refs": [
+          "wellnhofer-1974"
+        ]
+      },
+      {
+        "year": 2024,
+        "text": "위 내용물로 먹이 습성이 분석되었다.",
+        "refs": [
+          "cooper-2024"
+        ]
+      }
+    ]
+  }
+}
