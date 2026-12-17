@@ -1,0 +1,108 @@
+{
+  "id": "edmontonia",
+  "order": 257,
+  "ko": "에드몬토니아",
+  "sci": "Edmontonia rugosidens",
+  "mean": "에드먼턴의 것; 종명은 '거친 이빨'",
+  "era": "cre",
+  "ma": "약 7650만~7500만 년 전",
+  "age": 76,
+  "grp": "곡룡류(노도사우루스과)",
+  "diet": "초식",
+  "size": 6,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith",
+    "thyreo"
+  ],
+  "loc": "캐나다 앨버타주 공룡주립공원 일대(다이노소어파크층)",
+  "kid": "어깨에 커다란 뿔 같은 가시가 앞쪽으로 뻗은 갑옷 공룡이에요. 꼬리 곤봉은 없었지만 가시로 몸을 지켰어요.",
+  "fun": "처음엔 '팔라이오스킨쿠스'라는 다른 이름으로 발표됐다가 나중에 에드몬토니아로 옮겨졌어요. 어깨의 큰 가시 가운데 하나는 끝이 여러 갈래로 갈라져 있어요.",
+  "pro": "백악기 후기 캄파니아절 다이노소어파크층의 노도사우루스과. Gilmore(1930)가 1928년 조지 스턴버그가 캐낸 골격 USNM 11868을 Palaeoscincus rugosidens로 명명했고, Russell(1940)이 이를 Edmontonia로 옮겨 다시 기재했다. 어깨 양쪽의 큰 가시 네 쌍 가운데 둘째 가시가 여러 갈래로 갈라지고, 눈 뒤로 옆을 향한 골편과 뺨을 덮는 뼈판이 있어 E. longiceps와 구별된다. 이후 Panoplosaurus나 Chassternbergia로 옮기자는 제안도 있었지만 널리 쓰이지 않는다.",
+  "debate": "E. rugosidens를 에드몬토니아에 두어야 할지, 따로 카스스턴베르기아 속으로 나눠야 할지 의견이 있었지만 지금은 대부분 에드몬토니아로 본다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "대형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "stego",
+  "papers": [
+    "gilmore-1930",
+    "russell-1940"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "골격과 머리뼈가 몇 점 알려졌어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "기준 표본은 갑옷이 제자리에 붙은 채 발견된 골격이에요."
+  },
+  "sites": [
+    {
+      "name": "캐나다 앨버타주 공룡주립공원",
+      "lon": -111.5,
+      "lat": 50.76
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Gilmore",
+      "year": 1930,
+      "ref": "gilmore-1930",
+      "note": "처음엔 Palaeoscincus rugosidens로 명명. 속명 Edmontonia는 Sternberg(1928), 이 종을 옮긴 것은 Russell(1940). 종명은 라틴어로 '거친 이빨'."
+    },
+    "type": "USNM 11868 (미국 스미스소니언 국립자연사박물관), 골격.",
+    "strata": "캐나다 앨버타주 다이노소어파크층(백악기 후기 캄파니아절).",
+    "traits": [
+      "어깨에서 앞쪽으로 뻗은 큰 가시가 있다.",
+      "둘째 어깨 가시가 여러 갈래로 갈라진다.",
+      "꼬리 끝에 곤봉이 없다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 6 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1928,
+        "text": "조지 스턴버그가 앨버타에서 골격을 캐냈다.",
+        "refs": []
+      },
+      {
+        "year": 1930,
+        "text": "팔라이오스킨쿠스 루고시덴스로 명명되었다.",
+        "refs": [
+          "gilmore-1930"
+        ]
+      },
+      {
+        "year": 1940,
+        "text": "에드몬토니아 속으로 옮겨졌다.",
+        "refs": [
+          "russell-1940"
+        ]
+      }
+    ]
+  }
+}
