@@ -154,6 +154,11 @@ export const TREE:Clade={
              "l": "Archosauria",
              "c": [
               {
+               "k": "croc",
+               "n": "악어류",
+               "l": "Crocodylomorpha"
+              },
+              {
                "k": "ptero",
                "n": "익룡",
                "l": "Pterosauria"
