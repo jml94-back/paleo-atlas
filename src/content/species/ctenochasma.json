@@ -1,0 +1,110 @@
+{
+  "id": "ctenochasma",
+  "order": 236,
+  "ko": "크테노카스마",
+  "sci": "Ctenochasma elegans",
+  "mean": "빗 모양 입",
+  "era": "jur",
+  "ma": "약 1억 5000만 년 전",
+  "age": 150,
+  "grp": "익룡(크테노카스마류)",
+  "diet": "육식(작은 물속 동물 걸러 먹기)",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "ptero"
+  ],
+  "loc": "독일 바이에른주 졸른호펜 석회암",
+  "kid": "입에 빗살처럼 가늘고 긴 이빨이 수백 개 난 익룡이에요. 얕은 물에서 작은 먹이를 걸러 먹었어요.",
+  "fun": "이빨이 너무 많아서 입이 빗처럼 보여요. 이름도 '빗 모양 입'이라는 뜻이에요.",
+  "pro": "쥐라기 후기 졸른호펜 석회암의 여과 섭식형 익룡이다. 바그너가 1861년 Pterodactylus elegans로 처음 기재했고 나중에 크테노카스마로 옮겨졌다. Bennett(2007)는 크테노카스마를 시대 순서대로 이어지는 세 종으로 정리하고, C. elegans를 가장 늦은 종이자 아주 가는 이빨이 가장 많은 종으로 구분했다. Bennett(2013)의 프테로닥틸루스 재검토와 Schmitz & Motani(2011)의 공막 고리 분석에도 이 종이 등장한다.",
+  "debate": "프테로다우스트로 같은 펌프식 여과 구조가 없어 진짜 여과 섭식자였는지, 저어새처럼 물을 휘저어 먹었는지 논쟁이 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "물가",
+      "비행"
+    ],
+    "traits": [],
+    "disputed": [
+      "diet"
+    ],
+    "note": "여과 섭식인지 저어새식 사냥인지 논쟁이 있다."
+  },
+  "silhouette": "ptero",
+  "papers": [
+    "bennett-2007b",
+    "bennett-2013",
+    "schmitz-2011"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "졸른호펜에서 여러 점이 나왔고 어린 개체도 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "wing": 2
+    },
+    "note": "빗살 이빨이 그대로 남은 머리뼈가 있어요."
+  },
+  "sites": [
+    {
+      "name": "독일 바이에른주 졸른호펜",
+      "lon": 10.98,
+      "lat": 48.9
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Wagner",
+      "year": 1861,
+      "note": "처음 Pterodactylus elegans로 기재되었다. 속명 Ctenochasma는 1851년 폰 마이어가 그리스어 kteis(빗)와 chasma(벌어진 입)로 지었다. elegans는 '우아한'."
+    },
+    "type": null,
+    "strata": "독일 바이에른주 졸른호펜 석회암(쥐라기 후기 티톤절).",
+    "traits": [
+      "가늘고 긴 이빨이 빗살처럼 빽빽하다.",
+      "이빨 배열이 주둥이 끝에서 숟가락처럼 퍼진다.",
+      "크테노카스마 세 종 가운데 가장 늦게 나타났다."
+    ],
+    "numbers": [
+      {
+        "k": "이빨 수",
+        "v": "최대 약 260개",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1861,
+        "text": "바그너가 Pterodactylus elegans로 기재했다.",
+        "refs": []
+      },
+      {
+        "year": 2007,
+        "text": "크테노카스마가 세 종으로 정리되었다.",
+        "refs": [
+          "bennett-2007b"
+        ]
+      },
+      {
+        "year": 2013,
+        "text": "프테로닥틸루스 재검토에서 elegans 표본의 귀속이 다시 정리되었다.",
+        "refs": [
+          "bennett-2013"
+        ]
+      }
+    ]
+  }
+}

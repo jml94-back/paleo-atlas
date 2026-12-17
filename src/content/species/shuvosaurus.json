@@ -1,0 +1,108 @@
+{
+  "id": "shuvosaurus",
+  "order": 133,
+  "ko": "슈보사우루스",
+  "sci": "Shuvosaurus inexpectatus",
+  "mean": "슈보의 도마뱀",
+  "era": "tri",
+  "ma": "약 2억 2천만 년 전",
+  "age": 220,
+  "grp": "슈보사우루스류(위악어류)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "croc"
+  ],
+  "loc": "미국 텍사스주 가자 카운티 포스트 채석장",
+  "kid": "처음엔 타조를 닮은 공룡으로 여겨졌지만, 알고 보니 악어 쪽 친척이었어요. 이빨이 없는 부리를 가졌어요.",
+  "fun": "이름은 명명자 샹카르 차테르지의 아들 슈보에서 따왔어요. 종명 inexpectatus는 '뜻밖의'라는 뜻이에요.",
+  "pro": "트라이아스기 후기 텍사스 도컴층군의 이빨 없는 위악어류로, Chatterjee(1993)가 타조공룡을 닮은 수각류로 보고 명명했다. 이후 에피기아 발견(Nesbitt & Norell 2006)으로 포포사우루스류 위악어류임이 밝혀졌다. 따로 명명되었던 몸통 뼈 '차테르지아'도 같은 동물로 본다. Lehane(2023)은 머리뼈를 이빨 없는 포포사우루스류로 다시 기재했다.",
+  "debate": "에피기아와 같은 속으로 합칠지를 두고 의견이 갈렸으나 지금은 대부분 따로 둔다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "diet"
+    ],
+    "note": "이빨 없는 부리로 무엇을 먹었는지는 확실하지 않아요."
+  },
+  "silhouette": "theropod",
+  "papers": [
+    "chatterjee-1993",
+    "nesbitt-2006b",
+    "lehane-2023"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "기준 표본과 부기준 표본 등 몇 개체가 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈가 잘 남았고, 몸통 뼈는 '차테르지아'로 따로 불리던 것이에요."
+  },
+  "sites": [
+    {
+      "name": "미국 텍사스주 가자 카운티 포스트 채석장",
+      "lon": -101.4,
+      "lat": 33.2
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Chatterjee",
+      "year": 1993,
+      "ref": "chatterjee-1993",
+      "note": "명명자의 아들 슈보(Shuvo)+그리스어 sauros(도마뱀)."
+    },
+    "type": "TTU-P9280 (미국 텍사스 공과대학교).",
+    "strata": "미국 텍사스주 도컴층군 쿠퍼캐니언층 아래쪽, 트라이아스기 후기 노리절.",
+    "traits": [
+      "이빨이 없는 부리 같은 턱.",
+      "눈구멍이 크다.",
+      "두 발로 걸었다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1993,
+        "text": "수각류 공룡으로 명명되었다.",
+        "refs": [
+          "chatterjee-1993"
+        ]
+      },
+      {
+        "year": 2006,
+        "text": "에피기아 연구로 위악어류임이 드러났다.",
+        "refs": [
+          "nesbitt-2006b"
+        ]
+      },
+      {
+        "year": 2023,
+        "text": "머리뼈를 다시 기재했다.",
+        "refs": [
+          "lehane-2023"
+        ]
+      }
+    ]
+  }
+}

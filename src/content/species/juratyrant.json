@@ -1,0 +1,98 @@
+{
+  "id": "juratyrant",
+  "order": 237,
+  "ko": "유라티란트",
+  "sci": "Juratyrant langhami",
+  "mean": "쥐라기의 폭군",
+  "era": "jur",
+  "ma": "쥐라기 후기",
+  "age": 150,
+  "grp": "티라노사우루스상과",
+  "diet": "육식",
+  "size": 5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero"
+  ],
+  "loc": "영국 잉글랜드 도싯주",
+  "kid": "쥐라기 영국에 살던 티라노사우루스의 먼 친척이에요. 처음엔 다른 공룡의 한 종으로 여겨졌어요.",
+  "fun": "처음엔 미국 공룡 스토케소사우루스의 영국 종으로 이름 붙었다가, 나중에 따로 이름을 얻었어요.",
+  "pro": "Benson(2008)이 영국 도싯의 쥐라기 후기 골격을 Stokesosaurus langhami로 기재했다. Brusatte & Benson(2013)은 유럽·북미의 쥐라기 후기 티라노사우루스상과를 다시 비교해 이 종을 새 속 유라티란트로 옮겼다. 골반과 뒷다리가 비교적 잘 남아 쥐라기 티라노사우루스상과의 몸 구조를 알려 준다.",
+  "debate": "스토케소사우루스와 같은 속으로 볼지 따로 볼지는 골반 몇 가지 특징에 달려 있어, 일부 연구자는 다르게 본다.",
+  "sizeLabel": "몸길이(어림)",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "theropod",
+  "papers": [
+    "benson-2008",
+    "brusatte-2013b"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "한 개체의 부분 골격이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 0,
+      "neck": 0,
+      "body": 1,
+      "fore": 0,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "골반과 뒷다리가 잘 남았고 머리뼈는 없어요."
+  },
+  "sites": [
+    {
+      "name": "영국 도싯주 해안",
+      "lon": -2.1,
+      "lat": 50.6
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Brusatte & Benson(속) · Benson(종)",
+      "year": 2013,
+      "ref": "brusatte-2013b",
+      "note": "라틴어 Jura(쥐라기)+tyrannus(폭군). 종은 Benson(2008)이 스토케소사우루스의 종으로 처음 명명했다."
+    },
+    "type": null,
+    "strata": "영국 도싯주 쥐라기 후기 지층.",
+    "traits": [
+      "골반이 크고 튼튼하다.",
+      "뒷다리가 길다.",
+      "쥐라기 후기 유럽의 티라노사우루스상과다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 2008,
+        "text": "스토케소사우루스의 새 종으로 기재되었다.",
+        "refs": [
+          "benson-2008"
+        ]
+      },
+      {
+        "year": 2013,
+        "text": "새 속 유라티란트로 옮겨졌다.",
+        "refs": [
+          "brusatte-2013b"
+        ]
+      }
+    ]
+  }
+}
