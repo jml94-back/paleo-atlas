@@ -1,0 +1,118 @@
+{
+  "id": "suevoleviathan",
+  "order": 353,
+  "ko": "수에볼레비아탄",
+  "sci": "Suevoleviathan disinteger",
+  "mean": "슈바벤의 바다 괴물(리바이어던)",
+  "era": "jur",
+  "ma": "약 1억 8200만 년 전",
+  "age": 182,
+  "grp": "어룡",
+  "diet": "육식",
+  "size": 4,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "ichthy"
+  ],
+  "loc": "독일 바덴뷔르템베르크주 홀츠마덴(포시도니아 셰일)",
+  "kid": "쥐라기 초 독일 바다에 살던 어룡이에요. 다른 어룡보다 앞지느러미가 꽤 커서 천천히 헤엄칠 때 노처럼 썼을 거예요.",
+  "fun": "이름은 독일 남서부 지방 '슈바벤'과 성경 속 바다 괴물 '리바이어던'을 합쳤어요.",
+  "pro": "전기 쥐라기 토아르시아세 홀츠마덴 포시도니아 셰일의 어룡. Maisch(1998)가 Huene(1926)의 Leptopterygius disinteger를 바탕으로 새 속을 세웠다. 대부분의 어룡과 달리 비교적 큰 앞지느러미를 유지해 느린 추진에 지느러미를 썼고, 빠르게 헤엄칠 때는 꼬리를 흔드는 방식이 주였다고 본다. Maxwell(2018)은 S. integer(Bronn 1844) 기준 표본을 재기재하며 두 종이 성장 단계 차이라고 주장했으나, Maisch(2020)는 가장 잘 보존된 골격을 근거로 반대했다.",
+  "debate": "S. disinteger와 S. integer가 같은 종의 어린 개체·어른 개체인지, 별개 종인지가 논쟁 중이다. 같은 종이면 integer가 우선권을 가진다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "maisch-1998",
+    "maxwell-2018",
+    "maisch-2020"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "홀츠마덴에서 나온 골격 몇 점이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fin": 2,
+      "tail": 2
+    },
+    "note": "포시도니아 셰일 덕분에 거의 완전한 골격이 남았어요."
+  },
+  "sites": [
+    {
+      "name": "독일 바덴뷔르템베르크주 홀츠마덴",
+      "lon": 9.52,
+      "lat": 48.63
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Maisch",
+      "year": 1998,
+      "ref": "maisch-1998",
+      "note": "라틴어 Suevia(슈바벤)+리바이어던(바다 괴물). 모식종은 Huene(1926)이 Leptopterygius disinteger로 처음 명명."
+    },
+    "type": null,
+    "strata": "독일 포시도니아 셰일층(전기 쥐라기 토아르시아세 전기).",
+    "traits": [
+      "앞지느러미가 비교적 크다.",
+      "꼬리를 흔들어 빠르게 헤엄쳤다.",
+      "자기 이름을 딴 과(수에볼레비아탄과)가 있다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 4 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1844,
+        "text": "Ichthyosaurus integer가 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 1926,
+        "text": "Leptopterygius disinteger가 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 1998,
+        "text": "새 속 수에볼레비아탄이 세워졌다.",
+        "refs": [
+          "maisch-1998"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "S. integer 기준 표본이 재기재되며 두 종이 같다는 주장이 나왔다.",
+        "refs": [
+          "maxwell-2018"
+        ]
+      },
+      {
+        "year": 2020,
+        "text": "가장 잘 보존된 S. integer 골격이 기재되었다.",
+        "refs": [
+          "maisch-2020"
+        ]
+      }
+    ]
+  }
+}

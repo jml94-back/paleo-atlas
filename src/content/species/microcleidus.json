@@ -1,0 +1,122 @@
+{
+  "id": "microcleidus",
+  "order": 357,
+  "ko": "미크로클레이두스",
+  "sci": "Microcleidus homalospondylus",
+  "mean": "작은 빗장뼈",
+  "era": "jur",
+  "ma": "약 1억 8300만~1억 8000만 년 전",
+  "age": 181,
+  "grp": "수장룡(플레시오사우루스상과)",
+  "diet": "육식(물고기)",
+  "size": 5.1,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "plesio"
+  ],
+  "loc": "영국 요크셔, 독일, 프랑스, 룩셈부르크",
+  "kid": "목이 아주 길고 머리는 작은 수장룡이에요. 목뼈가 40개나 되지만 꼬리는 짧았어요.",
+  "fun": "룩셈부르크에서 나온 종의 이름 melusinae는 룩셈부르크 전설에 나오는 물의 요정 멜뤼진에서 따왔어요.",
+  "pro": "쥐라기 전기 토아르시움절 유럽 바다의 목 긴 수장룡. Benson 외(2012)는 Hydrorion·Occitanosaurus를 미크로클레이두스의 아속으로 묶어 M. brachypterygius, M. tournemirensis로 정리하고, 이 속을 기준으로 미크로클레이두스과를 세웠다. Vincent 외(2019)는 룩셈부르크의 가장 완전한 수장룡 골격으로 M. melusinae를 추가했다. 목뼈 약 40개, 꼬리뼈 약 28개로, 쥐라기 전기 수장룡 가운데 목이 가장 긴 축에 든다.",
+  "debate": "Hydrorion·Occitanosaurus를 따로 속으로 볼지, 미크로클레이두스 한 속에 합칠지 연구자마다 의견이 갈린다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "plesio",
+  "papers": [
+    "benson-2012",
+    "vincent-2019"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "여러 종에 걸쳐 거의 완전한 골격이 여러 점 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "fin": 2,
+      "tail": 2
+    },
+    "note": "셰일 속에 관절된 골격이 잘 남아 목뼈 수까지 셀 수 있어요."
+  },
+  "sites": [
+    {
+      "name": "영국 노스요크셔 화이트비",
+      "lon": -0.61,
+      "lat": 54.49
+    },
+    {
+      "name": "프랑스 아베롱주 투른미르",
+      "lon": 3.02,
+      "lat": 43.97
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Watson",
+      "year": 1909,
+      "note": "그리스어 mikros(작은)·kleidion(빗장뼈). 기준종은 처음에 Plesiosaurus homalospondylus(Owen, 1865)로 불렸다."
+    },
+    "type": null,
+    "strata": "영국 화이트비 이암층(앨럼 셰일), 독일 포시도니아 셰일 등(쥐라기 전기 토아르시움절).",
+    "traits": [
+      "목뼈가 약 40개로 목이 매우 길다.",
+      "꼬리는 꼬리뼈 약 28개로 짧은 편이다.",
+      "머리가 작고 이빨이 가늘다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이(M. homalospondylus)",
+        "v": "약 5.1 m",
+        "refs": []
+      },
+      {
+        "k": "몸길이(M. melusinae)",
+        "v": "약 3 m",
+        "refs": []
+      },
+      {
+        "k": "목:몸통 길이 비(M. tournemirensis)",
+        "v": "약 1.9",
+        "refs": [
+          "benson-2012"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1909,
+        "text": "왓슨이 미크로클레이두스 속을 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 2012,
+        "text": "여러 종을 한 속으로 정리하고 미크로클레이두스과를 세웠다.",
+        "refs": [
+          "benson-2012"
+        ]
+      },
+      {
+        "year": 2019,
+        "text": "룩셈부르크에서 새 종 M. melusinae가 기재되었다.",
+        "refs": [
+          "vincent-2019"
+        ]
+      }
+    ]
+  }
+}

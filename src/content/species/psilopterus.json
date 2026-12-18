@@ -1,0 +1,121 @@
+{
+  "id": "psilopterus",
+  "order": 1044,
+  "ko": "프실롭테루스",
+  "sci": "Psilopterus bachmanni",
+  "mean": "깃털 없는 날개",
+  "era": "neo",
+  "ma": "약 2800만~900만 년 전",
+  "age": 17,
+  "grp": "공포새(포루스라쿠스과 프실롭테루스아과)",
+  "diet": "육식",
+  "size": 0.8,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero",
+    "avia"
+  ],
+  "loc": "아르헨티나 파타고니아(산타크루스층 등)",
+  "kid": "공포새 가운데 가장 작은 새로, 키가 어린이 허리쯤이었어요. 몸이 가벼워 날쌔게 달리며 작은 동물을 잡아먹었을 거예요.",
+  "fun": "몸무게가 5kg쯤으로 작은 개만 했어요. 거대한 친척들 사이에서 '꼬마 공포새'로 오래 살아남았어요.",
+  "pro": "올리고세~마이오세 남아메리카의 소형 공포새 속으로, 모식종 P. bachmanni는 키 약 70~80 cm, 몸무게 약 5 kg이다. P. lemoinei, P. affinis, P. colzecus 등이 포함된다. Alvarenga & Höfling(2003)의 공포새과 개정에서 프실롭테루스아과로 정리되었고, Degrange & Tambussi(2011)는 P. lemoinei를 재기재했다. LaBarge 외(2024)는 두 종의 크기 차이가 작아 같은 곳에 살던 근연종 크기 차 규칙의 예외라고 지적했다.",
+  "debate": "우루과이의 홍적세 화석이 프실롭테루스라면 공포새가 아주 늦게까지 살아남았던 셈이어서 동정이 논쟁거리다.",
+  "sizeLabel": "키",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "bird",
+  "papers": [
+    "alvarenga-2003",
+    "degrange-2011",
+    "labarge-2024"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "거의 완전한 골격 하나와 다리뼈 등 여러 표본이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1,
+      "body": 1,
+      "wing": 1,
+      "hind": 2
+    },
+    "note": "거의 완전한 골격이 있어 작은 공포새의 몸을 잘 알 수 있어요."
+  },
+  "sites": [
+    {
+      "name": "아르헨티나 산타크루스주 대서양 해안",
+      "lon": -68.9,
+      "lat": -50.1
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Moreno & Mercerat",
+      "year": 1891,
+      "note": "그리스어 psilos(벌거벗은·민)·pteron(날개)."
+    },
+    "type": null,
+    "strata": "아르헨티나 산타크루스층(마이오세 중기, 산타크루시안) 등. 종에 따라 올리고세 데세아단~마이오세 후기.",
+    "traits": [
+      "공포새 가운데 가장 작다.",
+      "갈고리 부리가 큰 머리를 가졌다.",
+      "다리가 가늘어 날렵하게 달렸다."
+    ],
+    "numbers": [
+      {
+        "k": "키(P. bachmanni)",
+        "v": "약 70~80 cm",
+        "refs": []
+      },
+      {
+        "k": "몸무게(P. bachmanni)",
+        "v": "약 5 kg",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1891,
+        "text": "모레노와 메르세라트가 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 2003,
+        "text": "공포새과 개정에서 분류가 정리되었다.",
+        "refs": [
+          "alvarenga-2003"
+        ]
+      },
+      {
+        "year": 2011,
+        "text": "P. lemoinei가 재기재되었다.",
+        "refs": [
+          "degrange-2011"
+        ]
+      },
+      {
+        "year": 2024,
+        "text": "공포새 크기 진화 분석에 포함되었다.",
+        "refs": [
+          "labarge-2024"
+        ]
+      }
+    ]
+  }
+}

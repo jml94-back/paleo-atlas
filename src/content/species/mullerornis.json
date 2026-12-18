@@ -1,0 +1,128 @@
+{
+  "id": "mullerornis",
+  "order": 1187,
+  "ko": "물레로르니스",
+  "sci": "Mullerornis modestus",
+  "mean": "뮐러의 새",
+  "era": "qua",
+  "ma": "약 1000년 전까지",
+  "age": 0,
+  "grp": "코끼리새(고악류)",
+  "diet": "초식",
+  "size": 1.49,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero",
+    "avia"
+  ],
+  "loc": "마다가스카르 중부·남부",
+  "kid": "마다가스카르에 살던 가장 작은 코끼리새예요. 그래도 사람만큼 키가 컸고 날지 못했어요.",
+  "fun": "이름은 1892년 마다가스카르에서 숨진 프랑스 탐험가 조르주 뮐러를 기렸어요. 알껍데기 DNA를 보니 다른 코끼리새와 너무 달라 따로 '과'를 세우자는 제안까지 나왔어요.",
+  "pro": "홀로세 마다가스카르의 소형 코끼리새. Hansford & Turvey(2018)는 1894년에 명명된 여러 Mullerornis 종이 Aepyornis modestus의 동물이명이라며 M. modestus로 통합하고 대퇴골로 평균 몸무게 약 108 kg(78~172 kg)을 추정했다. Grealy 외(2023)는 화석 알껍데기 DNA에서 아이피오르니스과와 COI 차이가 약 11.9%로 커서 물레로르니스과를 따로 두자고 제안했다. Hansford & Turvey(2022)의 동위원소 분석은 나뭇잎을 뜯는 초식동물이었음을 시사한다.",
+  "debate": "별도의 과(Mullerornithidae)로 둘 만큼 다른지, 종이 하나뿐인지에 대해 형태와 DNA 연구가 이어지고 있다.",
+  "sizeLabel": "키",
+  "tags": {
+    "diet": "초식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "bird",
+  "papers": [
+    "hansford-2018",
+    "grealy-2023",
+    "hansford-2022"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "뼈와 알껍데기가 여러 곳에서 수십 점 이상 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 1,
+      "hind": 2
+    },
+    "note": "주로 다리뼈와 알껍데기가 남았어요."
+  },
+  "sites": [
+    {
+      "name": "마다가스카르 남서부 암볼리사트라",
+      "lon": 43.7,
+      "lat": -22.9
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Milne-Edwards & Grandidier",
+      "year": 1894,
+      "note": "1892년 사칼라바족에게 살해된 프랑스 탐험가 조르주 뮐러를 기렸다. 현재 종명 modestus는 Aepyornis modestus에서 왔다."
+    },
+    "type": null,
+    "strata": "마다가스카르 홀로세 늪·동굴 퇴적층.",
+    "traits": [
+      "코끼리새 가운데 가장 작다.",
+      "다리가 상대적으로 가늘다.",
+      "알이 약 0.86 kg으로 코끼리새치고 작다."
+    ],
+    "numbers": [
+      {
+        "k": "몸무게",
+        "v": "평균 약 108 kg(78~172 kg)",
+        "refs": [
+          "hansford-2018"
+        ]
+      },
+      {
+        "k": "키",
+        "v": "약 1.49 m",
+        "refs": []
+      },
+      {
+        "k": "아이피오르니스과와 COI 차이",
+        "v": "약 11.9%",
+        "refs": [
+          "grealy-2023"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1894,
+        "text": "밀네에드워즈와 그랑디디에가 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 2018,
+        "text": "여러 종을 M. modestus 하나로 통합했다.",
+        "refs": [
+          "hansford-2018"
+        ]
+      },
+      {
+        "year": 2022,
+        "text": "동위원소로 나뭇잎을 먹는 초식동물임이 드러났다.",
+        "refs": [
+          "hansford-2022"
+        ]
+      },
+      {
+        "year": 2023,
+        "text": "알껍데기 DNA로 별도의 과가 제안되었다.",
+        "refs": [
+          "grealy-2023"
+        ]
+      }
+    ]
+  }
+}

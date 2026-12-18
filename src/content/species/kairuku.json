@@ -1,0 +1,121 @@
+{
+  "id": "kairuku",
+  "order": 1027,
+  "ko": "카이루쿠",
+  "sci": "Kairuku waitaki",
+  "mean": "물속에서 먹이를 찾는 이",
+  "era": "pal",
+  "ma": "약 2700만~2500만 년 전",
+  "age": 26,
+  "grp": "펭귄(줄기 펭귄)",
+  "diet": "육식",
+  "size": 1.3,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero",
+    "avia"
+  ],
+  "loc": "뉴질랜드 남섬 노스오타고·사우스캔터베리, 북섬 카위아 항",
+  "kid": "사람만큼 키가 컸던 옛날 거대 펭귄이에요. 몸이 날씬하고 부리와 날개(지느러미)가 길었어요.",
+  "fun": "이름은 마오리어로 '먹이를 잡으러 잠수하는 이'라는 뜻이에요. 2021년에는 아이들이 북섬 바닷가에서 다리가 긴 새 종을 찾아냈어요.",
+  "pro": "올리고세 후기 뉴질랜드의 거대 줄기 펭귄으로 Ksepka 외(2012)가 K. waitaki(모식종)와 K. grebneffi를 명명했다. K. grebneffi는 키 약 1.3 m, 몸무게 약 60 kg으로 추정되며 알려진 펭귄 중 가장 긴 위팔뼈와 긴 부리, 날씬한 몸을 가졌다. Giovanardi 외(2021)는 북섬 카위아 항의 다리가 긴 종 K. waewaeroa(키 약 1.38 m)를 추가했다.",
+  "debate": "골격만으로 키와 몸무게, 잠수 깊이를 추정하는 방법에 따라 수치가 꽤 달라진다.",
+  "sizeLabel": "키",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "bird",
+  "papers": [
+    "ksepka-2012",
+    "giovanardi-2021"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "세 종에 걸쳐 몇 개체분의 골격이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1,
+      "body": 2,
+      "wing": 2,
+      "hind": 2
+    },
+    "note": "부분 골격이 여럿 있어 몸 비율을 복원할 수 있었어요."
+  },
+  "sites": [
+    {
+      "name": "뉴질랜드 노스오타고 와이파티 개울 일대",
+      "lon": 170.7,
+      "lat": -44.9
+    },
+    {
+      "name": "뉴질랜드 북섬 카위아 항",
+      "lon": 174.82,
+      "lat": -38.07
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Ksepka, Fordyce, Ando & Jones",
+      "year": 2012,
+      "ref": "ksepka-2012",
+      "note": "마오리어 kai(먹이)+ruku(잠수하다). 종명 waitaki는 와이타키 지역에서 왔다."
+    },
+    "type": null,
+    "strata": "뉴질랜드 코코아무 녹사암(올리고세 후기), 북섬은 글렌매시층.",
+    "traits": [
+      "위팔뼈가 펭귄 중 가장 길다.",
+      "부리가 길고 몸이 날씬하다.",
+      "다리가 상대적으로 길다(K. waewaeroa)."
+    ],
+    "numbers": [
+      {
+        "k": "키(K. grebneffi)",
+        "v": "약 1.3 m",
+        "refs": []
+      },
+      {
+        "k": "몸무게(K. grebneffi)",
+        "v": "약 60 kg",
+        "refs": []
+      },
+      {
+        "k": "키(K. waewaeroa)",
+        "v": "약 1.38 m",
+        "refs": [
+          "giovanardi-2021"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 2012,
+        "text": "카이루쿠속이 명명되었다.",
+        "refs": [
+          "ksepka-2012"
+        ]
+      },
+      {
+        "year": 2021,
+        "text": "북섬에서 다리가 긴 새 종이 명명되었다.",
+        "refs": [
+          "giovanardi-2021"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "pachyornis",
+  "order": 1190,
+  "ko": "파키오르니스",
+  "sci": "Pachyornis elephantopus",
+  "mean": "두꺼운 새",
+  "era": "qua",
+  "ma": "약 600년 전까지",
+  "age": 0,
+  "grp": "모아(고악류)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero",
+    "avia"
+  ],
+  "loc": "뉴질랜드 남섬·북섬",
+  "kid": "모아 가운데 다리가 가장 굵고 튼튼한 모아예요. 몸이 땅딸막해서 '코끼리 발' 모아라는 이름이 붙었어요.",
+  "fun": "종 가운데 하나인 볏모아는 머리에 긴 깃털 볏이 있었을지도 몰라요.",
+  "pro": "파키오르니스속은 무거운발모아(P. elephantopus), P. geranoides, 볏모아(P. australis) 세 종으로 이루어지며 모아 가운데 가장 육중한 다리를 가졌다. 다른 모아보다 부리가 뾰족하고 몸이 땅딸막하다. Baker 외(2005)는 고대 DNA로 모아 계통을 재구성하며 남·북섬에 숨은 계통이 더 있을 가능성을 보였다. Worthy(2005)는 Palapteryx geranoides의 기준 표본을 다시 찾아 이름을 정리했다.",
+  "debate": "DNA로 드러난 추가 계통을 별종으로 인정할지, 볏모아가 사람이 오기 전에 이미 사라졌는지가 논쟁이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "bird",
+  "papers": [
+    "baker-2005",
+    "worthy-2005"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "늪과 동굴에서 수많은 뼈가 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "hind": 2
+    },
+    "note": "다리뼈가 특히 많이 남았어요."
+  },
+  "sites": [
+    {
+      "name": "뉴질랜드 남섬 캔터베리",
+      "lon": 172.0,
+      "lat": -43.5
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Lydekker",
+      "year": 1891,
+      "note": "그리스어 pachys(두꺼운)·ornis(새). 종명 elephantopus는 '코끼리 발'."
+    },
+    "type": null,
+    "strata": "뉴질랜드 후기 홍적세~홀로세 늪·동굴 퇴적층.",
+    "traits": [
+      "다리뼈가 모아 중 가장 굵다.",
+      "부리가 비교적 뾰족하다.",
+      "가슴뼈에 용골이 없다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1891,
+        "text": "리데커가 파키오르니스속을 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 2005,
+        "text": "기준 표본을 다시 찾아 이름을 정리했다.",
+        "refs": [
+          "worthy-2005"
+        ]
+      },
+      {
+        "year": 2005,
+        "text": "고대 DNA로 숨은 계통이 드러났다.",
+        "refs": [
+          "baker-2005"
+        ]
+      }
+    ]
+  }
+}

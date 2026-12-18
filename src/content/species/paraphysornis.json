@@ -1,0 +1,127 @@
+{
+  "id": "paraphysornis",
+  "order": 1032,
+  "ko": "파라피소르니스",
+  "sci": "Paraphysornis brasiliensis",
+  "mean": "피소르니스와 가까운 새",
+  "era": "neo",
+  "ma": "약 2500만~2000만 년 전",
+  "age": 23,
+  "grp": "공포새(포루스라쿠스과)",
+  "diet": "육식",
+  "size": 1.4,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero",
+    "avia"
+  ],
+  "loc": "브라질 상파울루주 타우바테 분지(트레멤베층)",
+  "kid": "브라질에서 발견된 커다란 공포새예요. 다리가 굵고 튼튼해서 빨리 달리기보다 숨어 있다가 사냥했을 거예요.",
+  "fun": "광산 회사가 점토(벤토나이트)를 캐다가 우연히 찾아냈어요. 지금까지 단 한 마리분 화석만 알려져 있어요.",
+  "pro": "올리고세 후기~마이오세 초 브라질 트레멤베층(얕은 호수 퇴적층)에서 나온 거의 유일한 골격으로 알려진 대형 공포새. Alvarenga는 1982년 Physornis brasiliensis로 기재했고 Alvarenga(1993)가 새 속으로 옮겼다. Alvarenga & Höfling(2003)은 다리뼈 굵기를 타조와 비교해 몸무게 약 180 kg으로 추정했다. LaBarge 외(2024)는 이 새를 피소르니스아과의 무겁고 느린 매복형 대형 포식자로 분류했다.",
+  "debate": "몸무게 180 kg 추정은 과소평가일 수 있다는 의견이 있다. 피소르니스와 별개 속으로 둘지도 연구자마다 다르다.",
+  "sizeLabel": "엉덩이 높이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "size"
+    ],
+    "note": "엉덩이 높이 약 1.4 m, 머리까지는 2 m가 넘었을 것으로 보지만 추정치마다 차이가 있다."
+  },
+  "silhouette": "bird",
+  "papers": [
+    "alvarenga-1993",
+    "alvarenga-2003",
+    "labarge-2024"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "한 개체의 골격만 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "neck": 1,
+      "body": 1,
+      "wing": 1,
+      "hind": 2
+    },
+    "note": "한 마리의 뼈가 꽤 많이 모여 있어 다리 비율을 잘 알 수 있어요."
+  },
+  "sites": [
+    {
+      "name": "브라질 상파울루주 트레멤베 근처 타우바테 분지",
+      "lon": -45.55,
+      "lat": -22.96
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Alvarenga",
+      "year": 1993,
+      "ref": "alvarenga-1993",
+      "note": "그리스어 para(가까운)+피소르니스. 종명은 발견지 브라질을 뜻한다. 처음엔 1982년 Physornis brasiliensis로 기재됐다."
+    },
+    "type": "DGM-1418-R (브라질 지질광물국 소장), 알려진 유일한 골격.",
+    "strata": "브라질 타우바테 분지 트레멤베층(올리고세 후기~마이오세 전기).",
+    "traits": [
+      "다리뼈가 굵고 짧아 무거운 몸을 받쳤다.",
+      "갈고리 모양의 큰 부리를 가졌다.",
+      "날개가 작아 날지 못했다."
+    ],
+    "numbers": [
+      {
+        "k": "몸무게",
+        "v": "약 180 kg",
+        "refs": [
+          "alvarenga-2003"
+        ]
+      },
+      {
+        "k": "엉덩이 높이",
+        "v": "약 1.4 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1982,
+        "text": "Physornis brasiliensis로 처음 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 1993,
+        "text": "새 속 파라피소르니스로 옮겨졌다.",
+        "refs": [
+          "alvarenga-1993"
+        ]
+      },
+      {
+        "year": 2003,
+        "text": "공포새과 전체 개정에서 몸무게가 추정되었다.",
+        "refs": [
+          "alvarenga-2003"
+        ]
+      },
+      {
+        "year": 2024,
+        "text": "매복형 대형 포식자로 분석되었다.",
+        "refs": [
+          "labarge-2024"
+        ]
+      }
+    ]
+  }
+}
