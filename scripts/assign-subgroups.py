@@ -81,7 +81,7 @@ OVR = {'털매머드':'prob','archaeopteryx':'avmes','triceratops':'ceratop','br
 'haplocanthosaurus':'diplo','patagotitan':'titan','cetiosaurus':'seu','eoraptor':'sprim','gualicho':'allo','coelophysis':'thbase',
 'trex':'tyran','chilesaurus':'thbase','spinosaurus':'megalo','sinosauropteryx':'coel','allosaurus':'allo','velociraptor':'drom'}
 R['squam'] = [('mosa', r'모사사우루스'), ('snake', r'(?<!도마)뱀')]
-OVR.update({'titanoboa': 'snake', 'bahariasaurus': 'cerato', 'deltadromeus': 'cerato', 'kotasaurus': 'seu', 'pedopenna': 'avmes', 'pantolambda': 'eumisc', 'coronosaurus': 'ceratop'})
+OVR.update({'titanoboa': 'snake', 'bahariasaurus': 'cerato', 'deltadromeus': 'cerato', 'kotasaurus': 'seu', 'pedopenna': 'avmes', 'pantolambda': 'eumisc', 'coronosaurus': 'ceratop', 'yizhousaurus': 'sprim'})
 
 import json, glob, re, sys, os
 root = os.path.join(os.path.dirname(__file__), '..')
