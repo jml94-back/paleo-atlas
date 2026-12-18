@@ -1,0 +1,100 @@
+{
+  "id": "leptocyon",
+  "order": 1479,
+  "ko": "렙토키온",
+  "sci": "Leptocyon",
+  "mean": "가느다란 개",
+  "era": "neo",
+  "ma": "약 3400만~900만 년 전",
+  "age": 20,
+  "grp": "개과(개아과)",
+  "diet": "잡식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "북아메리카",
+  "kid": "여우보다 작은 아주 오래된 개예요. 작고 빠른 동물과 열매를 먹었어요.",
+  "fun": "몸무게가 2 kg쯤이었고, L. delicatus는 지금까지 산 개과 동물 중 가장 작은 편이에요.",
+  "pro": "Matthew(1918)가 명명한 개아과(Caninae)의 가장 이른 속으로, 같은 때 나타난 보로파구스아과(Borophaginae)와 자매군이다. Tedford, Wang & Taylor(2009)는 북미 개아과 화석을 정리하며 렙토키온의 새 종(L. douglassi, L. matthewi 등)을 명명했다. Wang, Tedford & Taylor(1999)는 보로파구스아과 계통 분석에서 개아과 쪽 비교군으로 다루었다. 보로파구스아과가 강한 무는 힘으로 진화한 반면, 렙토키온은 작고 빠른 먹이를 잡는 쪽으로 적응했다.",
+  "debate": "속에 몇 종을 넣을지(4종~11종)가 자료마다 다르며, 마지막 무렵 여우를 닮은 계통과 현생 개아과의 관계도 논의된다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "잡식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "cat",
+  "papers": [
+    "tedford-2009",
+    "wang-1999"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "여러 종에 걸쳐 이빨과 머리뼈가 꽤 많이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 0
+    },
+    "note": "주로 머리뼈와 이빨로 종을 나눠요."
+  },
+  "sites": [],
+  "detail": {
+    "named": {
+      "by": "Matthew",
+      "year": 1918,
+      "note": "그리스어 leptos(가느다란)+kyon(개). Neocynodesmus는 동물이명."
+    },
+    "type": null,
+    "strata": "북아메리카 올리고세 전기~마이오세 후기 여러 지층.",
+    "traits": [
+      "몸무게 약 2 kg의 작은 몸.",
+      "가늘고 긴 주둥이.",
+      "작고 빠른 먹이를 잡는 데 맞는 이빨."
+    ],
+    "numbers": [
+      {
+        "k": "몸무게",
+        "v": "약 2 kg",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1918,
+        "text": "속이 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 1999,
+        "text": "보로파구스아과 계통 분석에서 비교군으로 다뤄졌다.",
+        "refs": [
+          "wang-1999"
+        ]
+      },
+      {
+        "year": 2009,
+        "text": "북미 개아과 정리와 함께 새 종들이 명명되었다.",
+        "refs": [
+          "tedford-2009"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "hyloplesion",
+  "order": 223,
+  "ko": "힐로플레시온",
+  "sci": "Hyloplesion longicostatum",
+  "mean": "숲 가까이 사는 것",
+  "era": "car",
+  "ma": "약 3억 700만 년 전",
+  "age": 307,
+  "grp": "미소룡류(공추류)",
+  "diet": "육식",
+  "size": 0.08,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra"
+  ],
+  "loc": "체코 니르자니·트르제모슈나",
+  "kid": "도롱뇽만 한 작은 옛 네발동물이에요. 송곳니처럼 큰 이빨이 하나 있었어요.",
+  "fun": "앞발가락이 세 개뿐이고, 아주 어린 개체가 한때 다른 동물로 잘못 이름 붙기도 했어요.",
+  "pro": "체코 니르자니와 트르제모슈나의 석탄기 후기 지층에서 나온 미소룡류로, 프리치가 처음 Stelliosaurus longicostatus로 기재한 뒤 Hyloplesion 속으로 옮겨졌다. 세모난 머리뼈에 큰 입천장 구멍, 송곳니처럼 커진 다섯 번째 위턱 이빨, 큰 어깨뼈, 앞발가락 셋이 특징이며 뒷다리가 앞다리보다 크다. Carroll & Gaskill(1978)이 해부를 정리했고, Olori(2015)는 니르자니 표본 18점으로 뼈가 굳는 순서를 분석하며 입천장이 미크로브라키스와 더 비슷하다고 재해석했다. Seeleya pusilla와 Orthocosta microscopica는 아주 어린 개체로 보아 동의어가 되었다.",
+  "debate": "작은 이름들이 정말 어린 힐로플레시온인지, 미소룡류가 하나의 무리인지가 논쟁거리다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "육상",
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "amph",
+  "papers": [
+    "olori-2015",
+    "carroll-1978"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "니르자니에서 십여 점 이상(연구에 18점)이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "온몸이 이어진 작은 표본들이 있어요."
+  },
+  "sites": [
+    {
+      "name": "체코 니르자니",
+      "lon": 13.21,
+      "lat": 49.71
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Fritsch(Frič)",
+      "year": 1883,
+      "note": "그리스어 hyle(숲)·plesion(가까이). 종명 longicostatum은 '긴 갈비뼈의'."
+    },
+    "type": null,
+    "strata": "체코 니르자니·트르제모슈나의 석탄기 후기(펜실베이니아기 중기) 탄층.",
+    "traits": [
+      "송곳니처럼 큰 다섯 번째 위턱 이빨.",
+      "앞발가락이 셋.",
+      "뒷다리가 앞다리보다 크다."
+    ],
+    "numbers": [
+      {
+        "k": "표본 크기",
+        "v": "약 17~77 mm",
+        "refs": []
+      },
+      {
+        "k": "연구 표본 수",
+        "v": "18점",
+        "refs": [
+          "olori-2015"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1883,
+        "text": "프리치가 힐로플레시온 속을 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 1978,
+        "text": "미소룡류 재검토에서 해부가 정리되었다.",
+        "refs": [
+          "carroll-1978"
+        ]
+      },
+      {
+        "year": 2015,
+        "text": "뼈 형성 순서가 분석되었다.",
+        "refs": [
+          "olori-2015"
+        ]
+      }
+    ]
+  }
+}

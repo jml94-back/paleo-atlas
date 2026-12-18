@@ -1,0 +1,92 @@
+{
+  "id": "clarazia",
+  "order": 329,
+  "ko": "클라라지아",
+  "sci": "Clarazia schinzi",
+  "mean": "클라라즈의 것",
+  "era": "tri",
+  "ma": "약 2억 4300만~2억 4100만 년 전",
+  "age": 242,
+  "grp": "탈라토사우루스류",
+  "diet": "육식(추정)",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur"
+  ],
+  "loc": "스위스 몬테산조르조",
+  "kid": "스위스의 트라이아스기 바다에 살던 수수께끼 파충류예요. 화석이 적어서 아직 모르는 게 많아요.",
+  "fun": "오랫동안 정체가 모호해 '문제의 파충류'로 불리다가 탈라토사우루스류로 정리되었어요.",
+  "pro": "중기 트라이아스기 몬테산조르조에서 나온 탈라토사우루스류로 C. schinzi 한 종만 있다. Peyer(1936)가 티치노 석회암 알프스 동물상 연구의 일부로 명명했고, Rieppel(1987)이 헤셸레리아와 함께 다시 조사해 해부 구조와 계통 위치를 검토했다. 몸 크기 등 자세한 수치는 확인된 자료가 적다.",
+  "debate": "헤셸레리아 등과 함께 탈라토사우루스류 안에서 어느 가지에 속하는지 의견이 갈린다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": null,
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "mosa",
+  "papers": [
+    "peyer-1936",
+    "rieppel-1987"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "몇 점 안 되는 표본으로 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 1,
+      "tail": 1
+    },
+    "note": "일부 골격만 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "스위스 몬테산조르조",
+      "lon": 8.95,
+      "lat": 45.91
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Bernhard Peyer",
+      "year": 1936,
+      "ref": "peyer-1936",
+      "note": "속명은 클라라즈(Claraz), 종명은 신츠(Schinz)라는 인물을 기린 것으로 보인다."
+    },
+    "type": null,
+    "strata": "스위스 몬테산조르조 중기 트라이아스기 지층.",
+    "traits": [
+      "탈라토사우루스류에 속하는 바다 파충류다.",
+      "한 종만 알려져 있다.",
+      "오랫동안 분류가 수수께끼였다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1936,
+        "text": "Peyer가 명명했다.",
+        "refs": [
+          "peyer-1936"
+        ]
+      },
+      {
+        "year": 1987,
+        "text": "Rieppel이 다시 조사했다.",
+        "refs": [
+          "rieppel-1987"
+        ]
+      }
+    ]
+  }
+}

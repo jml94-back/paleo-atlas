@@ -1,0 +1,131 @@
+{
+  "id": "magnapaulia",
+  "order": 1170,
+  "ko": "마그나파울리아",
+  "sci": "Magnapaulia laticaudus",
+  "mean": "커다란 폴",
+  "era": "cre",
+  "ma": "약 7360만~7300만 년 전",
+  "age": 73,
+  "grp": "조각류(람베오사우루스아과)",
+  "diet": "초식",
+  "size": 12.5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith"
+  ],
+  "loc": "멕시코 바하칼리포르니아주 엘로사리오(엘가요층)",
+  "kid": "멕시코에서 발견된 아주 큰 볏 오리주둥이 공룡이에요. 꼬리가 위아래로 넓적했어요.",
+  "fun": "1981년 처음 기재될 때는 몸길이 15 m가 넘는다고 추정됐지만, 2012년 연구에서 약 12.5 m로 줄었어요. 피부 자국 화석도 함께 나왔어요.",
+  "pro": "백악기 후기 캄파니아절 말 엘가요층의 람베오사우루스아과. Morris(1981)가 ?Lambeosaurus laticaudus로 명명했고, Prieto-Márquez 외(2012)가 같은 지점의 여러 표본과 함께 재기재해 새 속 마그나파울리아로 옮기고 벨라프론스의 자매군으로 분석했다. 꼬리의 혈관궁이 척추 몸통 길이의 약 4배에 이르러 꼬리가 위아래로 높다. 몸길이는 약 12.5 m로 람베오사우루스아과 중 가장 큰 편이며, Jiménez-Moreno 외(2025)는 개체군 모델로 1 km²당 약 0.13~0.17마리의 밀도를 추정했다.",
+  "debate": "Morris는 높은 꼬리와 큰 몸집을 근거로 물에서도 생활했다고 보았지만 확실하지 않고, 2012년 이전에는 람베오사우루스·히파크로사우루스 소속을 두고 의견이 갈렸다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "대형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "habitat"
+    ],
+    "note": "물가 생활 여부에 대해 의견이 갈린다."
+  },
+  "silhouette": "hadro",
+  "papers": [
+    "morris-1981",
+    "prieto-marquez-2012",
+    "jimenez-moreno-2025"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "한 지점에서 여러 개체 뼈가 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "neck": 1,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 2
+    },
+    "note": "머리뼈 일부와 몸·꼬리 뼈, 피부 자국까지 남았어요."
+  },
+  "sites": [
+    {
+      "name": "멕시코 바하칼리포르니아주 엘로사리오",
+      "lon": -115.7,
+      "lat": 30.06
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Prieto-Márquez, Chiappe & Joshi",
+      "year": 2012,
+      "ref": "prieto-marquez-2012",
+      "note": "라틴어 magna(큰)+Paulia(폴). 사람 이름 폴(Paul)에서 왔다. 종명 laticaudus는 '넓은 꼬리'."
+    },
+    "type": "LACM 17715 (미국 로스앤젤레스 카운티 자연사박물관), 머리뼈 일부가 있는 부분 골격.",
+    "strata": "멕시코 바하칼리포르니아주 엘가요층(백악기 후기 캄파니아절 말, 약 7360만~7300만 년 전).",
+    "traits": [
+      "꼬리 혈관궁이 척추 몸통 길이의 약 4배로 길다.",
+      "꼬리 신경가시가 높아 꼬리가 위아래로 넓적하다.",
+      "큰 비늘 주위를 작은 육각형 비늘이 둘러싼 피부를 가졌다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 12.5 m",
+        "refs": [
+          "prieto-marquez-2012"
+        ]
+      },
+      {
+        "k": "위팔뼈 길이",
+        "v": "약 80 cm",
+        "refs": [
+          "prieto-marquez-2012"
+        ]
+      },
+      {
+        "k": "추정 개체군 밀도",
+        "v": "1 km²당 약 0.13~0.17마리",
+        "refs": [
+          "jimenez-moreno-2025"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1981,
+        "text": "?Lambeosaurus laticaudus로 명명되었다.",
+        "refs": [
+          "morris-1981"
+        ]
+      },
+      {
+        "year": 2012,
+        "text": "재기재되고 새 속 마그나파울리아가 세워졌다.",
+        "refs": [
+          "prieto-marquez-2012"
+        ]
+      },
+      {
+        "year": 2025,
+        "text": "개체군 밀도가 모델로 추정되었다.",
+        "refs": [
+          "jimenez-moreno-2025"
+        ]
+      }
+    ]
+  }
+}
