@@ -1,0 +1,120 @@
+{
+  "id": "brontoscorpio",
+  "order": 64,
+  "ko": "브론토스코르피오",
+  "sci": "Brontoscorpio anglicus (= Praearcturus gigas)",
+  "mean": "천둥 전갈",
+  "era": "dev",
+  "ma": "약 4억 1500만 년 전",
+  "age": 415,
+  "grp": "전갈",
+  "diet": "육식",
+  "size": 1,
+  "clade": [
+    "anim",
+    "ecdy",
+    "pana",
+    "cheli"
+  ],
+  "loc": "영국 잉글랜드 헤리퍼드셔 일대(올드레드 사암)",
+  "kid": "데본기 초 영국의 강가에 살던 거대한 전갈이에요. 몸길이가 1 m쯤 되었을 것으로 보여요.",
+  "fun": "집게 하나가 최대 16 cm나 돼요. 1870년에는 거대한 쥐며느리 친척으로 잘못 알려졌어요.",
+  "pro": "Kjellesvig-Waering(1972)이 커다란 집게 조각으로 명명한 거대 전갈. Howard 외(2026)는 Woodward(1870)가 등각류로 기재한 Praearcturus gigas를 다시 살펴 로코비아절 거대 전갈로 보고, 브론토스코르피오를 그 동물이명으로 처리했다. 집게는 최대 16 cm, 몸길이는 약 1 m로 추정되어 알려진 가장 큰 전갈이다. 다만 Dunlop & Garwood(2024)는 전갈이라는 판단에 의문을 남겼다.",
+  "debate": "이 화석이 정말 전갈인지(갑각류라는 의견도 있음), 그리고 물속에 살았는지 땅에 살았는지는 아직 논쟁 중이다.",
+  "sizeLabel": "몸길이(추정)",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "물가"
+    ],
+    "traits": [
+      "역대 최대급"
+    ],
+    "disputed": [
+      "habitat"
+    ],
+    "note": "큰 몸집과 강 퇴적층으로 보아 물속이나 물가 생활로 보지만 확실하지 않다."
+  },
+  "silhouette": "arthro",
+  "papers": [
+    "kjellesvig-waering-1972",
+    "howard-2026",
+    "dunlop-2024"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "집게 등 조각 표본 몇 점뿐이에요."
+  },
+  "parts": {
+    "found": {
+      "app": 2,
+      "body": 1
+    },
+    "note": "집게(더듬이다리) 조각이 가장 잘 남았고 몸 전체는 알려지지 않았어요."
+  },
+  "sites": [
+    {
+      "name": "영국 잉글랜드 헤리퍼드셔 롤스톤",
+      "lon": -2.9,
+      "lat": 51.93
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Kjellesvig-Waering",
+      "year": 1972,
+      "ref": "kjellesvig-waering-1972",
+      "note": "그리스어 bronte(천둥)와 scorpio(전갈). 지금은 1870년에 먼저 붙은 Praearcturus gigas의 뒤 이름으로 본다."
+    },
+    "type": null,
+    "strata": "영국 올드레드 사암 세인트모언스층(데본기 초 로코비아절).",
+    "traits": [
+      "집게가 최대 16 cm로 매우 크다.",
+      "강이 흐르던 퇴적층에서 나왔다.",
+      "배 옆 판(에피메라)이 있다."
+    ],
+    "numbers": [
+      {
+        "k": "집게 길이",
+        "v": "최대 약 16 cm",
+        "refs": []
+      },
+      {
+        "k": "몸길이",
+        "v": "약 1 m(추정)",
+        "refs": [
+          "howard-2026"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1870,
+        "text": "Praearcturus gigas가 거대한 등각류로 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 1972,
+        "text": "집게 조각으로 브론토스코르피오가 명명되었다.",
+        "refs": [
+          "kjellesvig-waering-1972"
+        ]
+      },
+      {
+        "year": 2024,
+        "text": "전갈인지에 대한 의문이 제기되었다.",
+        "refs": [
+          "dunlop-2024"
+        ]
+      },
+      {
+        "year": 2026,
+        "text": "프라에아르크투루스와 같은 거대 전갈로 정리되었다.",
+        "refs": [
+          "howard-2026"
+        ]
+      }
+    ]
+  }
+}

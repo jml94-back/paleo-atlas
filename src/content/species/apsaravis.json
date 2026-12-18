@@ -1,0 +1,102 @@
+{
+  "id": "apsaravis",
+  "order": 569,
+  "ko": "압사라비스",
+  "sci": "Apsaravis ukhaana",
+  "mean": "압사라 새",
+  "era": "cre",
+  "ma": "약 8000만 년 전",
+  "age": 80,
+  "grp": "조류형 새(원시 진조류)",
+  "diet": "알려지지 않음",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero",
+    "avia"
+  ],
+  "loc": "몽골 고비 사막",
+  "kid": "몽골 사막에서 납작하지 않고 입체로 남은 옛날 새예요. 오늘날 새로 이어지는 진화의 빈칸을 채워 줬어요.",
+  "fun": "이름은 불교·힌두 신화 속 하늘을 나는 요정 '압사라'에서 따왔어요.",
+  "pro": "백악기 후기 몽골 고비 사막에서 나온 조류형(Ornithuromorpha) 새로, Norell & Clarke(2001)가 거의 완전하고 입체로 보존된 골격 한 점으로 명명했다. 납작하게 눌린 랴오닝 화석과 달리 뼈 모양이 잘 남아 현생 새로 이어지는 형질을 자세히 볼 수 있었다. Clarke & Norell(2002)은 골격을 자세히 기재하고 계통 위치를 분석해 현생 새 무리 바로 바깥쪽에 놓았다.",
+  "debate": "압사라비스가 이크티오르니스 등 다른 원시 진조류와 비교해 현생 새에 얼마나 가까운지는 분석마다 조금씩 다르다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": null,
+    "size": "소형",
+    "habitat": [
+      "육상",
+      "비행"
+    ],
+    "traits": [
+      "깃털"
+    ],
+    "disputed": []
+  },
+  "silhouette": "bird",
+  "papers": [
+    "norell-2001b",
+    "clarke-2002"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "기준 표본 한 점뿐이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "neck": 2,
+      "body": 2,
+      "wing": 2,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "입체로 보존된 거의 완전한 골격이에요."
+  },
+  "sites": [
+    {
+      "name": "몽골 남부 고비 사막",
+      "lon": 101.0,
+      "lat": 43.5
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Norell & Clarke",
+      "year": 2001,
+      "ref": "norell-2001b",
+      "note": "신화 속 날아다니는 요정 압사라(apsara)와 라틴어 avis(새)."
+    },
+    "type": null,
+    "strata": "몽골 고비 사막의 백악기 후기 지층.",
+    "traits": [
+      "뼈가 입체로 보존되었다.",
+      "현생 새와 비슷한 날개 관절을 가졌다.",
+      "현생 새 무리 바로 바깥쪽에 놓인다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 2001,
+        "text": "진화의 공백을 메우는 새로 명명되었다.",
+        "refs": [
+          "norell-2001b"
+        ]
+      },
+      {
+        "year": 2002,
+        "text": "골격을 자세히 기재하고 계통 위치를 분석했다.",
+        "refs": [
+          "clarke-2002"
+        ]
+      }
+    ]
+  }
+}
