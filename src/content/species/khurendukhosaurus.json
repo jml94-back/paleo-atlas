@@ -1,0 +1,125 @@
+{
+  "id": "khurendukhosaurus",
+  "order": 926,
+  "ko": "쿠렌두코사우루스",
+  "sci": "Khurendukhosaurus orlovi",
+  "mean": "후렌두흐의 도마뱀",
+  "era": "cre",
+  "ma": "약 1억 1000만~1억 년 전",
+  "age": 105,
+  "grp": "코리스토데라(목 긴 민물 파충류)",
+  "diet": "육식",
+  "size": 1,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur"
+  ],
+  "loc": "몽골 중부 후렌두흐, 러시아 부랴티야",
+  "kid": "목이 길고 꼬리가 높은 물속 파충류예요. 높은 꼬리를 흔들며 헤엄쳤을 거예요.",
+  "fun": "오랫동안 뼈 몇 조각만 있어 '수수께끼의 파충류'로 불렸어요. 1996년에 찾은 한 마리 분량의 뼈로 비로소 몸 모양이 드러났어요.",
+  "pro": "Sigogneau-Russell & Efimov(1984)가 몽골 후렌두흐층의 부분 골격(PIN 3386/3)으로 명명했다. Matsumoto 외(2009)가 새 표본으로 재기재했고, Matsumoto 외(2019)는 1996년 채집된 MPC-MX 1/107로 목뼈가 13개 이상인 목 긴 체형과 약 1 m 몸길이를 밝혔다. 이 분석에서 히팔로사우루스+쇼카와 무리의 자매군으로 나왔다. 꼬리 신경가시가 길어 높은 꼬리로 헤엄쳤을 것으로 본다.",
+  "debate": "Skutschas(2008)는 러시아의 둘째 종 K. bajkalensis를 의문명으로 보았고, 이 속을 원시적 코리스토데라로 본 예전 견해도 확인되지 않았다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "tany",
+  "papers": [
+    "sigogneau-russell-1984",
+    "matsumoto-2009",
+    "matsumoto-2019"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "몽골의 부분 골격 몇 점과 러시아의 조각 뼈가 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "neck": 2,
+      "body": 2,
+      "fore": 1,
+      "hind": 1,
+      "tail": 2
+    },
+    "note": "MPC-MX 1/107에 머리뼈 일부와 몸뼈 대부분이 남았어요."
+  },
+  "sites": [
+    {
+      "name": "몽골 중부 후렌두흐",
+      "lon": 106.9,
+      "lat": 46.9
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Sigogneau-Russell & Efimov",
+      "year": 1984,
+      "ref": "sigogneau-russell-1984",
+      "note": "산지 후렌두흐(Khuren Dukh)에서 따온 이름. 종명은 러시아 고생물학자 오를로프를 기렸다."
+    },
+    "type": "PIN 3386/3(러시아 고생물학연구소), 부분 몸뼈 골격.",
+    "strata": "몽골 후렌두흐층(백악기 전기 알바절 중기~후기).",
+    "traits": [
+      "목뼈가 13개 이상인 긴 목.",
+      "꼬리 신경가시가 길어 꼬리가 높았다.",
+      "목 긴 코리스토데라 중 큰 편(약 1 m)."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 1 m",
+        "refs": [
+          "matsumoto-2019"
+        ]
+      },
+      {
+        "k": "목뼈 수",
+        "v": "13개 이상",
+        "refs": [
+          "matsumoto-2019"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1984,
+        "text": "몽골 부분 골격으로 명명되었다.",
+        "refs": [
+          "sigogneau-russell-1984"
+        ]
+      },
+      {
+        "year": 1996,
+        "text": "MPC-MX 1/107이 채집되었다.",
+        "refs": [
+          "matsumoto-2019"
+        ]
+      },
+      {
+        "year": 2009,
+        "text": "새 표본으로 재기재되었다.",
+        "refs": [
+          "matsumoto-2009"
+        ]
+      },
+      {
+        "year": 2019,
+        "text": "몸 비율과 계통 위치가 밝혀졌다.",
+        "refs": [
+          "matsumoto-2019"
+        ]
+      }
+    ]
+  }
+}

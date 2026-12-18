@@ -5,6 +5,8 @@
   "journal": "Zootaxa",
   "finding": "캄프토사우루스로 분류되던 종들을 재검토해 일부를 우테오돈·오스마카사우루스 같은 다른 속으로 옮김",
   "species": [
-    "camptosaurus"
+    "camptosaurus",
+    "cumnoria",
+    "uteodon"
   ]
 }

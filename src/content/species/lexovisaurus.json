@@ -1,0 +1,123 @@
+{
+  "id": "lexovisaurus",
+  "order": 600,
+  "ko": "렉소비사우루스",
+  "sci": "Lexovisaurus durobrivensis",
+  "mean": "렉소비족의 도마뱀",
+  "era": "jur",
+  "ma": "약 1650만 년 전",
+  "age": 164,
+  "grp": "검룡류",
+  "diet": "초식",
+  "size": 6,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith",
+    "thyreo",
+    "stego"
+  ],
+  "loc": "영국 잉글랜드 케임브리지셔 옥스퍼드 점토층",
+  "kid": "등에 뼈 판과 가시가 있던 영국의 검룡이에요. 몸길이가 6미터쯤 됐어요.",
+  "fun": "이 공룡의 뼈 일부는 한때 거대한 물고기 뼈로 착각됐는데, 그 물고기가 바로 리드시크티스예요. 이름은 프랑스 노르망디에 살던 옛 갈리아 부족 렉소비족에서 따왔어요.",
+  "pro": "쥐라기 중기 칼로비아절 중기(Kosmoceras jason 대) 옥스퍼드 점토층 피터버러 층원의 검룡류. Hulke(1887)가 엉치뼈와 엉덩뼈(NHMUK R1989)로 Omosaurus durobrivensis를 명명했고, Hoffstetter(1957)가 노르망디 화석까지 묶어 새 속 Lexovisaurus를 세웠다. Maidment 외(2008)는 기준 표본이 진단 불가능하다며 의문명으로 보고, 노르망디 골격 등은 Loricatosaurus로 떼어냈다. 몸길이 약 6 m, 몸무게 약 2톤으로 추정된다.",
+  "debate": "기준 표본(골반)만으로 종을 구별할 수 없다는 이유로 의문명이라는 견해와, 같은 산지의 영국 표본을 묶어 유효하다는 견해가 맞선다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "대형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "stego",
+  "papers": [
+    "hulke-1887",
+    "hoffstetter-1957",
+    "maidment-2008"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "기준 표본은 엉치뼈와 엉덩뼈뿐이고, 다른 표본은 로리카토사우루스로 옮겨졌어요."
+  },
+  "parts": {
+    "found": {
+      "head": 0,
+      "body": 1,
+      "fore": 0,
+      "hind": 1,
+      "tail": 0
+    },
+    "note": "골반(엉치뼈 다섯 개와 엉덩뼈 두 개)이 기준 표본이에요."
+  },
+  "sites": [
+    {
+      "name": "영국 케임브리지셔 아이 근처 탠홀트",
+      "lon": -0.19,
+      "lat": 52.61
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Hoffstetter",
+      "year": 1957,
+      "ref": "hoffstetter-1957",
+      "note": "노르망디 지방의 옛 갈리아 부족 렉소비(Lexovii)와 그리스어 sauros(도마뱀). 종명은 피터버러 근처 로마 시대 지명 두로브리배(Durobrivae)에서 왔다. 종은 Hulke(1887)가 Omosaurus durobrivensis로 처음 명명했다."
+    },
+    "type": "NHMUK R1989 (영국 런던 자연사박물관), 엉치뼈 다섯 개와 엉덩뼈 두 개.",
+    "strata": "영국 옥스퍼드 점토층 피터버러 층원, 쥐라기 중기 칼로비아절 중기.",
+    "traits": [
+      "등에 뼈 판과 가시가 있었다.",
+      "골반 너비가 1 m를 넘는다.",
+      "검룡과의 이른 무리에 속한다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 6 m",
+        "refs": []
+      },
+      {
+        "k": "몸무게",
+        "v": "약 2톤",
+        "refs": []
+      },
+      {
+        "k": "기준 표본 골반 너비",
+        "v": "114 cm",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1887,
+        "text": "Hulke가 Omosaurus durobrivensis로 명명했다.",
+        "refs": [
+          "hulke-1887"
+        ]
+      },
+      {
+        "year": 1957,
+        "text": "Hoffstetter가 새 속 렉소비사우루스를 세웠다.",
+        "refs": [
+          "hoffstetter-1957"
+        ]
+      },
+      {
+        "year": 2008,
+        "text": "의문명으로 판정되고 일부 표본이 로리카토사우루스로 옮겨졌다.",
+        "refs": [
+          "maidment-2008"
+        ]
+      }
+    ]
+  }
+}

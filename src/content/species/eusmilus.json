@@ -1,0 +1,120 @@
+{
+  "id": "eusmilus",
+  "order": 1522,
+  "ko": "에우스밀루스",
+  "sci": "Eusmilus bidentatus",
+  "mean": "진짜 검(칼)",
+  "era": "pal",
+  "ma": "약 3470만~2950만 년 전",
+  "age": 32,
+  "grp": "님라부스과(가짜 검치호)",
+  "diet": "육식",
+  "size": 0.45,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam",
+    "felif"
+  ],
+  "loc": "유럽(프랑스 등)과 북아메리카(미국 오리건주 존데이층 등)",
+  "kid": "긴 칼 같은 송곳니를 가진 고양이 닮은 사냥꾼이에요. 하지만 진짜 고양이가 아니라 '가짜 검치호'라는 다른 무리예요.",
+  "fun": "이빨이 26개뿐이라 보통 육식동물(44개)보다 훨씬 적어요. 아래턱에 뼈로 된 '칼집'이 있어 긴 송곳니를 보호했어요.",
+  "pro": "에오세 후기~올리고세 전기의 님라부스과 동물로, 고양이과와 독립적으로 검치를 진화시킨 수렴진화의 예다. 모식종 E. bidentatus는 몸무게 약 10 kg, 스라소니만 했다. Barrett(2016)는 북아메리카 종들을 모두 Hoplophoneus로 옮겼으나, Barrett(2021)는 일부를 다시 Eusmilus로 돌리고 약 111 kg의 가장 큰 종 E. adelos를 명명했다. Lautenschlager 외(2020)는 검치 포식자들의 턱 벌림·물기 역학을 비교해 겉모습이 비슷해도 기능은 다양했음을 보였다.",
+  "debate": "북아메리카 종들을 Eusmilus에 넣을지 Hoplophoneus에 넣을지를 두고 분류가 여러 번 바뀌었다.",
+  "sizeLabel": "어깨 높이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "cat",
+  "papers": [
+    "barrett-2016",
+    "barrett-2021",
+    "lautenschlager-2020"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "여러 종에 걸쳐 머리뼈와 턱이 몇~십여 점 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 0
+    },
+    "note": "머리뼈와 아래턱이 가장 잘 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "미국 오리건주 존데이 화석층",
+      "lon": -119.65,
+      "lat": 44.55
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Gervais",
+      "year": 1876,
+      "note": "그리스어 eu(진짜)·smilē(칼). 모식종은 Filhol(1873)이 Machairodus bidentatus로 처음 기재했다."
+    },
+    "type": null,
+    "strata": "유럽·북아메리카의 에오세 후기~올리고세 전기 지층.",
+    "traits": [
+      "위 송곳니가 칼처럼 길다.",
+      "아래턱 앞쪽에 송곳니를 감싸는 커다란 뼈 날개(플랜지)가 있다.",
+      "이빨 수가 26개로 매우 적다."
+    ],
+    "numbers": [
+      {
+        "k": "몸무게(E. bidentatus)",
+        "v": "약 10.2 kg",
+        "refs": []
+      },
+      {
+        "k": "몸무게(E. adelos)",
+        "v": "약 111 kg",
+        "refs": [
+          "barrett-2021"
+        ]
+      },
+      {
+        "k": "턱 벌림 각도",
+        "v": "약 89~107°",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1876,
+        "text": "Gervais가 에우스밀루스 속을 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 2016,
+        "text": "북아메리카 종들이 호플로포네우스로 옮겨졌다.",
+        "refs": [
+          "barrett-2016"
+        ]
+      },
+      {
+        "year": 2021,
+        "text": "가장 큰 종 E. adelos가 명명되고 일부 종이 다시 에우스밀루스로 돌아왔다.",
+        "refs": [
+          "barrett-2021"
+        ]
+      }
+    ]
+  }
+}

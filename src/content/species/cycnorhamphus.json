@@ -1,0 +1,120 @@
+{
+  "id": "cycnorhamphus",
+  "order": 684,
+  "ko": "키크노람푸스",
+  "sci": "Cycnorhamphus suevicus",
+  "mean": "백조 부리",
+  "era": "jur",
+  "ma": "약 1억 5200만 년 전",
+  "age": 152,
+  "grp": "익룡(갈로닥틸루스류)",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "ptero"
+  ],
+  "loc": "독일 바덴뷔르템베르크 누스플링엔, 프랑스 칸쥐에르",
+  "kid": "턱 끝에만 이빨이 있고 그 뒤로 턱 사이가 벌어지는 신기한 익룡이에요. 조개 같은 딱딱한 먹이를 집어 깨 먹었을지도 몰라요.",
+  "fun": "한동안 '갈로닥틸루스'라는 다른 이름으로도 불렸어요. 두 이름 중 먼저 지어진 키크노람푸스가 결국 이겼답니다.",
+  "pro": "Quenstedt(1855)가 누스플링엔의 키메리지절 셰일 표본 GPIT 80으로 Pterodactylus suevicus를 명명했고 Seeley(1870)가 Cycnorhamphus로 옮겼다. Fabre(1974)가 프랑스 칸쥐에르 표본으로 Gallodactylus를 세웠으나, Bennett(1996)는 Cycnorhamphus에 우선권이 있다고 보았다. Bennett(2013)는 칸쥐에르 표본의 차이를 나이·성별·개체 차로 보고 C. canjuersensis를 C. suevicus에 합쳤다. 턱 끝의 짧은 말뚝 이빨과 그 뒤 턱 사이 틈은 황새의 일종인 '열린부리황새'처럼 단단한 무척추동물을 깨 먹는 데 쓰였다는 추측이 있다.",
+  "debate": "턱 사이 틈과 그 안의 연조직 구조가 어떤 먹이 습성을 뜻하는지는 아직 추측 단계이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "비행",
+      "물가"
+    ],
+    "traits": [],
+    "disputed": [
+      "diet"
+    ],
+    "note": "턱 틈의 기능(조개 깨기 등)은 추측에 머문다."
+  },
+  "silhouette": "ptero",
+  "papers": [
+    "bennett-1996b",
+    "bennett-2013b"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "독일과 프랑스에서 나온 골격 몇 점이에요(한 점은 1944년 폭격으로 사라졌어요)."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "wing": 2,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "관절된 골격이 여럿 있어 몸 전체를 잘 알아요."
+  },
+  "sites": [
+    {
+      "name": "독일 누스플링엔",
+      "lon": 8.89,
+      "lat": 48.13
+    },
+    {
+      "name": "프랑스 바르주 칸쥐에르",
+      "lon": 6.45,
+      "lat": 43.65
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Seeley",
+      "year": 1870,
+      "note": "그리스어 kyknos(백조)·rhamphos(부리). 종명 suevicus는 슈바벤 지방(Suevia)을 뜻한다. 종은 Quenstedt(1855)가 처음 명명했다."
+    },
+    "type": "GPIT 80 (독일 튀빙겐 대학교), Quenstedt(1855)의 기준 표본.",
+    "strata": "독일 누스플링엔 키메리지절 셰일(후기 쥐라기), 프랑스 칸쥐에르 석회암.",
+    "traits": [
+      "턱 끝에만 짧고 굵은 말뚝 이빨이 있다.",
+      "이빨 뒤로 위아래 턱이 휘어 틈이 생긴다.",
+      "나이 든 개체일수록 이빨이 더 뭉툭하다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1855,
+        "text": "Pterodactylus suevicus로 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 1870,
+        "text": "Seeley가 Cycnorhamphus 속으로 옮겼다.",
+        "refs": []
+      },
+      {
+        "year": 1974,
+        "text": "칸쥐에르 표본으로 Gallodactylus가 세워졌다.",
+        "refs": []
+      },
+      {
+        "year": 1996,
+        "text": "Cycnorhamphus의 우선권이 정리되었다.",
+        "refs": [
+          "bennett-1996b"
+        ]
+      },
+      {
+        "year": 2013,
+        "text": "Gallodactylus canjuersensis가 C. suevicus에 합쳐졌다.",
+        "refs": [
+          "bennett-2013b"
+        ]
+      }
+    ]
+  }
+}

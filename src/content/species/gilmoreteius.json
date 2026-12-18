@@ -1,0 +1,100 @@
+{
+  "id": "gilmoreteius",
+  "order": 1216,
+  "ko": "길모레테이우스",
+  "sci": "Gilmoreteius ferrugenous",
+  "mean": "길모어의 테이도마뱀",
+  "era": "cre",
+  "ma": "약 8000만~7000만 년 전",
+  "age": 75,
+  "grp": "폴리글리파노돈류 도마뱀",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "squam"
+  ],
+  "loc": "몽골 고비 사막",
+  "kid": "몽골 고비 사막에 살던 도마뱀이에요. 원래 이름이 다른 동물과 겹쳐서 새 이름을 받았어요.",
+  "fun": "옛 이름 '마크로케팔로사우루스'는 '머리 큰 도마뱀'이라는 뜻이었지만 이미 다른 동물이 쓰던 이름이었어요.",
+  "pro": "몽골 백악기 후기의 폴리글리파노돈류 도마뱀. 원래 Gilmore(1943)가 마크로케팔로사우루스로 명명했고 Sulimski(1975)가 여러 종을 포함한 이 무리를 자세히 기재했다. 마크로케팔로사우루스라는 이름이 이미 쓰이고 있어 Langer(1998)가 대체명 길모레테이우스와 과 이름 길모레테이이과를 제안했다. G. chulsanensis, G. gilmorei, G. sulimskii 등 여러 종이 알려져 있다.",
+  "debate": "폴리글리파노돈류 안에서 종들의 관계와 각 종의 유효성은 아직 정리 중이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": null,
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "snake",
+  "papers": [
+    "sulimski-1975",
+    "langer-1998"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "여러 종에 걸쳐 머리뼈 위주 표본이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 0,
+      "hind": 0,
+      "tail": 0
+    },
+    "note": "주로 머리뼈가 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "몽골 고비 사막 남부",
+      "lon": 103.0,
+      "lat": 43.8
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Langer",
+      "year": 1998,
+      "ref": "langer-1998",
+      "note": "원래 이름 Macrocephalosaurus(Gilmore, 1943)가 이미 쓰여 대체명으로 지었다. 길모어와 테이도마뱀(Teius)을 합친 이름."
+    },
+    "type": null,
+    "strata": "몽골 고비 사막의 백악기 후기 지층.",
+    "traits": [
+      "머리가 큰 편이다.",
+      "폴리글리파노돈류에 속한다.",
+      "여러 종이 알려져 있다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1943,
+        "text": "마크로케팔로사우루스로 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 1975,
+        "text": "몽골의 여러 종이 기재되었다.",
+        "refs": [
+          "sulimski-1975"
+        ]
+      },
+      {
+        "year": 1998,
+        "text": "대체명 길모레테이우스가 제안되었다.",
+        "refs": [
+          "langer-1998"
+        ]
+      }
+    ]
+  }
+}

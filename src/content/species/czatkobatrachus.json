@@ -1,0 +1,109 @@
+{
+  "id": "czatkobatrachus",
+  "order": 295,
+  "ko": "차트코바트라쿠스",
+  "sci": "Czatkobatrachus polonicus",
+  "mean": "차트코비체의 개구리",
+  "era": "tri",
+  "ma": "약 2억 5000만~2억 4700만 년 전",
+  "age": 249,
+  "grp": "줄기 개구리(살리엔티아)",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra"
+  ],
+  "loc": "폴란드 차트코비체 1 채석장",
+  "kid": "트라이아스기 초에 살던 아주 오래된 개구리 친척이에요. 지금 개구리보다 꼬리가 조금 남아 있었어요.",
+  "fun": "트리아도바트라쿠스와 함께 가장 오래된 현생 양서류 무리 화석 가운데 하나예요.",
+  "pro": "Evans & Borsuk-Białynicka(1998)가 폴란드 차트코비체 1 동굴 퇴적물의 흩어진 뼈들로 명명한 줄기 개구리로, 개구리 현생 무리(무미류) 바깥에 놓인다. Borsuk-Białynicka & Evans(2002)는 어깨뼈(견갑오훼골)를 기재했고, Evans & Borsuk-Białynicka(2009)는 알려진 뼈 전체를 종합해 짧은 꼬리와 길어진 엉덩뼈 같은 특징을 정리했다. 뼈는 따로 흩어져 있지만 표면 보존이 아주 좋다. 트라이아스기 전기 올레네키아세로, 개구리 몸 구조가 생겨나는 초기 단계를 보여 준다.",
+  "debate": "척추 개수가 얼마나 줄었는지, 뛰는 능력이 어느 정도였는지는 흩어진 뼈만으로는 정하기 어렵다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "육상",
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "amph",
+  "papers": [
+    "evans-1998",
+    "borsuk-bialynicka-2002",
+    "evans-2009b"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "흩어진 뼈 여러 점이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈 조각, 척추, 어깨뼈, 엉덩뼈 등이 따로따로 나왔어요."
+  },
+  "sites": [
+    {
+      "name": "폴란드 차트코비체 1 채석장",
+      "lon": 19.65,
+      "lat": 50.15
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Evans & Borsuk-Białynicka",
+      "year": 1998,
+      "ref": "evans-1998",
+      "note": "산지 차트코비체(Czatkowice)와 그리스어 batrachos(개구리), 종명은 '폴란드의'."
+    },
+    "type": null,
+    "strata": "폴란드 차트코비체 1 채석장 동굴 퇴적물(트라이아스기 전기 올레네키아세).",
+    "traits": [
+      "짧은 꼬리.",
+      "길어진 엉덩뼈.",
+      "현생 개구리 무리 바깥의 줄기 개구리."
+    ],
+    "numbers": [
+      {
+        "k": "시대",
+        "v": "트라이아스기 전기(올레네키아세)",
+        "refs": [
+          "evans-1998"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1998,
+        "text": "줄기 개구리로 명명되었다.",
+        "refs": [
+          "evans-1998"
+        ]
+      },
+      {
+        "year": 2002,
+        "text": "어깨뼈가 기재되었다.",
+        "refs": [
+          "borsuk-bialynicka-2002"
+        ]
+      },
+      {
+        "year": 2009,
+        "text": "전체 뼈대가 종합 기재되었다.",
+        "refs": [
+          "evans-2009b"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "bavarisaurus",
+  "order": 721,
+  "ko": "바바리사우루스",
+  "sci": "Bavarisaurus macrodactylus",
+  "mean": "바이에른의 도마뱀",
+  "era": "jur",
+  "ma": "약 1억 5000만 년 전",
+  "age": 150,
+  "grp": "원시 도마뱀(유린목)",
+  "diet": "육식(곤충)",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "squam"
+  ],
+  "loc": "독일 바이에른주 졸른호펜 석회암(알트뮐탈층)",
+  "kid": "독일 바이에른에서 나온 쥐라기 도마뱀이에요. 오랫동안 작은 공룡 콤프소그나투스가 잡아먹은 도마뱀으로 유명했어요.",
+  "fun": "콤프소그나투스 배 속 도마뱀은 2018년에 바바리사우루스가 아닌 새로운 도마뱀으로 밝혀져 '기준 표본 속의 기준 표본'이 됐어요.",
+  "pro": "쥐라기 후기 티톤절 알트뮐탈층(졸른호펜 석회암)의 기저 유린목으로, 바바리사우루스과의 유일한 속이다. Wagner(1852)가 Homoeosaurus macrodactylus로 기재했고 Hoffstetter(1953)가 새 속으로 옮겼다. Evans(1994)는 새 머리뼈 재료를 기재해 이 속을 다시 해석했다. Ostrom(1978)이 콤프소그나투스 배 속 도마뱀을 이 속에 넣었으나, Conrad(2018)는 이를 별개의 새 속으로 보아 바바리사우루스와 분리했다.",
+  "debate": "콤프소그나투스의 먹이로 알려진 도마뱀이 정말 바바리사우루스인지가 오래 논의되었고, Conrad(2018) 이후 다른 속으로 보는 견해가 나왔다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "snake",
+  "papers": [
+    "evans-1994",
+    "conrad-2018"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "기준 표본 일부는 사라졌고, 머리뼈 재료 등 몇 점이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "기준 표본 일부가 사라져 남은 재료가 조각나 있어요."
+  },
+  "sites": [
+    {
+      "name": "독일 바이에른주 졸른호펜",
+      "lon": 10.98,
+      "lat": 48.9
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Hoffstetter",
+      "year": 1953,
+      "note": "'바이에른의 도마뱀'. 원래 Wagner(1852)가 Homoeosaurus macrodactylus로 기재한 종이다."
+    },
+    "type": "BSPHM 1873 III (독일 바이에른 주립 컬렉션), 일부는 사라짐.",
+    "strata": "독일 알트뮐탈층(졸른호펜 석회암, 쥐라기 후기 티톤절).",
+    "traits": [
+      "바바리사우루스과의 유일한 속이다.",
+      "유린목의 기저 무리에 속한다.",
+      "긴 발가락에서 종명(macrodactylus, '긴 발가락')이 왔다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1852,
+        "text": "Homoeosaurus macrodactylus로 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 1994,
+        "text": "새 머리뼈 재료가 기재되었다.",
+        "refs": [
+          "evans-1994"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "콤프소그나투스 배 속 도마뱀이 다른 속으로 분리되었다.",
+        "refs": [
+          "conrad-2018"
+        ]
+      }
+    ]
+  }
+}

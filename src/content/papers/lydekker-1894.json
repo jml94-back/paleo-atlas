@@ -1,0 +1,11 @@
+{
+  "authors": "Lydekker, R.",
+  "year": 1894,
+  "title": "Cetacean skulls from Patagonia",
+  "journal": "Anales del Museo de La Plata",
+  "finding": "파타고니아의 화석 고래 머리뼈들을 기재해 프로스쿠알로돈을 명명하고 노토케투스 표본에 다른 이름(Argyrodelphis)을 붙임",
+  "species": [
+    "notocetus",
+    "prosqualodon"
+  ]
+}

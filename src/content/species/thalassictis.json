@@ -1,0 +1,92 @@
+{
+  "id": "thalassictis",
+  "order": 1645,
+  "ko": "탈라시크티스",
+  "sci": "Thalassictis robusta",
+  "mean": "이름 뜻은 확인하지 못했습니다",
+  "era": "neo",
+  "ma": "약 1500만~700만 년 전",
+  "age": 10,
+  "grp": "하이에나과",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam",
+    "felif"
+  ],
+  "loc": "유럽, 아시아, 북아프리카",
+  "kid": "뼈를 부수기 전의 옛 하이에나 친척이에요. 몸이 가볍고 날렵한 사냥꾼이었어요.",
+  "fun": "지금 하이에나처럼 뼈를 씹어 먹는 대신, 여우나 사향고양이처럼 생긴 초기 하이에나 무리에 속해요.",
+  "pro": "1850년 Gervais가 노르드만의 이름으로 발표한 하이에나과 속으로, 마이오세 중~후기 아시아와 마이오세 후기 유럽·북아프리카에 살았다. Kurtén(1982)은 Thalassictis robusta와 Ictitherium viverrinum의 지위를 검토해 이 속을 하이에나과에 두었다. Werdelin & Solounias(1991)는 하이에나과 전체를 정리하며 이 속이 측계통일 수 있다고 보았다. Palhyaena, Miohyaena 등이 동물이명으로 묶인다.",
+  "debate": "속이 하나의 공통 조상 무리(단계통)가 아니라 여러 계통을 섞은 측계통일 수 있다는 지적이 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "cat",
+  "papers": [
+    "kurten-1982",
+    "werdelin-1991"
+  ],
+  "specimens": null,
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 0,
+      "fore": 0,
+      "hind": 0,
+      "tail": 0
+    },
+    "note": "주로 턱과 이빨로 알려졌어요."
+  },
+  "sites": [],
+  "detail": {
+    "named": {
+      "by": "Gervais (Nordmann)",
+      "year": 1850,
+      "note": "노르드만이 붙인 이름을 제르베가 발표했다."
+    },
+    "type": null,
+    "strata": "유라시아·북아프리카의 마이오세 중기~후기 지층.",
+    "traits": [
+      "뼈를 부수는 하이에나 이전의 날렵한 초기 하이에나류.",
+      "고기를 자르는 이빨이 발달했다.",
+      "여러 종이 유라시아에 널리 퍼졌다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1850,
+        "text": "속이 발표되었다.",
+        "refs": []
+      },
+      {
+        "year": 1982,
+        "text": "T. robusta의 지위가 검토되었다.",
+        "refs": [
+          "kurten-1982"
+        ]
+      },
+      {
+        "year": 1991,
+        "text": "하이에나과 정리에서 측계통 가능성이 제기되었다.",
+        "refs": [
+          "werdelin-1991"
+        ]
+      }
+    ]
+  }
+}

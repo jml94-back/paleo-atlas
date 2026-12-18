@@ -1,0 +1,107 @@
+{
+  "id": "batrachiderpeton",
+  "order": 217,
+  "ko": "바트라키데르페톤",
+  "sci": "Batrachiderpeton reticulatum",
+  "mean": "개구리 같은 기는 동물",
+  "era": "car",
+  "ma": "약 3억 1000만 년 전",
+  "age": 310,
+  "grp": "넥트리드류(공추류)",
+  "diet": "육식",
+  "size": 0.05,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra"
+  ],
+  "loc": "영국 잉글랜드 노섬벌랜드 뉴섬",
+  "kid": "머리가 짧고 넓적한 옛 양서류 친척이에요. 길고 납작한 꼬리로 호수에서 헤엄쳤어요.",
+  "fun": "같은 호수 화석 가운데 두 번째로 흔한 동물이었어요. 새끼와 어른 화석이 함께 나왔어요.",
+  "pro": "석탄기 후기 노섬벌랜드 탄전의 넥트리드로 디플로카울루스과의 원시적 일원이다. Hancock & Atthey(1869)가 명명했다. Boyd(1984)는 뉴섬 호수 퇴적층 군집에서 표본 21점(최소 9개체)을 확인하고, 몸을 물결치며 헤엄친 물속 동물로 머리뼈 약 5 cm, 작은 무척추동물을 으깨 먹기 알맞은 턱을 가졌다고 해석했다.",
+  "debate": "종 두 개(B. reticulatum, B. lineatum)의 구분과 넥트리드류 안의 위치는 표본이 적어 확실하지 않다.",
+  "sizeLabel": "머리뼈 길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "amph",
+  "papers": [
+    "hancock-1869",
+    "boyd-1984"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "뉴섬에서 21점(최소 9마리)이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 0,
+      "hind": 0,
+      "tail": 1
+    },
+    "note": "머리뼈 위주이고 몸통·꼬리는 일부예요."
+  },
+  "sites": [
+    {
+      "name": "영국 노섬벌랜드 뉴섬",
+      "lon": -1.51,
+      "lat": 55.11
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Hancock & Atthey",
+      "year": 1869,
+      "ref": "hancock-1869",
+      "note": "그리스어 batrachos(개구리)·herpeton(기는 동물). 종명은 그물 무늬(reticulatum)에서."
+    },
+    "type": null,
+    "strata": "영국 노섬벌랜드 탄전 뉴섬 호수 퇴적층(석탄기 후기).",
+    "traits": [
+      "주둥이가 짧은 넓은 머리뼈.",
+      "길고 납작한 꼬리.",
+      "으깨기에 알맞은 턱."
+    ],
+    "numbers": [
+      {
+        "k": "머리뼈 길이",
+        "v": "약 5 cm",
+        "refs": [
+          "boyd-1984"
+        ]
+      },
+      {
+        "k": "뉴섬 표본",
+        "v": "21점(최소 9개체)",
+        "refs": [
+          "boyd-1984"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1869,
+        "text": "노섬벌랜드 탄전 화석으로 명명되었다.",
+        "refs": [
+          "hancock-1869"
+        ]
+      },
+      {
+        "year": 1984,
+        "text": "뉴섬 네발동물 군집 연구에서 생태가 해석되었다.",
+        "refs": [
+          "boyd-1984"
+        ]
+      }
+    ]
+  }
+}

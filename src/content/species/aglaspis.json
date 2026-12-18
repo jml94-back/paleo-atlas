@@ -1,0 +1,95 @@
+{
+  "id": "aglaspis",
+  "order": 97,
+  "ko": "아글라스피스",
+  "sci": "Aglaspis spinifer",
+  "mean": "빛나는 방패(가시를 가진)",
+  "era": "cam",
+  "ma": "약 4억 9000만 년 전(후기 캄브리아기)",
+  "age": 490,
+  "grp": "아글라스피스류(아르티오포다)",
+  "diet": "기타",
+  "size": 0,
+  "clade": [
+    "anim",
+    "ecdy",
+    "pana",
+    "trilo"
+  ],
+  "loc": "미국 위스콘신주",
+  "kid": "투구게를 조금 닮은 후기 캄브리아기 바다 절지동물이에요. 바닥을 기어 다니며 살았어요.",
+  "fun": "오랫동안 투구게의 조상 무리로 여겨졌지만, 다리를 자세히 보니 그렇지 않을 수도 있다는 결과가 나왔어요.",
+  "pro": "속은 Hall(1862)이 위스콘신 포츠담 사암 화석으로 세웠고, A. spinifer는 Raasch(1939)가 명명했다. Briggs, Bruton & Whittington(1979)은 A. spinifer의 부속지를 기재하고 그 의미를 검토해 아글라스피스류를 협각류에 넣던 기존 견해에 의문을 제기했다. Hesselbo(1992)는 위스콘신 후기 캄브리아기 아글라스피스류를 종합 재검토했다. 지금은 아르티오포다 안에 놓인다.",
+  "debate": "아글라스피스류가 협각류와 가까운지, 삼엽충 친척(아르티오포다)인지가 오랜 논쟁거리였다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "기타",
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "trilo",
+  "papers": [
+    "hall-1862",
+    "briggs-1979",
+    "hesselbo-1992"
+  ],
+  "specimens": null,
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "tail": 2,
+      "app": 1
+    },
+    "note": "등껍질은 잘 남고 부속지는 일부만 남았어요."
+  },
+  "sites": [
+    {
+      "name": "미국 위스콘신주",
+      "lon": -89.9,
+      "lat": 43.8
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Raasch",
+      "year": 1939,
+      "note": "속은 Hall(1862)이 모식종 A. barrandei로 세웠다. 종명 spinifer는 라틴어로 '가시를 가진'."
+    },
+    "type": null,
+    "strata": "미국 위스콘신주 후기 캄브리아기 사암층.",
+    "traits": [
+      "머리방패와 마디진 몸통, 가시 모양 꼬리를 가진다.",
+      "바닥을 기어 다니는 생활을 했다.",
+      "부속지 구조가 아르티오포다 계통 논의의 근거가 되었다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1862,
+        "text": "아글라스피스 속이 명명되었다.",
+        "refs": [
+          "hall-1862"
+        ]
+      },
+      {
+        "year": 1979,
+        "text": "A. spinifer의 부속지가 기재되었다.",
+        "refs": [
+          "briggs-1979"
+        ]
+      },
+      {
+        "year": 1992,
+        "text": "위스콘신 아글라스피스류가 재검토되었다.",
+        "refs": [
+          "hesselbo-1992"
+        ]
+      }
+    ]
+  }
+}

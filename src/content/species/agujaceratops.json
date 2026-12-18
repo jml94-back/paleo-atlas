@@ -1,0 +1,120 @@
+{
+  "id": "agujaceratops",
+  "order": 1153,
+  "ko": "아구하케라톱스",
+  "sci": "Agujaceratops mariscalensis",
+  "mean": "아구하층의 뿔 얼굴",
+  "era": "cre",
+  "ma": "약 7700만 년 전",
+  "age": 77,
+  "grp": "각룡류(카스모사우루스아과)",
+  "diet": "초식",
+  "size": 4.3,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith",
+    "margino",
+    "cera",
+    "ceratop"
+  ],
+  "loc": "미국 텍사스주 빅벤드 국립공원(아구하층)",
+  "kid": "텍사스주 빅벤드에서 발견된 뿔공룡이에요. 눈 위에 긴 뿔이 있고 프릴 끝이 하트 모양으로 파였어요.",
+  "fun": "처음에는 카스모사우루스의 한 종으로 이름 붙었다가 나중에 자기만의 속 이름을 얻었어요. 1938년에 캔 뼈가 수십 년 뒤에야 제대로 연구됐답니다.",
+  "pro": "백악기 후기 캄파니아절 아구하층의 카스모사우루스아과 각룡. Lehman(1989)이 여러 개체 뼈를 Chasmosaurus mariscalensis로 기재했고, Lucas 외(2006)가 새 속 아구하케라톱스로 분리했다. Lehman 외(2016)는 새 표본을 기재해 개체 변이가 크다는 점을 보이고 래틀스네이크산 머리뼈로 두 번째 종 A. mavericus를 세웠다. 몸길이 약 4.3 m, 몸무게 약 1.5톤으로 추정된다.",
+  "debate": "여러 개체가 한꺼번에 묻힌 뼈 무더기가 홍수·가뭄 같은 사고인지 무리 생활의 흔적인지는 결론이 나지 않았다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "cera",
+  "papers": [
+    "lehman-1989",
+    "lucas-2006",
+    "lehman-2016"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "한 채석장에서 여러 개체 분량 뼈가 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈가 비교적 잘 남았고 몸 뼈는 여러 개체에서 흩어져 나왔어요."
+  },
+  "sites": [
+    {
+      "name": "미국 텍사스주 빅벤드 국립공원",
+      "lon": -103.25,
+      "lat": 29.25
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Lucas, Sullivan & Hunt",
+      "year": 2006,
+      "ref": "lucas-2006",
+      "note": "아구하층(Aguja)에서 따온 이름. 종명은 처음 Lehman(1989)이 붙인 C. mariscalensis에서 이어졌다."
+    },
+    "type": "UTEP P.37.7.086 (미국 텍사스 대학교 엘패소), 어른 머리뼈 일부.",
+    "strata": "미국 텍사스주 아구하층 상부 셰일 부층 아래쪽(백악기 후기 캄파니아절, 약 7700만 년 전).",
+    "traits": [
+      "코뿔은 짧고 눈 위 뿔은 길게 뒤로 휜다.",
+      "길쭉한 프릴 뒤쪽이 하트 모양으로 파였다.",
+      "프릴 가장자리가 물결 모양이다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 4.3 m",
+        "refs": []
+      },
+      {
+        "k": "몸무게",
+        "v": "약 1.5톤",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1989,
+        "text": "Chasmosaurus mariscalensis로 기재되었다.",
+        "refs": [
+          "lehman-1989"
+        ]
+      },
+      {
+        "year": 2006,
+        "text": "새 속 아구하케라톱스로 분리되었다.",
+        "refs": [
+          "lucas-2006"
+        ]
+      },
+      {
+        "year": 2016,
+        "text": "새 표본과 함께 재검토되고 두 번째 종 A. mavericus가 명명되었다.",
+        "refs": [
+          "lehman-2016"
+        ]
+      }
+    ]
+  }
+}

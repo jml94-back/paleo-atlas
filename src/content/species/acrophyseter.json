@@ -1,0 +1,110 @@
+{
+  "id": "acrophyseter",
+  "order": 1671,
+  "ko": "아크로피세테르",
+  "sci": "Acrophyseter deinodon",
+  "mean": "끝(뾰족한) 향유고래, 무서운 이빨",
+  "era": "neo",
+  "ma": "약 850만~670만 년 전",
+  "age": 8,
+  "grp": "원시 향유고래(향유고래상과)",
+  "diet": "육식",
+  "size": 4,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam",
+    "ceta"
+  ],
+  "loc": "페루 남부 피스코층",
+  "kid": "크기는 작지만 이빨이 아주 무서운 옛날 향유고래예요. 위아래 턱의 큰 이빨로 바다표범이나 다른 고래를 사냥했을 거예요.",
+  "fun": "몸길이는 4미터쯤으로 범고래보다 작았지만, 턱뼈에 혹 같은 뼈 돌기가 있을 만큼 세게 물었어요. 종명 deinodon은 '무서운 이빨'이란 뜻이에요.",
+  "pro": "페루 피스코층 마이오세 후기의 '대형 포식성(macroraptorial)' 원시 향유고래. Lambert 외(2008)가 기준 표본 머리뼈 MNHN SAS 1626으로 A. deinodon을 명명했다. 몸길이는 약 4~4.5 m로 추정된다. Lambert 외(2014)는 턱뼈 표면의 뼈 돌기가 큰 먹이를 무는 힘을 견딘 흔적이라고 해석했고, Lambert 외(2017)는 두 번째 종 A. robustus를 명명하며 페루 마이오세 대형 포식성 향유고래들을 정리했다.",
+  "debate": "리비아탄·브리그모피세테르 등 다른 대형 포식성 향유고래와 어떻게 묶이는지(하나의 무리인지, 여러 번 따로 진화했는지) 논쟁이 있다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "lambert-2008",
+    "lambert-2014",
+    "lambert-2017"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "머리뼈 위주로 두 종에 걸쳐 몇 점만 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 0,
+      "fin": 0,
+      "tail": 0
+    },
+    "note": "이빨이 박힌 머리뼈와 아래턱이 잘 남아 있어요."
+  },
+  "sites": [
+    {
+      "name": "페루 남부 피스코층(사카코 일대)",
+      "lon": -74.6,
+      "lat": -15.5
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Lambert, Bianucci & de Muizon",
+      "year": 2008,
+      "ref": "lambert-2008",
+      "note": "그리스어 akros(끝, 뾰족한)와 향유고래 Physeter를 합친 이름. 종명은 deinos(무서운)·odous(이빨)."
+    },
+    "type": "MNHN SAS 1626 (프랑스 국립자연사박물관), 머리뼈.",
+    "strata": "페루 남부 피스코층, 마이오세 후기(약 850만~670만 년 전).",
+    "traits": [
+      "위아래 턱 모두에 크고 튼튼한 이빨이 있다.",
+      "주둥이가 짧고 위로 약간 휘었다.",
+      "턱뼈에 뼈 돌기가 있어 큰 먹이를 물었다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 4~4.5 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 2008,
+        "text": "피스코층 머리뼈로 명명되었다.",
+        "refs": [
+          "lambert-2008"
+        ]
+      },
+      {
+        "year": 2014,
+        "text": "턱의 뼈 돌기로 큰 먹이 사냥을 뒷받침했다.",
+        "refs": [
+          "lambert-2014"
+        ]
+      },
+      {
+        "year": 2017,
+        "text": "두 번째 종 A. robustus가 명명되었다.",
+        "refs": [
+          "lambert-2017"
+        ]
+      }
+    ]
+  }
+}

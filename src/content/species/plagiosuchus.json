@@ -1,0 +1,109 @@
+{
+  "id": "plagiosuchus",
+  "order": 350,
+  "ko": "플라기오수쿠스",
+  "sci": "Plagiosuchus pustuliferus",
+  "mean": "비스듬한 악어",
+  "era": "tri",
+  "ma": "약 2억 4000만~2억 3700만 년 전",
+  "age": 239,
+  "grp": "플라기오사우루스류(분추류)",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra"
+  ],
+  "loc": "독일(중기 트라이아스기 레텐코일·에르푸르트층)",
+  "kid": "눈구멍이 머리의 대부분을 차지하는 신기한 옛 양서류예요. 몸이 납작하고 넓었어요.",
+  "fun": "눈과 관자놀이 구멍이 합쳐진 큰 구멍이 머리뼈 길이의 약 80%나 돼요. 이빨은 머리 앞쪽에만 있었어요.",
+  "pro": "중기 트라이아스기 독일의 플라기오사우루스류. Fraas(1896)가 Plagiosternum pustuliferum으로 기재했고 Huene(1922)이 새 속으로 옮겼다. Damiani 외(2009)는 머리뼈를 처음 자세히 기재해 눈 뒤 뼈가 사라지고 거대한 안와측두창이 생겼으며 이빨줄이 짧다고 밝혔다. Konietzko-Meier & Schmitt(2013)는 넙다리뼈 조직을 얇은 절편과 마이크로CT로 분석했다.",
+  "debate": "거대한 눈구멍과 짧은 이빨줄이 어떤 먹이 습성(빨아들이기 등)에 쓰였는지 해석이 갈린다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "amph",
+  "papers": [
+    "damiani-2009",
+    "konietzkomeier-2013"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "여러 수집지에서 머리뼈와 가슴 뼈 등이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 0
+    },
+    "note": "머리뼈와 가슴 뼈, 넙다리뼈 등이 있어요."
+  },
+  "sites": [
+    {
+      "name": "독일 바덴뷔르템베르크주",
+      "lon": 9.7,
+      "lat": 49.2
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Huene",
+      "year": 1922,
+      "note": "그리스어 plagios(비스듬한)·suchus(악어). 종명은 뼈 표면의 작은 혹(pustule)에서."
+    },
+    "type": null,
+    "strata": "독일 중기 트라이아스기 하부 코이퍼(에르푸르트층, 라디니안).",
+    "traits": [
+      "안와측두창이 머리뼈 길이의 약 80%.",
+      "이빨줄이 머리 앞쪽에만 짧게 있다.",
+      "가슴 뼈 표면에 작은 혹 무늬가 있다."
+    ],
+    "numbers": [
+      {
+        "k": "안와측두창 길이",
+        "v": "머리뼈 길이의 약 80%",
+        "refs": [
+          "damiani-2009"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1896,
+        "text": "Plagiosternum pustuliferum으로 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 1922,
+        "text": "플라기오수쿠스 속으로 옮겨졌다.",
+        "refs": []
+      },
+      {
+        "year": 2009,
+        "text": "머리뼈가 자세히 기재되었다.",
+        "refs": [
+          "damiani-2009"
+        ]
+      },
+      {
+        "year": 2013,
+        "text": "넙다리뼈 조직이 분석되었다.",
+        "refs": [
+          "konietzkomeier-2013"
+        ]
+      }
+    ]
+  }
+}

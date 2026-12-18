@@ -1,0 +1,116 @@
+{
+  "id": "shastasaurus",
+  "order": 383,
+  "ko": "샤스타사우루스",
+  "sci": "Shastasaurus pacificus",
+  "mean": "샤스타 도마뱀",
+  "era": "tri",
+  "ma": "약 2억 3000만~2억 1000만 년 전",
+  "age": 230,
+  "grp": "어룡(샤스타사우루스류)",
+  "diet": "육식",
+  "size": 21,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "ichthy"
+  ],
+  "loc": "미국 캘리포니아주 샤스타 카운티, 캐나다 브리티시컬럼비아주",
+  "kid": "트라이아스기 바다에 살던 커다란 어룡이에요. 가장 큰 종은 길이가 21 m나 되었다고 해요.",
+  "fun": "주둥이가 짧고 이빨이 거의 없어서, 고래처럼 먹이를 쭉 빨아들였다는 주장이 나왔어요.",
+  "pro": "Merriam(1895)이 캘리포니아 북부 카닉절 후기 지층의 화석으로 명명한 어룡이다. 기준종 S. pacificus는 7 m가 넘고, 캐나다 파도넷층(노릭절 중기)의 S. sikanniensis는 21 m에 이르는 것으로 추정된다. Sander 외(2011)는 중국의 이빨 없는 짧은 주둥이 종(S. liangae)을 근거로 샤스타사우루스류가 흡입 섭식자였다고 주장했으나, Motani 외(2013)는 이에 반대했다.",
+  "debate": "S. sikanniensis를 샤스타사우루스와 쇼니사우루스 중 어디에 넣을지, 그리고 흡입 섭식을 했는지가 계속 논쟁 중이다.",
+  "sizeLabel": "몸길이(최대 종 S. sikanniensis)",
+  "tags": {
+    "diet": "육식",
+    "size": "대형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [
+      "역대 최대급"
+    ],
+    "disputed": [
+      "diet",
+      "size"
+    ],
+    "note": "가장 큰 종의 소속 속과 흡입 섭식 여부가 논쟁이다."
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "merriam-1895",
+    "sander-2011b"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "여러 종에 걸쳐 부분 골격 여러 점이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 2,
+      "fin": 1,
+      "tail": 1
+    },
+    "note": "종마다 남은 부위가 달라요."
+  },
+  "sites": [
+    {
+      "name": "미국 캘리포니아주 샤스타 카운티",
+      "lon": -122.3,
+      "lat": 40.8
+    },
+    {
+      "name": "캐나다 브리티시컬럼비아주 시카니치프강",
+      "lon": -122.7,
+      "lat": 57.2
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Merriam",
+      "year": 1895,
+      "ref": "merriam-1895",
+      "note": "기준 표본이 나온 캘리포니아주 샤스타 카운티(샤스타산)에서 따왔다."
+    },
+    "type": null,
+    "strata": "미국 캘리포니아 북부 트라이아스기 후기 카닉절 후기 지층(S. pacificus), 캐나다 파도넷층 노릭절 중기(S. sikanniensis).",
+    "traits": [
+      "주둥이가 짧고 이빨이 적거나 없는 종이 있다.",
+      "몸이 길고 지느러미가 비교적 가늘다.",
+      "가장 큰 종은 역대 최대급 해양 파충류다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이(S. pacificus)",
+        "v": "7 m 이상",
+        "refs": []
+      },
+      {
+        "k": "몸길이(S. sikanniensis)",
+        "v": "최대 약 21 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1895,
+        "text": "메리엄이 캘리포니아 화석으로 명명했다.",
+        "refs": [
+          "merriam-1895"
+        ]
+      },
+      {
+        "year": 2011,
+        "text": "중국 종을 근거로 흡입 섭식설이 제기되었다.",
+        "refs": [
+          "sander-2011b"
+        ]
+      }
+    ]
+  }
+}

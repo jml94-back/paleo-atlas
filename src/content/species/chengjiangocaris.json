@@ -1,0 +1,93 @@
+{
+  "id": "chengjiangocaris",
+  "order": 35,
+  "ko": "청장고카리스",
+  "sci": "Chengjiangocaris kunmingensis",
+  "mean": "청장의 새우(쿤밍에서 나온 종)",
+  "era": "cam",
+  "ma": "약 5억 1800만 년 전",
+  "age": 518,
+  "grp": "푸셴후이아류(초기 절지동물)",
+  "diet": "기타",
+  "size": 0,
+  "clade": [
+    "anim",
+    "ecdy",
+    "pana"
+  ],
+  "loc": "중국 윈난성 쿤밍 일대",
+  "kid": "몸마디가 아주 많은 초기 절지동물이에요. 화석 속에 신경까지 남아 있어서 유명해요.",
+  "fun": "5억 년도 더 된 화석인데 몸속 신경 하나하나가 보일 정도로 잘 남았어요.",
+  "pro": "푸셴후이아류 절지동물로, 속은 Hou & Bergström(1991)이 C. longiformis로 세웠고 C. kunmingensis는 Yang 외(2013)가 명명했다. Yang 외(2013)는 이 종에서 머리 바로 뒤의 특수한 부속지를 찾아 초기 절지동물의 머리 구성을 논의했다. Yang 외(2016)는 사다리 모양 배쪽 신경삭과 마디마다 있는 신경절, 개별 말초 신경까지 보존된 표본을 보고했다. 앞몸통에 좁은 등판이 최대 16개 있다.",
+  "debate": "화석 속 어두운 띠가 정말 신경인지, 부패 과정의 흔적인지에 대한 의문이 제기되기도 한다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "기타",
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "arthro",
+  "papers": [
+    "yang-2013",
+    "yang-2016"
+  ],
+  "specimens": null,
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "app": 2,
+      "tail": 1
+    },
+    "note": "부속지와 배쪽 신경삭까지 보존되었어요."
+  },
+  "sites": [
+    {
+      "name": "중국 윈난성 쿤밍",
+      "lon": 102.83,
+      "lat": 24.88
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Yang, Ortega-Hernández, Butterfield & Zhang",
+      "year": 2013,
+      "ref": "yang-2013",
+      "note": "속명은 청장(Chengjiang)과 '새우'(caris), 종명은 쿤밍에서 따왔다."
+    },
+    "type": null,
+    "strata": "중국 윈난성 캄브리아기 제3절 지층.",
+    "traits": [
+      "앞몸통에 좁은 등판이 최대 16개 있다.",
+      "머리 뒤에 먹이 다루기에 특화된 부속지가 있다.",
+      "사다리 모양 배쪽 신경삭과 마디별 신경절이 있다."
+    ],
+    "numbers": [
+      {
+        "k": "앞몸통 좁은 등판",
+        "v": "최대 16개",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 2013,
+        "text": "C. kunmingensis가 명명되고 특수 부속지가 기재되었다.",
+        "refs": [
+          "yang-2013"
+        ]
+      },
+      {
+        "year": 2016,
+        "text": "신경계가 보존된 표본이 보고되었다.",
+        "refs": [
+          "yang-2016"
+        ]
+      }
+    ]
+  }
+}

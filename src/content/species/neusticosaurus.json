@@ -1,0 +1,96 @@
+{
+  "id": "neusticosaurus",
+  "order": 347,
+  "ko": "네우스티코사우루스",
+  "sci": "Neusticosaurus pusillus",
+  "mean": "헤엄치는 도마뱀",
+  "era": "tri",
+  "ma": "약 2억 4000만 년 전",
+  "age": 240,
+  "grp": "파키플레우로사우루스류(기룡류)",
+  "diet": "육식(물고기)",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "plesio"
+  ],
+  "loc": "스위스·이탈리아 몬테 산 조르조, 독일",
+  "kid": "수장룡의 먼 친척인 아주 작은 바다 파충류예요. 얕은 바다에서 작은 물고기를 잡아먹었어요.",
+  "fun": "노토사우루스 무리에서 가장 작은 편에 속해요. 몬테 산 조르조에서 아주 많은 골격이 나와 성장과 암수 차이 연구에 쓰여요.",
+  "pro": "중기 트라이아스기 파키플레우로사우루스류로, 프라스가 1881년 Simosaurus pusillus로 기재한 종에 Seeley(1882)가 새 속명을 붙였다. Sander(1989)는 몬테 산 조르조의 파키플레우로사우루스류를 정리하며 새 종 N. peyeri를 명명했다. 종으로는 N. pusillus, N. edwardsii, N. peyeri, N. toeplitschi 등이 있으며 이탈리아·스위스·독일에서 나온다. 작은 물고기를 먹은 얕은 바다의 포식자로 본다.",
+  "debate": "N. edwardsii 등 일부 종을 이 속에 넣을지, 다른 파키플레우로사우루스류와 어떻게 나눌지는 연구자마다 다르다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "plesio",
+  "papers": [
+    "seeley-1882",
+    "sander-1989"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "몬테 산 조르조에서 아주 많은 골격이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 2
+    },
+    "note": "관절된 전신 골격이 많아요."
+  },
+  "sites": [
+    {
+      "name": "스위스 티치노주 몬테 산 조르조",
+      "lon": 8.95,
+      "lat": 45.91
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Seeley",
+      "year": 1882,
+      "ref": "seeley-1882",
+      "note": "그리스어 neustikos(헤엄치는)+sauros. 종명 pusillus는 라틴어로 '아주 작은'."
+    },
+    "type": "NHMUK PV R53 (영국 자연사박물관).",
+    "strata": "중기 트라이아스기 해성층(스위스·이탈리아 몬테 산 조르조, 독일).",
+    "traits": [
+      "몸이 아주 작고 날씬하다.",
+      "목이 비교적 짧다.",
+      "팔다리가 노처럼 납작해지지 않았다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1882,
+        "text": "네우스티코사우루스라는 속명이 붙었다.",
+        "refs": [
+          "seeley-1882"
+        ]
+      },
+      {
+        "year": 1989,
+        "text": "몬테 산 조르조 파키플레우로사우루스류가 정리되고 새 종이 명명되었다.",
+        "refs": [
+          "sander-1989"
+        ]
+      }
+    ]
+  }
+}

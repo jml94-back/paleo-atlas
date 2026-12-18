@@ -1,0 +1,11 @@
+{
+  "authors": "Huene, F. von",
+  "year": 1929,
+  "title": "Los Saurisquios y Ornithisquios del Cretáceo Argentino",
+  "journal": "Anales del Museo de La Plata",
+  "finding": "아르헨티나 백악기 용반류·조반류를 정리한 대형 논문으로, 라플라타사우루스와 안타르크토사우루스를 정식으로 기재",
+  "species": [
+    "laplatasaurus",
+    "antarctosaurus"
+  ]
+}

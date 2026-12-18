@@ -1,0 +1,105 @@
+{
+  "id": "macgowania",
+  "order": 453,
+  "ko": "맥고와니아",
+  "sci": "Macgowania janiceps",
+  "mean": "맥고완(어룡 연구자 크리스 맥고완)의 것, 종명은 '야누스의 머리'",
+  "era": "tri",
+  "ma": "약 2억 1000만 년 전",
+  "age": 210,
+  "grp": "어룡류(파르비펠비아)",
+  "diet": "육식",
+  "size": 3,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "ichthy"
+  ],
+  "loc": "캐나다 브리티시컬럼비아주 윌리스턴호(파도넷층)",
+  "kid": "트라이아스기 끝 무렵 캐나다 바다에 살던 날씬한 어룡이에요. 생김새가 다음 시대인 쥐라기 어룡을 꼭 닮았어요.",
+  "fun": "종명은 얼굴이 두 개인 로마 신 야누스에서 왔어요. 지나간 트라이아스기와 다가올 쥐라기를 동시에 바라보는 어룡이라는 뜻이에요.",
+  "pro": "McGowan(1996)이 파도넷층 노리아세 중기 표본을 Ichthyosaurus janiceps로 기재했고, Motani(1999)가 계통 분석과 함께 새 속 Macgowania를 세웠다. 기준 표본 ROM 41992는 거의 완전한 머리뼈와 앞지느러미를 포함한다. 몸길이 약 3 m의 소형 파르비펠비아로, 계통 분석에서 위치가 안정적이다. 2009년 발견된 TMP 2009.121.1은 Henderson(2015)이 같은 종으로 기재했다.",
+  "debate": "쥐라기형 어룡 계통 안에서 허드소넬피디아 등과의 정확한 분기 순서는 분석마다 조금씩 다르다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "mcgowan-1996",
+    "motani-1999c"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "기준 표본과 참조 표본, 2009년 표본 등 몇 점이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fin": 2,
+      "tail": 0
+    },
+    "note": "머리뼈와 앞지느러미가 특히 잘 남았어요."
+  },
+  "sites": [
+    {
+      "name": "캐나다 브리티시컬럼비아주 윌리스턴호 피스리치 북쪽 기슭(Jewitt Spur)",
+      "lon": -123.0,
+      "lat": 56.0
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "McGowan(종) / Motani(속)",
+      "year": 1996,
+      "ref": "mcgowan-1996",
+      "note": "처음엔 Ichthyosaurus janiceps로 명명, 1999년 Motani가 맥고완을 기려 새 속을 세웠다. janiceps는 야누스(Janus)+caput(머리)."
+    },
+    "type": "ROM 41992 (RBCM EH 91.2.5), 거의 완전한 머리뼈와 앞지느러미가 있는 부분 골격.",
+    "strata": "캐나다 브리티시컬럼비아주 파도넷층(트라이아스기 후기 노리아세 중기).",
+    "traits": [
+      "쥐라기 어룡을 닮은 유선형 몸.",
+      "몸길이 약 3 m의 작은 어룡.",
+      "거의 완전한 앞지느러미가 알려져 있다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 3 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1996,
+        "text": "Ichthyosaurus janiceps로 처음 명명되었다.",
+        "refs": [
+          "mcgowan-1996"
+        ]
+      },
+      {
+        "year": 1999,
+        "text": "새 속 Macgowania로 옮겨졌다.",
+        "refs": [
+          "motani-1999c"
+        ]
+      },
+      {
+        "year": 2009,
+        "text": "야외 동호회가 새 표본(TMP 2009.121.1)을 찾아 로열 티렐 박물관이 발굴했다.",
+        "refs": []
+      }
+    ]
+  }
+}

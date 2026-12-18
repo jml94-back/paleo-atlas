@@ -1,0 +1,98 @@
+{
+  "id": "penelopognathus",
+  "order": 911,
+  "ko": "페넬로포그나투스",
+  "sci": "Penelopognathus weishampeli",
+  "mean": "들오리 턱",
+  "era": "cre",
+  "ma": "약 1억 1300만~1억 년 전",
+  "age": 110,
+  "grp": "조각류(하드로사우루스상과)",
+  "diet": "초식",
+  "size": 5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith",
+    "ornpod",
+    "hadro"
+  ],
+  "loc": "중국 내몽골자치구(바인고비층)",
+  "kid": "아래턱 화석만 알려진 중국의 초식 공룡이에요. 오리주둥이 공룡의 먼 조상 무리에 속해요.",
+  "fun": "이름은 '들오리 턱'이라는 뜻이에요. 종명은 공룡학자 데이비드 와이섐펠을 기렸어요.",
+  "pro": "내몽골 바인고비층(알비절)의 원시 하드로사우루스상과. Godefroit, Li & Shang(2005)이 아래턱(치골) 화석으로 명명했고, 턱이 알티리누스·프로박트로사우루스와 닮았다. Prieto-Márquez & Carrera Farias(2021)는 필락스를 기재하며 치골 바깥면 각도와 치열이 끝나는 위치 같은 특징을 페넬로포그나투스·텔마토사우루스와 비교했다. 몸길이는 약 5 m로 어림된다.",
+  "debate": "턱 화석뿐이라 정확한 계통 위치가 불안정하다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "size"
+    ],
+    "note": "턱뼈만 있어 몸 크기는 어림값이다."
+  },
+  "silhouette": "hadro",
+  "papers": [
+    "godefroit-2005",
+    "prieto-marquez-2021"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "아래턱 화석뿐이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 1
+    },
+    "note": "아래턱(치골)만 알려졌어요."
+  },
+  "sites": [
+    {
+      "name": "중국 내몽골자치구 서부",
+      "lon": 106.0,
+      "lat": 41.0
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Godefroit, Li & Shang",
+      "year": 2005,
+      "ref": "godefroit-2005",
+      "note": "그리스어 penelops(들오리)·gnathos(턱). 종명은 데이비드 와이섐펠을 기린다."
+    },
+    "type": null,
+    "strata": "중국 내몽골자치구 바인고비층(백악기 전기 알비절).",
+    "traits": [
+      "아래턱이 알티리누스·프로박트로사우루스와 닮았다.",
+      "치열이 갈고리 돌기 뒤끝보다 앞에서 끝난다.",
+      "원시적인 하드로사우루스상과다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 2005,
+        "text": "아래턱 화석으로 명명됐다.",
+        "refs": [
+          "godefroit-2005"
+        ]
+      },
+      {
+        "year": 2021,
+        "text": "유럽의 필락스와 턱 특징이 비교됐다.",
+        "refs": [
+          "prieto-marquez-2021"
+        ]
+      }
+    ]
+  }
+}

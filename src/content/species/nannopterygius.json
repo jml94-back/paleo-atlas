@@ -1,0 +1,119 @@
+{
+  "id": "nannopterygius",
+  "order": 685,
+  "ko": "난노프테리기우스",
+  "sci": "Nannopterygius enthekiodon",
+  "mean": "작은 지느러미",
+  "era": "jur",
+  "ma": "약 1억 5700만~1억 4000만 년 전",
+  "age": 152,
+  "grp": "어룡류(오프탈모사우루스과)",
+  "diet": "육식",
+  "size": 3.5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "ichthy"
+  ],
+  "loc": "영국 도싯주 킴머리지만, 러시아 볼가 지역, 스발바르, 카자흐스탄",
+  "kid": "몸에 비해 지느러미가 아주 작은 쥐라기 어룡이에요. 몸길이는 3.5 m쯤이었어요.",
+  "fun": "이빨이 시멘트질에 '칼집'처럼 싸여 잘 빠지지 않았대요. 그래서 종명이 '칼집에 든 이빨'이라는 뜻이에요.",
+  "pro": "Hulke(1871)가 킴머리지만 킴머리지 점토층의 골격을 Ichthyosaurus enthekiodon으로 기재했고, von Huene(1922)이 작은 앞·뒷지느러미를 근거로 Nannopterygius를 세웠다. 오랫동안 기준 표본을 보기 어려웠으나 Zverkov & Jacobs(2020)가 재검토해 러시아의 Paraophthalmosaurus와 Yasykovia를 동물이명으로 통합하고 스발바르의 N. borealis를 명명했다. 이로써 칼로비아세~베리아세에 걸쳐 넓게 퍼진 계통으로 드러났고, 2022년 카자흐스탄에서도 두 종이 추가되었다. 몸길이는 최대 약 3.5 m로 그중 약 1 m가 꼬리다.",
+  "debate": "러시아 어룡 여러 속을 하나로 묶은 Zverkov & Jacobs(2020)의 처리가 모두 받아들여질지, 그리고 탈라소드라코와의 자매 관계는 더 검증이 필요하다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "hulke-1871",
+    "zverkov-2020"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "여섯 종에 걸쳐 영국·러시아·스발바르·카자흐스탄에서 수십 점이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fin": 2,
+      "tail": 2
+    },
+    "note": "기준 표본은 거의 완전한 관절 골격이에요."
+  },
+  "sites": [
+    {
+      "name": "영국 도싯주 킴머리지만",
+      "lon": -2.13,
+      "lat": 50.61
+    },
+    {
+      "name": "러시아 볼가 지역",
+      "lon": 48.4,
+      "lat": 54.3
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "von Huene(속) / Hulke(종)",
+      "year": 1922,
+      "note": "그리스어 nannos(작은)+pterygion(지느러미). 종명 enthekiodon은 시멘트질에 '싸인' 이빨에서."
+    },
+    "type": null,
+    "strata": "영국 킴머리지 점토층(쥐라기 후기 킴머리지아세); 다른 종은 볼가절~백악기 최초기 지층.",
+    "traits": [
+      "몸에 비해 앞·뒷지느러미가 아주 작다.",
+      "이빨이 시멘트질에 싸여 있다.",
+      "머리 길이 약 50 cm."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "최대 약 3.5 m",
+        "refs": []
+      },
+      {
+        "k": "꼬리 길이",
+        "v": "약 1 m",
+        "refs": []
+      },
+      {
+        "k": "머리 길이",
+        "v": "약 50 cm",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1871,
+        "text": "킴머리지만 골격이 Ichthyosaurus enthekiodon으로 기재되었다.",
+        "refs": [
+          "hulke-1871"
+        ]
+      },
+      {
+        "year": 1922,
+        "text": "von Huene가 새 속 Nannopterygius를 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 2020,
+        "text": "기준 표본이 재검토되고 러시아 속들이 통합되었다.",
+        "refs": [
+          "zverkov-2020"
+        ]
+      }
+    ]
+  }
+}

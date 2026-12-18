@@ -1,0 +1,116 @@
+{
+  "id": "uteodon",
+  "order": 692,
+  "ko": "우테오돈",
+  "sci": "Uteodon aphanoecetes",
+  "mean": "유트족의 이빨",
+  "era": "jur",
+  "ma": "약 1억 5100만 년 전",
+  "age": 151,
+  "grp": "조각류(이구아노돈류)",
+  "diet": "초식",
+  "size": 6,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith",
+    "ornpod",
+    "iguan"
+  ],
+  "loc": "미국 유타주 다이너소어 국립기념물(모리슨층)",
+  "kid": "캄프토사우루스와 아주 닮은 초식 공룡이에요. 평소엔 네 발, 급할 땐 두 발로 다녔을 거예요.",
+  "fun": "속명은 유타주 이름의 유래가 된 원주민 유트족에서 따왔어요. 종명 aphanoecetes는 '눈에 띄지 않는 거주자'라는 뜻이에요.",
+  "pro": "쥐라기 후기 모리슨층 브러시 베이슨 층원의 카네기 채석장에서 나온 머리와 꼬리가 없는 골격 CM 11337이 기준 표본이다. Carpenter & Wilson(2008)이 Camptosaurus aphanoecetes로 명명하고 앞다리의 역학을 분석했다. McDonald(2011)는 골반 등 차이를 근거로 새 속 우테오돈을 세웠다. 반면 Carpenter & Lamanna(2015)는 이 속에 넣었던 뇌머리뼈가 드리오사우루스의 것이라 보고 우테오돈을 다시 캄프토사우루스의 한 종으로 돌렸다.",
+  "debate": "우테오돈이 독립 속인지 캄프토사우루스의 한 종인지 논쟁 중이다. 크기도 6 m 안팎이라는 추정과 2.5 m 정도였다는 추정이 있다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "대형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "size"
+    ],
+    "note": "몸길이 약 6 m 추정과 약 2.5 m 추정(Hartman, 2013)이 엇갈려요."
+  },
+  "silhouette": "hadro",
+  "papers": [
+    "carpenter-2008b",
+    "mcdonald-2011",
+    "carpenter-2015"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "기준 표본인 부분 골격 하나가 중심이에요."
+  },
+  "parts": {
+    "found": {
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "head": 0,
+      "tail": 0
+    },
+    "note": "머리와 꼬리를 뺀 골격이 거의 다 남았어요."
+  },
+  "sites": [
+    {
+      "name": "미국 유타주 다이너소어 국립기념물 카네기 채석장",
+      "lon": -109.3,
+      "lat": 40.44
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "McDonald",
+      "year": 2011,
+      "ref": "mcdonald-2011",
+      "note": "Carpenter & Wilson(2008)의 Camptosaurus aphanoecetes를 McDonald(2011)가 새 속으로 옮겼다. 속명은 유트족과 그리스어 odon(이빨)을 합친 것이다."
+    },
+    "type": "CM 11337 (미국 카네기 자연사박물관), 머리와 꼬리가 없는 부분 골격.",
+    "strata": "미국 모리슨층 브러시 베이슨 층원(쥐라기 후기 티토니아절).",
+    "traits": [
+      "캄프토사우루스와 비슷한 튼튼한 몸이다.",
+      "앞다리로 몸을 받칠 수 있었다.",
+      "부리로 식물을 뜯고 뺨니로 씹었다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 6 m (위키백과 정리 추정, 다른 추정 2.5 m)",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 2008,
+        "text": "캄프토사우루스의 새 종으로 명명됐다.",
+        "refs": [
+          "carpenter-2008b"
+        ]
+      },
+      {
+        "year": 2011,
+        "text": "새 속 우테오돈이 세워졌다.",
+        "refs": [
+          "mcdonald-2011"
+        ]
+      },
+      {
+        "year": 2015,
+        "text": "다시 캄프토사우루스의 한 종으로 보는 연구가 나왔다.",
+        "refs": [
+          "carpenter-2015"
+        ]
+      }
+    ]
+  }
+}

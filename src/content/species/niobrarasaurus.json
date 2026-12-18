@@ -1,0 +1,116 @@
+{
+  "id": "niobrarasaurus",
+  "order": 1079,
+  "ko": "니오브라라사우루스",
+  "sci": "Niobrarasaurus coleii",
+  "mean": "니오브라라층의 도마뱀",
+  "era": "cre",
+  "ma": "약 8700만~8200만 년 전",
+  "age": 85,
+  "grp": "곡룡류(결절룡 무리)",
+  "diet": "초식",
+  "size": 5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith",
+    "thyreo",
+    "ankylo"
+  ],
+  "loc": "미국 캔자스주 서부(니오브라라층 스모키힐 백악)",
+  "kid": "바다 밑 진흙이 굳은 지층에서 발견된 갑옷 공룡이에요. 죽은 뒤 몸이 바다로 떠내려가 가라앉은 것으로 보여요.",
+  "fun": "육지 공룡인데 바다 한가운데 쌓인 지층에서 나왔어요. 이 공룡이 살던 땅은 당시 바다에서 꽤 멀었을 거예요.",
+  "pro": "1930년 버질 콜이 캔자스주 서부 스모키힐 백악에서 찾았고, Mehl(1936)이 처음 Hierosaurus coleii로 기재했다. Carpenter 외(1995)가 니오브라라 백악층 공룡을 다시 정리하며 새 속 니오브라라사우루스를 세웠다. Carpenter & Everhart(2007)는 기준 표본의 머리뼈 조각을 기재해 결절룡과임을 뒷받침했다. 서부 내륙해 한가운데 쌓인 지층에서 나와, 사체가 바다로 떠내려 온 것으로 해석된다.",
+  "debate": "같은 지층의 노도사우루스와 같은 동물일 가능성이 거론되기도 한다.",
+  "sizeLabel": "몸길이(추정)",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "stego",
+  "papers": [
+    "carpenter-1995",
+    "carpenter-2007",
+    "liggett-2005"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "부분 골격 하나가 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 0
+    },
+    "note": "머리뼈 조각과 몸통·팔다리 뼈, 갑옷 일부가 남았어요."
+  },
+  "sites": [
+    {
+      "name": "미국 캔자스주 서부 스모키힐 백악 지대",
+      "lon": -100.5,
+      "lat": 38.85
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Carpenter, Dilkes & Weishampel",
+      "year": 1995,
+      "ref": "carpenter-1995",
+      "note": "화석이 나온 니오브라라층 이름에서 왔고, 종명은 1930년 화석을 찾은 버질 콜을 기렸다. 처음엔 Mehl(1936)이 Hierosaurus coleii로 기재했다."
+    },
+    "type": "MU 650 VP (2002년 캔자스주 헤이스 스턴버그 자연사박물관으로 이관), 부분 골격.",
+    "strata": "니오브라라층 스모키힐 백악 층원, 백악기 후기 코니아세.",
+    "traits": [
+      "결절룡과에 속하는 갑옷 공룡이다.",
+      "바다 퇴적층에서 나온 육지 공룡이다.",
+      "처음엔 히에로사우루스의 한 종으로 분류되었다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 5 m (Holtz), 약 6.5 m (Paul)",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1930,
+        "text": "버질 콜이 캔자스 서부에서 화석을 찾았다.",
+        "refs": []
+      },
+      {
+        "year": 1936,
+        "text": "멜이 Hierosaurus coleii로 기재했다.",
+        "refs": []
+      },
+      {
+        "year": 1995,
+        "text": "새 속 니오브라라사우루스로 옮겨졌다.",
+        "refs": [
+          "carpenter-1995"
+        ]
+      },
+      {
+        "year": 2007,
+        "text": "머리뼈 조각이 기재되었다.",
+        "refs": [
+          "carpenter-2007"
+        ]
+      }
+    ]
+  }
+}
