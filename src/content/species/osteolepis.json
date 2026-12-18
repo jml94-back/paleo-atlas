@@ -1,0 +1,109 @@
+{
+  "id": "osteolepis",
+  "order": 83,
+  "ko": "오스테올레피스",
+  "sci": "Osteolepis macrolepidotus",
+  "mean": "뼈 비늘. 그리스어 osteon(뼈)·lepis(비늘)",
+  "era": "dev",
+  "ma": "약 3억 9천만~3억 8천만 년 전(데본기 중기)",
+  "age": 388,
+  "grp": "네발동물형류(육기어류)",
+  "diet": "육식",
+  "size": 0.2,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc"
+  ],
+  "loc": "영국 스코틀랜드 북부 오르카디아 분지(올드레드사암, 옛 오르카디 호수)",
+  "kid": "네발동물(양서류·파충류·포유류)의 먼 친척인 작은 물고기예요. 몸이 네모난 뼈 비늘로 덮여 있었어요.",
+  "fun": "비늘과 머리뼈 겉에 '코스민'이라는 얇은 층이 있고, 거기 뚫린 작은 구멍들이 물속 진동을 느끼는 감각 기관과 이어졌던 것으로 보여요.",
+  "pro": "데본기 중기 스코틀랜드 오르카디아 분지의 오스테올레피스류 네발동물형 육기어류로, 몸길이 약 20 cm. Sedgwick & Murchison이 먼저 이 이름을 썼지만 기재가 불충분해 Agassiz(1835)가 모식종 O. macrolepidotus의 명명자로 인정된다. Traquair(1888)는 O. arenatus·O. microlepidotus·O. major 등이 모식종과 같으며 차이는 주로 보존 상태 탓이라고 정리했다. Newman(2024)은 지베세 종 O. panderi의 렉토타입을 지정하고 속의 복잡한 명명 역사를 검토했다.",
+  "debate": "19세기에 이름 붙은 여러 종이 실제로 다른 종인지, 보존 상태 차이일 뿐인지가 오래 문제였고 지금도 속의 범위가 다시 검토되고 있다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "fish",
+  "papers": [
+    "agassiz-1835",
+    "traquair-1888",
+    "newman-2024"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "스코틀랜드 올드레드사암에서 온몸 화석이 많이 나와요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fin": 2,
+      "tail": 2
+    },
+    "note": "비늘로 덮인 온몸이 그대로 남은 표본이 많아요."
+  },
+  "sites": [
+    {
+      "name": "영국 스코틀랜드 케이스네스",
+      "lon": -3.4,
+      "lat": 58.45
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Agassiz",
+      "year": 1835,
+      "ref": "agassiz-1835",
+      "note": "그리스어 osteon(뼈)·lepis(비늘). Sedgwick & Murchison(1829)이 먼저 쓴 이름이지만 기재가 부족했다."
+    },
+    "type": null,
+    "strata": "스코틀랜드 올드레드사암 오르카디아 분지(데본기 중기).",
+    "traits": [
+      "비늘과 머리뼈가 코스민이라는 얇은 층으로 덮였다.",
+      "코스민 표면 구멍이 감각 세포와 이어진 관으로 통했다.",
+      "네모나고 큰 뼈 비늘을 가졌다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 20 cm",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1829,
+        "text": "Sedgwick과 Murchison이 이름을 처음 썼다.",
+        "refs": []
+      },
+      {
+        "year": 1835,
+        "text": "Agassiz가 모식종 O. macrolepidotus를 정식으로 기재했다.",
+        "refs": [
+          "agassiz-1835"
+        ]
+      },
+      {
+        "year": 1888,
+        "text": "Traquair가 여러 종을 모식종의 동물이명으로 정리했다.",
+        "refs": [
+          "traquair-1888"
+        ]
+      },
+      {
+        "year": 2024,
+        "text": "O. panderi의 렉토타입이 지정되었다.",
+        "refs": [
+          "newman-2024"
+        ]
+      }
+    ]
+  }
+}

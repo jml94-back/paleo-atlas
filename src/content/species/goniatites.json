@@ -1,0 +1,100 @@
+{
+  "id": "goniatites",
+  "order": 109,
+  "ko": "고니아티테스",
+  "sci": "Goniatites sphaericus",
+  "mean": "각진 (봉합선의) 돌",
+  "era": "car",
+  "ma": "약 3억 3500만~3억 3000만 년 전",
+  "age": 332,
+  "grp": "암모나이트",
+  "diet": "알 수 없음",
+  "size": 0,
+  "clade": [
+    "anim",
+    "lopho"
+  ],
+  "loc": "영국·아일랜드·독일·모로코·미국 등",
+  "kid": "공처럼 동글동글한 껍데기를 가진 아주 오래된 암모나이트 친척이에요. 석탄기 바다에서 헤엄쳤어요.",
+  "fun": "옛날 화석 수집가들은 고생대 암모노이드를 통틀어 '고니아타이트'라고 불렀어요. 그 이름의 주인공이 바로 이 속이에요.",
+  "pro": "De Haan(1825)이 세운 속으로, 기준종 G. sphaericus(Sowerby, 1814)는 석탄기 전기(미시시피세) 비제절 후기의 대표 암모노이드다. 껍데기는 대체로 공 모양이고 배꼽은 좁으며, 표면에 가로·세로 줄이 엇갈린 그물무늬가 흔하다. 봉합선은 엽과 안장이 지그재그로 각진 '고니아타이트형'이다. Korn(2017)은 기준종을 재검토해 종 안의 변이가 크다는 점을 정리했고, Korn & Ebbighausen(2025)은 모로코 중앙 메세타의 G. crenistria·G. sphaericus·G. spirifer대 화석을 기재하며 새 종을 보탰다.",
+  "debate": "껍데기 모양 변이가 커서 고니아티테스 종을 어디까지 나눌지가 연구자마다 다르다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": null,
+    "size": "소형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "disc",
+  "papers": [
+    "korn-2017",
+    "korn-2025"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "석탄기 석회암과 셰일에서 아주 흔해 지층 나이를 정하는 데 쓰여요."
+  },
+  "parts": {
+    "found": {
+      "whole": 2
+    },
+    "note": "껍데기와 봉합선이 잘 남은 표본이 많아요."
+  },
+  "sites": [
+    {
+      "name": "영국 잉글랜드 더비셔",
+      "lon": -1.75,
+      "lat": 53.2
+    },
+    {
+      "name": "모로코 중앙 메세타",
+      "lon": -6.0,
+      "lat": 33.0
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "de Haan",
+      "year": 1825,
+      "note": "그리스어 gonia(각)에서 온 이름으로, 봉합선이 각지게 꺾인 데서 나왔다."
+    },
+    "type": null,
+    "strata": "석탄기 전기(미시시피세) 비제절 후기, Goniatites crenistria·sphaericus·spirifer대.",
+    "traits": [
+      "껍데기가 공처럼 둥글고 배꼽이 좁다.",
+      "봉합선이 지그재그로 각진 고니아타이트형이다.",
+      "표면에 가는 그물무늬가 있다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1814,
+        "text": "소어비가 기준종(당시 Ammonites sphaericus)을 기재했다.",
+        "refs": []
+      },
+      {
+        "year": 1825,
+        "text": "드 한이 고니아티테스 속을 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 2017,
+        "text": "기준종 G. sphaericus가 재검토되었다.",
+        "refs": [
+          "korn-2017"
+        ]
+      },
+      {
+        "year": 2025,
+        "text": "모로코에서 새 종 G. amarensis가 명명되었다.",
+        "refs": [
+          "korn-2025"
+        ]
+      }
+    ]
+  }
+}

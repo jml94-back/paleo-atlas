@@ -1,0 +1,110 @@
+{
+  "id": "turrilites",
+  "order": 573,
+  "ko": "투릴리테스",
+  "sci": "Turrilites costatus",
+  "mean": "탑 모양 돌, 종명은 '갈비가 있는'",
+  "era": "cre",
+  "ma": "약 9800만~9400만 년 전",
+  "age": 96,
+  "grp": "이형 암모나이트",
+  "diet": "알 수 없음",
+  "size": 0,
+  "clade": [
+    "anim",
+    "lopho"
+  ],
+  "loc": "프랑스·스위스·영국 등 유럽, 나이지리아 등",
+  "kid": "소라껍데기처럼 뾰족한 탑 모양으로 감긴 암모나이트예요. 대부분 암모나이트는 납작하게 감기는데 이 친구는 위로 솟았어요.",
+  "fun": "생김새가 고둥과 똑같아 보이지만 고둥이 아니라 암모나이트예요. 껍데기 속 방을 나누는 봉합선을 보면 구별할 수 있어요.",
+  "pro": "Lamarck(1801)가 세운 속으로 백악기 후기 세노마니아절~투로니아절 초의 이형 암모나이트다. 껍데기는 꼭짓점 각이 좁은 높은 나선탑(trochospiral)으로 감기고, 갈비와 3~4줄의 혹이 있다. T. costatus는 세노마니아절 중기 Acanthoceras rhotomagense대의 costatus 아대 이름에 쓰인다. Delamette & Kennedy(1991)는 서부 알프스 응축층에서 이 아대까지의 암모나이트를, Kennedy & Lobitzer(2019)는 나이지리아 오두크파니층의 T. costatus(꼭짓점 각 약 20°)와 T. acutus를 기재했다.",
+  "debate": "투릴리테스를 옛날처럼 리토케라스아목에 넣을지, 지금처럼 안킬로케라스아목에 넣을지 분류 위치가 바뀌어 왔다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": null,
+    "size": "소형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "disc",
+  "papers": [
+    "delamette-1991",
+    "kennedy-2019"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "유럽 세노마니아절 지층에서 꽤 나오지만 조각이 많아요."
+  },
+  "parts": {
+    "found": {
+      "whole": 2
+    },
+    "note": "탑 모양 껍데기의 일부 나선이 조각으로 남는 경우가 많아요."
+  },
+  "sites": [
+    {
+      "name": "나이지리아 크로스리버주 오두크파니",
+      "lon": 8.33,
+      "lat": 5.13
+    },
+    {
+      "name": "스위스·프랑스 서부 알프스 헬베티아 구역",
+      "lon": 6.9,
+      "lat": 46.2
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Lamarck",
+      "year": 1801,
+      "note": "라틴어 turris(탑)에서 왔다. 종명 costatus는 '갈비가 있는'이라는 뜻이다."
+    },
+    "type": null,
+    "strata": "백악기 후기 세노마니아절 중기(Acanthoceras rhotomagense대 Turrilites costatus 아대).",
+    "traits": [
+      "고둥처럼 높은 나선탑으로 감긴다.",
+      "꼭짓점 각이 좁고 뾰족하다.",
+      "갈비와 여러 줄의 혹이 있다."
+    ],
+    "numbers": [
+      {
+        "k": "T. costatus 꼭짓점 각",
+        "v": "약 20°",
+        "refs": [
+          "kennedy-2019"
+        ]
+      },
+      {
+        "k": "T. costatus 나선 높이(가장 큰 조각)",
+        "v": "최대 28 mm",
+        "refs": [
+          "kennedy-2019"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1801,
+        "text": "라마르크가 투릴리테스와 T. costatus를 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 1991,
+        "text": "서부 알프스 응축층의 세노마니아절 암모나이트가 기재되었다.",
+        "refs": [
+          "delamette-1991"
+        ]
+      },
+      {
+        "year": 2019,
+        "text": "나이지리아에서 T. costatus와 T. acutus가 기재되었다.",
+        "refs": [
+          "kennedy-2019"
+        ]
+      }
+    ]
+  }
+}
