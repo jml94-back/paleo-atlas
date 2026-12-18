@@ -2,19 +2,20 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import HeroScene from '../components/HeroScene.astro';
-import SpeciesCard from '../components/SpeciesCard.astro';
 import WorldMap from '../components/WorldMap.astro';
 import TreeNode from '../components/TreeNode.astro';
+import GroupTile from '../components/GroupTile.astro';
+import SilSprite from '../components/SilSprite.astro';
+import { BIG, bigOf, subOf, subName, restName } from '../data/browse';
 import { ERAS } from '../data/eras';
 import { TREE } from '../data/tree';
 import { GLOSSARY } from '../data/glossary';
 import { TIER } from '../data/specimens';
 import { url } from '../lib/util';
-import { TAG_GROUPS, TAG_SYNONYMS, SIZE_RULE, tagList } from '../data/tags';
+import { TAG_GROUPS, SIZE_RULE, tagList } from '../data/tags';
 
 const species = (await getCollection('species')).map((s) => s.data).sort((a, b) => a.order - b.order);
 const papers = await getCollection('papers');
-const groups = [...new Set(species.map((d) => d.grp))];
 const maxDur = Math.max(...ERAS.map((e) => e.s - e.t));
 const events = species.filter((d) => !d.clade.length);
 ---
@@ -54,43 +55,64 @@ const events = species.filter((d) => !d.clade.length);
 <section class="band" id="catalog">
   <div class="wrap">
     <h2>고생물 도감</h2>
+    <p class="kidonly">{species.length}종이 넘는 생물을 큰 무리로 나눴어요. 무리를 누르면 그 안의 작은 무리별로 볼 수 있어요. 이름으로 찾거나 아래 조건을 고르면 맞는 생물만 모아 보여 줘요.</p>
+    <p class="proonly">큰 무리 10개와 세부 무리(계통수 가지)로 나눴습니다. 검색·시대·무리·태그·표본 수 조건을 고르면 조건에 맞는 항목만 카드로 보여 줍니다.</p>
     <div class="tools">
       <input id="q" type="search" placeholder="이름, 학명, 산지, 논문 저자로 찾기" aria-label="검색" />
-      <select id="fg" aria-label="무리"><option value="">모든 무리</option>{groups.map((g) => <option>{g}</option>)}</select>
+      <select id="fe" aria-label="시대"><option value="">모든 시대</option>{ERAS.filter((e) => species.some((d) => d.era === e.k)).map((e) => <option value={e.k}>{e.n}</option>)}</select>
+      <select id="fb" aria-label="큰 무리"><option value="">모든 무리</option>{BIG.map((b) => <option value={b.k}>{b.n}</option>)}</select>
+      <select id="fsub" aria-label="세부 무리" hidden><option value="">세부 무리 전체</option></select>
       <select id="fs" aria-label="표본 수"><option value="">표본 수 전체</option>{[1, 2, 3, 4].map((t) => <option value={t}>{TIER[t]}</option>)}</select>
     </div>
-    <div class="tagbar" id="tagbar">
-      {TAG_GROUPS.map((g) => (
-        <div class="tg" role="group" aria-label={g.n}>
-          <span class="tgn">{g.n}</span>
-          {g.vals.map((v) => {
-            const n = species.filter((d) => tagList(d.tags).some(([k, x]) => k === g.k && x === v)).length;
-            return n > 0 && <button type="button" data-tag={`${g.k}:${v}`} aria-pressed="false">#{v} <small>{n}</small></button>;
-          })}
-        </div>
-      ))}
-      <p class="tagnote">같은 묶음에서 여러 개를 고르면 "또는", 다른 묶음끼리는 "그리고"로 찾아요. 물음표(?)가 붙은 태그는 학계에서 논쟁 중이에요. 크기: {SIZE_RULE}</p>
-    </div>
-    <div class="tabs" role="group" aria-label="보는 방식">
-      <button type="button" data-v="era" aria-pressed="true">시대별</button>
-      <button type="button" data-v="tree" aria-pressed="false">계통별 (계통수)</button>
-      <button type="button" data-v="all" aria-pressed="false">전체 카드</button>
-    </div>
+    <details class="tagbox">
+      <summary>태그로 거르기 (먹이·크기·사는 곳·특징)</summary>
+      <div class="tagbar" id="tagbar">
+        {TAG_GROUPS.map((g) => (
+          <div class="tg" role="group" aria-label={g.n}>
+            <span class="tgn">{g.n}</span>
+            {g.vals.map((v) => {
+              const n = species.filter((d) => tagList(d.tags).some(([k, x]) => k === g.k && x === v)).length;
+              return n > 0 && <button type="button" data-tag={`${g.k}:${v}`} aria-pressed="false">#{v} <small>{n}</small></button>;
+            })}
+          </div>
+        ))}
+        <p class="tagnote">같은 묶음에서 여러 개를 고르면 "또는", 다른 묶음끼리는 "그리고"로 찾아요. 물음표(?)가 붙은 태그는 학계에서 논쟁 중이에요. 크기: {SIZE_RULE}</p>
+      </div>
+    </details>
     <div class="active-f" id="af"></div>
 
-    <div data-view="era">
-      {ERAS.filter((e) => species.some((d) => d.era === e.k)).map((e) => (
-        <div class="era-block" data-era-block={e.k}>
-          <div class="era-h" style={`border-color:${e.c}`}><h3>{e.n}</h3><span class="muted"><i class="sci">{e.e}</i> · 약 {e.s}–{e.t} Ma</span></div>
-          <div class="grid">{species.filter((d) => d.era === e.k).map((d) => <SpeciesCard d={d} />)}</div>
-        </div>
-      ))}
+    <div id="browse">
+      <div class="tabs" role="group" aria-label="보는 방식">
+        <button type="button" data-v="grp" aria-pressed="true">무리별</button>
+        <button type="button" data-v="era" aria-pressed="false">시대별</button>
+        <button type="button" data-v="tree" aria-pressed="false">계통수</button>
+      </div>
+      <div data-view="grp">
+        <div class="gtiles">{BIG.map((b) => {
+          const list = species.filter((d) => bigOf(d.clade) === b.k);
+          const subs = b.subs.filter((s) => !s.startsWith('#')).map((s) => [s, list.filter((d) => subOf(d.clade) === s).length] as [string, number]).filter(([, n]) => n > 0);
+          return <GroupTile b={b} n={list.length} subs={subs} rest={b.subs.length ? list.filter((d) => !subOf(d.clade)).length : 0} />;
+        })}</div>
+        {events.length > 0 && <p class="tree-note">무리에 들지 않는 사건 항목: {events.map((d) => <a href={url(`/species/${d.id}/`)}>{d.ko}</a>)}</p>}
+      </div>
+      <div data-view="era" hidden>
+        <div class="etiles">{ERAS.filter((e) => species.some((d) => d.era === e.k)).map((e) => {
+          const list = species.filter((d) => d.era === e.k);
+          const top = BIG.map((b) => [b.n, list.filter((d) => bigOf(d.clade) === b.k).length] as [string, number]).filter(([, n]) => n > 0).sort((x, y) => y[1] - x[1]).slice(0, 4);
+          return <button type="button" class="etile" data-era-pick={e.k} style={`border-color:${e.c}`}><span class="sw" style={`background:${e.c}`}></span><b>{e.n}</b> <small>{list.length}종 · 약 {e.s}–{e.t} Ma</small><em>{top.map(([n, c]) => `${n} ${c}`).join(' · ')}</em></button>;
+        })}</div>
+      </div>
+      <div data-view="tree" hidden>
+        <div class="tree scroll"><ul><TreeNode node={TREE} species={species} /></ul></div>
+        <p class="tree-note">가지 이름을 누르면 그 무리 페이지로 가요. 숫자는 그 가지에 든 종 수이고, 위 조건을 고르면 조건에 맞는 종 수로 바뀌어요. 계통수는 여러 연구의 합의를 단순화한 것이며, 가지 길이는 시간을 뜻하지 않습니다.</p>
+      </div>
     </div>
-    <div data-view="tree" hidden>
-      <div class="tree scroll"><ul><TreeNode node={TREE} species={species} /></ul></div>
-      <p class="tree-note">왼쪽 색 띠는 그 생물이 살았던 시대 색이에요. 필터에 맞지 않는 항목은 흐리게 보여요. 계통수는 여러 연구의 합의를 단순화한 것이며, 가지 길이는 시간을 뜻하지 않습니다. 사건 항목({events.map((d) => d.ko).join(', ')})은 계통수에 들어가지 않아 시대별 보기에서 볼 수 있어요.</p>
+
+    <div id="results" hidden>
+      <p class="count" id="rcount"></p>
+      <div class="grid" id="rgrid"></div>
+      <button type="button" class="btn ghost more" id="rmore" hidden>더 보기</button>
     </div>
-    <div data-view="all" hidden><div class="grid">{species.map((d) => <SpeciesCard d={d} />)}</div></div>
     <div class="empty" id="empty" hidden>조건에 맞는 항목이 없어요. 필터를 지워 보세요.</div>
   </div>
 </section>
@@ -126,11 +148,13 @@ const events = species.filter((d) => !d.clade.length);
   </div>
 </section>
 
-<script type="application/json" id="search-index" set:html={JSON.stringify(Object.fromEntries(species.map((d) => [d.id, {
-  era: d.era, grp: d.grp, tier: d.specimens?.tier ?? 0,
-  tags: tagList(d.tags).map(([k, v]) => `${k}:${v}`),
-  text: [d.ko, d.sci, d.mean, d.loc, d.grp, d.diet, d.kid, d.pro, ...tagList(d.tags).map(([, v]) => TAG_SYNONYMS[v] ?? v), ...papers.filter((p) => p.data.species.includes(d.id)).map((p) => `${p.data.authors} ${p.data.title} ${p.data.journal}`)].join(' ').toLowerCase(),
-}])))} />
+<script type="application/json" id="cat-ctx" set:html={JSON.stringify({
+  src: url('/catalog.json'), sp: url('/species/'),
+  eras: Object.fromEntries(ERAS.map((e) => [e.k, [e.n, e.c]])),
+  bigs: BIG.map((b) => [b.k, b.n, b.subs.filter((s) => !s.startsWith('#')).map((s) => [s, subName(s)]), restName(b)]),
+  tier: TIER,
+})} />
+<SilSprite />
 <script>
   import { initCatalog } from '../scripts/catalog';
   initCatalog();

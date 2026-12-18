@@ -6,6 +6,7 @@ import PartsFigure from '../../components/PartsFigure.astro';
 import WorldMap from '../../components/WorldMap.astro';
 import { ERAS, ERA } from '../../data/eras';
 import { CLADES } from '../../data/tree';
+import { BIG, bigOf, subOf, subName } from '../../data/browse';
 import { TIER } from '../../data/specimens';
 import { fmtSize, scholar, url, shortCite } from '../../lib/util';
 import { VERDICT } from '../../data/verdicts';
@@ -27,6 +28,15 @@ const cite = (r: { id: string }) => {
   const p = allPapers[r.id];
   return { label: shortCite(p.authors, p.year), href: scholar(p.title), title: p.title };
 };
+const big = BIG.find((b) => b.k === bigOf(d.clade));
+const sub = subOf(d.clade);
+/** 계통 경로의 가지 가운데 무리 페이지가 있는 것은 그리로 잇는다 */
+const cladeHref = (k: string) => {
+  const asSub = BIG.find((b) => b.subs.includes(k));
+  if (asSub) return url(`/groups/${asSub.k}/#${k}`);
+  const asBig = BIG.find((b) => b.inc.length === 1 && b.inc[0] === k);
+  return asBig ? url(`/groups/${asBig.k}/`) : null;
+};
 const sizeRows: [string, number, boolean][] = [['사람', 1.7, false], [d.ko, d.size, true], ['시내버스', 12, false]];
 const maxSize = Math.max(...sizeRows.map((r) => r[1]));
 ---
@@ -34,7 +44,7 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
   <div class="sp-head" style={`background:${e.c}`}>
     <div class="wrap">
       <div>
-        <a class="back" href={url('/#catalog')}>← 도감으로</a>
+        <a class="back" href={big ? url(`/groups/${big.k}/${sub ? `#${sub}` : ''}`) : url('/#catalog')}>← {big ? `${big.n}${sub ? ` · ${subName(sub)}` : ''}` : '도감으로'}</a>
         <h1 style="margin:10px 0 6px">{d.ko}</h1>
         <div><i class="sci">{d.sci}</i> · 이름 뜻: {d.mean}</div>
       </div>
@@ -44,7 +54,7 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
   <div class="sp-body">
     <section class="facts">
       <div><span>시대</span><b>{e.n}</b><br /><small>{d.ma}</small></div>
-      <div><span>무리</span><b>{d.grp}</b></div>
+      <div><span>무리</span><b>{d.grp}</b>{big && <><br /><small><a href={url(`/groups/${big.k}/`)}>{big.n}</a>{sub && <> › <a href={url(`/groups/${big.k}/#${sub}`)}>{subName(sub)}</a></>}</small></>}</div>
       <div><span>먹이</span><b>{d.diet}</b></div>
       {d.size > 0 && <div><span>{d.sizeLabel}</span><b>{fmtSize(d.size)}</b></div>}
       <div><span>발견 장소</span><b>{d.loc}</b></div>
@@ -91,7 +101,7 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
     {d.clade.length > 0 && (
       <section class="proonly">
         <h4>계통 위치</h4>
-        <div class="clade">{d.clade.map((k, i) => <>{i > 0 && ' › '}<span>{CLADES[k].n} <i class="sci">{CLADES[k].l}</i></span></>)}</div>
+        <div class="clade">{d.clade.map((k, i) => <>{i > 0 && ' › '}{cladeHref(k) ? <a href={cladeHref(k)}>{CLADES[k].n} <i class="sci">{CLADES[k].l}</i></a> : <span>{CLADES[k].n} <i class="sci">{CLADES[k].l}</i></span>}</>)}</div>
       </section>
     )}
 
