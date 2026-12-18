@@ -1,0 +1,110 @@
+{
+  "id": "arthropterygius",
+  "order": 729,
+  "ko": "아르트로프테리기우스",
+  "sci": "Arthropterygius chrisorum",
+  "mean": "관절 있는 지느러미",
+  "era": "jur",
+  "ma": "약 1억 5200만~1억 4300만 년 전",
+  "age": 148,
+  "grp": "어룡류(오프탈모사우루스과)",
+  "diet": "육식",
+  "size": 4,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "ichthy"
+  ],
+  "loc": "캐나다 멜빌섬, 러시아 볼가 지역, 노르웨이 스발바르, 아르헨티나 네우켄",
+  "kid": "쥐라기 끝 무렵 북극 바다부터 남아메리카 바다까지 널리 살던 어룡이에요. 몸길이는 3~5 m 정도였어요.",
+  "fun": "캐나다 북극의 섬에서 처음 찾았는데, 나중에 러시아·노르웨이·아르헨티나의 다른 이름 어룡들이 사실 같은 속이라는 주장이 나왔어요. 지구 반대편까지 퍼져 살았던 셈이에요.",
+  "pro": "Russell(1993)이 멜빌섬 표본을 Ophthalmosaurus chrisorum으로 기재했고, Maxwell(2010)이 새 속 Arthropterygius로 옮겼다. Zverkov & Prilepskaya(2019)는 북방 해역 어룡을 재검토해 스발바르의 Janusaurus와 Palvennia를 동물이명으로 보고 A. volgensis·A. lundi·A. hoybergeti를 포함시켰다. 2019년 아르헨티나 바카무에르타층에서 A. thalassonotus도 명명되었다. 여러 분석에서 가장 기초적인 오프탈모사우루스과 어룡으로 나온다.",
+  "debate": "Delsett 외(2019)는 Zverkov & Prilepskaya(2019)의 동물이명 처리에 반대해, 스발바르 어룡들을 하나의 속으로 묶을지 여전히 논쟁이다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "maxwell-2010",
+    "zverkov-2019b"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "여러 종에 걸쳐 4개 대륙에서 수십 점의 표본이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fin": 2,
+      "tail": 1
+    },
+    "note": "스발바르 표본 등 거의 완전한 골격도 있어요."
+  },
+  "sites": [
+    {
+      "name": "캐나다 누나부트·노스웨스트준주 멜빌섬",
+      "lon": -110.5,
+      "lat": 75.5
+    },
+    {
+      "name": "노르웨이 스발바르 슬로츠뫼야 층원",
+      "lon": 15.6,
+      "lat": 78.2
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Maxwell",
+      "year": 2010,
+      "ref": "maxwell-2010",
+      "note": "그리스어 arthron(관절)+pterygion(지느러미). 종명 chrisorum은 Russell(1993)이 붙인 이름."
+    },
+    "type": null,
+    "strata": "캐나다 멜빌섬(쥐라기 후기), 스발바르 아가르피엘렛층 슬로츠뫼야 층원(볼가절), 아르헨티나 바카무에르타층.",
+    "traits": [
+      "몸길이 3~5 m의 중형 어룡.",
+      "오프탈모사우루스과의 가장 기초적인 구성원으로 자주 나온다.",
+      "북반구와 남반구에 모두 분포했다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 3~5 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1993,
+        "text": "멜빌섬 표본이 Ophthalmosaurus chrisorum으로 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 2010,
+        "text": "새 속 Arthropterygius로 옮겨졌다.",
+        "refs": [
+          "maxwell-2010"
+        ]
+      },
+      {
+        "year": 2019,
+        "text": "야누사우루스·팔벤니아가 이 속에 통합되었다.",
+        "refs": [
+          "zverkov-2019b"
+        ]
+      }
+    ]
+  }
+}

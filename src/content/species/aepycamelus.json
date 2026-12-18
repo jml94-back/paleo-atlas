@@ -1,0 +1,111 @@
+{
+  "id": "aepycamelus",
+  "order": 1620,
+  "ko": "아이피카멜루스",
+  "sci": "Aepycamelus giraffinus",
+  "mean": "높은 낙타",
+  "era": "neo",
+  "ma": "약 2060만~490만 년 전",
+  "age": 13,
+  "grp": "낙타과",
+  "diet": "초식(나뭇잎)",
+  "size": 3,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "미국 콜로라도·네브래스카·네바다 등 북아메리카 서부·중부",
+  "kid": "기린처럼 목과 다리가 아주 긴 낙타예요. 머리 꼭대기가 땅에서 3미터 높이에 있었어요.",
+  "fun": "낙타인데도 등에 혹이 없었을 것으로 보이고, 높은 나뭇가지의 잎을 기린처럼 따 먹었어요. 이름도 '높은 낙타'라는 뜻이에요.",
+  "pro": "마이오세 북아메리카의 대형 낙타과 동물로, 머리 높이가 약 3 m에 이르는 기린형 체형이다. Matthew(1901)가 콜로라도 북동부 골격을 '알티카멜루스'로 다뤘고, Matthew & Cook(1909)이 이를 Alticamelus giraffinus로 명명했다. 그런데 Alticamelus의 기준이 된 Procamelus altus 표본(발뒤꿈치뼈)이 진단 불가능하다는 문제가 있어, MacDonald(1956)가 새 속 Aepycamelus를 세웠다. 몬태나에서 플로리다·캘리포니아까지 넓게 산출된다.",
+  "debate": "Alticamelus를 의문명으로 보고 Aepycamelus로 대체한 처리, 그리고 여러 종을 이 속에 묶는 것이 타당한지 논의가 있다.",
+  "sizeLabel": "머리 높이",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "matthew-1901",
+    "matthew-1909",
+    "macdonald-1956"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "북아메리카 여러 주에서 아홉 종에 걸쳐 수십 점 이상이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "콜로라도에서 거의 완전한 골격이 나와 긴 목과 다리가 확인됐어요."
+  },
+  "sites": [
+    {
+      "name": "미국 콜로라도주 북동부",
+      "lon": -103.5,
+      "lat": 40.7
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "MacDonald",
+      "year": 1956,
+      "ref": "macdonald-1956",
+      "note": "그리스어 aipys(높고 가파른)·kamēlos(낙타). 라틴어로 옮기면 alticamelus가 된다. 모식종은 Matthew & Cook(1909)의 Alticamelus giraffinus."
+    },
+    "type": null,
+    "strata": "북아메리카 마이오세 지층(콜로라도 북동부, 네바다 트러키층 등).",
+    "traits": [
+      "목이 기린처럼 길다.",
+      "다리가 죽마처럼 길다.",
+      "머리는 몸에 비해 작다."
+    ],
+    "numbers": [
+      {
+        "k": "머리 높이",
+        "v": "약 3 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1901,
+        "text": "콜로라도 북동부 골격이 알티카멜루스로 다뤄졌다.",
+        "refs": [
+          "matthew-1901"
+        ]
+      },
+      {
+        "year": 1909,
+        "text": "Alticamelus giraffinus로 명명되었다.",
+        "refs": [
+          "matthew-1909"
+        ]
+      },
+      {
+        "year": 1956,
+        "text": "MacDonald가 새 속 아이피카멜루스를 세웠다.",
+        "refs": [
+          "macdonald-1956"
+        ]
+      }
+    ]
+  }
+}

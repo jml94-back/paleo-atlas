@@ -1,0 +1,98 @@
+{
+  "id": "waipatia",
+  "order": 1547,
+  "ko": "와이파티아",
+  "sci": "Waipatia maerewhenua",
+  "mean": "뉴질랜드 지명에서 따온 이름(종명은 오타고의 마에레웨누아강)",
+  "era": "pal",
+  "ma": "약 2800만~2300만 년 전",
+  "age": 25,
+  "grp": "이빨고래(와이파티아과)",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam",
+    "ceta"
+  ],
+  "loc": "뉴질랜드 남섬 오타고",
+  "kid": "뉴질랜드 바다에 살던 옛날 돌고래예요. 지금의 강돌고래와 먼 친척이에요.",
+  "fun": "한 종은 1935년에 이빨만으로 다른 이름(Microcetus hectori)을 받았다가, 80년 뒤 표본을 다시 손질하면서 와이파티아의 한 종이 됐어요.",
+  "pro": "올리고세 후기(채티아절) 뉴질랜드 오타고의 원시 이빨고래. Fordyce(1994)가 남위 45도 부근에서 나온 머리뼈 하나로 속과 새 과 와이파티아과를 세우고 플라타니스타상과(현생 갠지스강돌고래의 무리)의 원시 갈래로 보았다. Benham(1935)이 이빨로 명명한 Microcetus hectori는 한때 'Uncamentodon'이라는 비공식 이름으로도 불렸는데, Tanaka & Fordyce(2015)가 기준 표본을 더 손질해 W. hectori로 옮겼다.",
+  "debate": "와이파티아과가 플라타니스타상과 안에 드는지, 더 원시적인 이빨고래 무리인지는 분석마다 결과가 달라 논의가 이어진다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "fordyce-1994",
+    "tanaka-2015"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "두 종이 각각 머리뼈·이빨 표본으로 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2
+    },
+    "note": "기준종은 머리뼈 하나로 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "뉴질랜드 오타고 북부(남위 45도 부근)",
+      "lon": 170.7,
+      "lat": -44.9
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Fordyce",
+      "year": 1994,
+      "ref": "fordyce-1994",
+      "note": "뉴질랜드 지명에서 따온 이름이다. 둘째 종 W. hectori는 원래 Benham(1935)이 Microcetus hectori로 명명했다."
+    },
+    "type": null,
+    "strata": "뉴질랜드 오타고의 올리고세 후기(채티아절) 해성층.",
+    "traits": [
+      "기준종은 오타고에서 나온 머리뼈 하나로 알려져 있다.",
+      "새 과 와이파티아과의 기준 속이다.",
+      "현생 강돌고래 무리(플라타니스타상과)와 가깝다고 본다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1935,
+        "text": "Benham이 이빨로 Microcetus hectori를 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 1994,
+        "text": "와이파티아와 와이파티아과가 명명되었다.",
+        "refs": [
+          "fordyce-1994"
+        ]
+      },
+      {
+        "year": 2015,
+        "text": "Microcetus hectori가 와이파티아의 둘째 종이 되었다.",
+        "refs": [
+          "tanaka-2015"
+        ]
+      }
+    ]
+  }
+}

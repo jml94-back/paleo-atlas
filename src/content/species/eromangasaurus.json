@@ -1,0 +1,100 @@
+{
+  "id": "eromangasaurus",
+  "order": 932,
+  "ko": "에로망가사우루스",
+  "sci": "Eromangasaurus australis",
+  "mean": "에로망가 분지의 도마뱀",
+  "era": "cre",
+  "ma": "약 1억 300만 년 전",
+  "age": 103,
+  "grp": "수장룡(엘라스모사우루스류)",
+  "diet": "육식",
+  "size": 7,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "plesio"
+  ],
+  "loc": "오스트레일리아 퀸즐랜드주 맥스웰턴(톨레벅층)",
+  "kid": "목이 아주 긴 수장룡 엘라스모사우루스의 친척이에요. 오스트레일리아 안쪽에 있던 얕은 바다에서 살았어요.",
+  "fun": "같은 해에 두 학자가 같은 머리뼈에 서로 다른 이름을 붙였어요. 그래서 속명은 한 사람의 것, 종명은 다른 사람의 것을 합쳐 지금 이름이 됐어요.",
+  "pro": "백악기 전기 알바절 후기 퀸즐랜드 톨레벅층의 엘라스모사우루스과. Kear(2005)가 찌그러진 머리뼈와 아래턱 QM F11050으로 Eromangasaurus carinognathus를 명명했으나, 같은 해 Sachs(2005)가 같은 표본을 Tuarangisaurus australis로 먼저 기재해 종명이 우선권을 얻었다. Kear(2007)는 투아랑기사우루스와 충분히 달라 독립 속으로 둔다며 Eromangasaurus australis로 정리했다. 몸길이는 약 7 m로 추정된다.",
+  "debate": "투아랑기사우루스와 같은 속인지가 쟁점이었지만, 지금은 독립 속 Eromangasaurus australis가 널리 받아들여진다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "대형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "plesio",
+  "papers": [
+    "kear-2005",
+    "sachs-2005c",
+    "kear-2007b"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "기준 머리뼈와 이 종으로 여겨지는 목뼈 몇 점이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1
+    },
+    "note": "거의 완전하지만 심하게 눌린 머리뼈와 아래턱, 목뼈 일부가 남았어요."
+  },
+  "sites": [
+    {
+      "name": "오스트레일리아 퀸즐랜드주 맥스웰턴",
+      "lon": 142.68,
+      "lat": -20.72
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Kear(속), Sachs(종)",
+      "year": 2005,
+      "ref": "kear-2005",
+      "note": "기준 표본이 나온 에로망가 분지와 그리스어 sauros(도마뱀)를 합친 이름. 종명 australis는 오스트레일리아를 가리킨다."
+    },
+    "type": "QM F11050 (오스트레일리아 퀸즐랜드 박물관), 머리뼈와 아래턱.",
+    "strata": "오스트레일리아 에로망가 분지 톨레벅층(백악기 전기 알바절 후기, 약 1억 300만 년 전).",
+    "traits": [
+      "엘라스모사우루스과답게 목이 매우 길었다.",
+      "머리뼈와 아래턱이 거의 완전하게 남았다.",
+      "투아랑기사우루스와 닮았지만 독립 속으로 구분된다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 7 m (위키백과 추정)",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 2005,
+        "text": "Sachs가 투아랑기사우루스의 새 종으로, Kear가 새 속으로 같은 머리뼈를 각각 기재했다.",
+        "refs": [
+          "sachs-2005c",
+          "kear-2005"
+        ]
+      },
+      {
+        "year": 2007,
+        "text": "학명이 Eromangasaurus australis로 정리되었다.",
+        "refs": [
+          "kear-2007b"
+        ]
+      }
+    ]
+  }
+}

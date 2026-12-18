@@ -1,0 +1,107 @@
+{
+  "id": "meroktenos",
+  "order": 450,
+  "ko": "메록테노스",
+  "sci": "Meroktenos thabanensis",
+  "mean": "넙다리 짐승",
+  "era": "tri",
+  "ma": "약 2억 1500만~2억 100만 년 전",
+  "age": 210,
+  "grp": "원시 용각형류",
+  "diet": "초식",
+  "size": 4,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "sauropodo"
+  ],
+  "loc": "레소토 타바나 모레나 부근(하부 엘리엇층)",
+  "kid": "아프리카 레소토에서 나온 초기 목 긴 공룡의 친척이에요. 커다란 넙다리뼈가 대표 화석이에요.",
+  "fun": "처음엔 다른 공룡 '멜라노로사우루스'의 한 종으로 이름 붙었다가, 20년 넘게 지나서 자기만의 속 이름을 얻었어요.",
+  "pro": "Gauffre(1993)가 레소토의 화석을 Melanorosaurus thabanensis로 명명했고, 이후 지층을 하부 엘리엇층(트라이아스기 후기)으로 고쳤다. Peyre de Fabrègues & Allain(2016)은 이를 재검토해 새 속 메록테노스를 세우고, 같은 개체일 수 있는 목뼈·자뼈 표본(MNHN.F.LES351)을 더했다. 넙다리뼈 길이 약 48 cm로 몸길이 약 4 m가 추정된다. 이후 분석에서는 레셈사우루스과로 놓이기도 했다.",
+  "debate": "블리카나사우루스 등과 함께 원시 안키사우리아로 보는 견해와, 대형 레셈사우루스과의 일원으로 보는 견해가 엇갈린다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "sauropod",
+  "papers": [
+    "peyre-de-fabregues-2016",
+    "gauffre-1993"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "한 개체(혹은 두 개체)의 뼈 몇 점이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "neck": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1
+    },
+    "note": "오른쪽 넙다리뼈, 엉덩뼈 일부, 두덩뼈, 발허리뼈, 목뼈, 자뼈 정도만 남았어요."
+  },
+  "sites": [
+    {
+      "name": "레소토 타바나 모레나 마을 남쪽",
+      "lon": 27.67,
+      "lat": -29.95
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Peyre de Fabrègues & Allain",
+      "year": 2016,
+      "ref": "peyre-de-fabregues-2016",
+      "note": "그리스어 meros(넙다리)와 ktenos(짐승). 기준 표본 대부분이 넙다리뼈라서 붙은 이름이다. 종명은 1993년 Gauffre가 붙인 것."
+    },
+    "type": "MNHN.F.LES 16 (프랑스 국립자연사박물관), 오른쪽 넙다리뼈·엉덩뼈 일부·두덩뼈·발허리뼈.",
+    "strata": "레소토 하부 엘리엇층(트라이아스기 후기). 처음에는 상부 엘리엇층(쥐라기 전기)으로 여겨졌다.",
+    "traits": [
+      "넙다리뼈가 약 48 cm로 튼튼하다.",
+      "원시적인 네발 걷기 용각형류 무리에 가깝다.",
+      "화석은 하반신 위주로 남았다."
+    ],
+    "numbers": [
+      {
+        "k": "넙다리뼈 길이",
+        "v": "약 48 cm",
+        "refs": []
+      },
+      {
+        "k": "몸길이",
+        "v": "약 4 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1993,
+        "text": "멜라노로사우루스의 새 종으로 명명되었다.",
+        "refs": [
+          "gauffre-1993"
+        ]
+      },
+      {
+        "year": 2016,
+        "text": "새 속 메록테노스로 옮겨졌다.",
+        "refs": [
+          "peyre-de-fabregues-2016"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "palmulasaurus",
+  "order": 1008,
+  "ko": "팔물라사우루스",
+  "sci": "Palmulasaurus quadratus",
+  "mean": "작은 손바닥(노깃) 도마뱀",
+  "era": "cre",
+  "ma": "약 9400만~9000만 년 전",
+  "age": 93,
+  "grp": "수장룡(폴리코틸루스류)",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "plesio"
+  ],
+  "loc": "미국 유타주 남부(트로픽 셰일)",
+  "kid": "목이 짧은 수장룡 폴리코틸루스류의 한 종류예요. 미국 유타주에 바다가 있던 시절 그 바다에서 살았어요.",
+  "fun": "처음 붙인 이름 '팔물라'가 이미 아주 작은 바다 생물(유공충)의 이름으로 쓰이고 있어서, 같은 해에 '팔물라사우루스'로 이름을 바꿨어요.",
+  "pro": "백악기 후기 유타주 남부 트로픽 셰일의 폴리코틸루스과. Albright 외(2007)가 트로픽 셰일의 폴리코틸루스과를 기재하며 Palmula quadratus와 아과 Palmulainae를 세웠지만, Palmula가 1833년 유공충 이름으로 이미 쓰여 같은 해 Albright 외(2007b)가 팔물라사우루스와 Palmulasaurinae로 바꿨다. Fischer 외(2018)의 분석에서는 파하사파사우루스와 풀리지 않은 묶음을 이루며 더 진보한 폴리코틸루스과의 자매군으로 나왔고, 팔물라사우루스아과는 아직 정식으로 정의하기 어렵다고 보았다.",
+  "debate": "팔물라사우루스아과가 진짜 한 무리인지, 진보한 폴리코틸루스류로 가는 단계들일 뿐인지는 아직 결론이 나지 않았다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "plesio",
+  "papers": [
+    "albright-2007",
+    "albright-2007b",
+    "fischer-2018"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "알려진 표본이 매우 적어요."
+  },
+  "parts": null,
+  "sites": [
+    {
+      "name": "미국 유타주 남부 트로픽 셰일 분포 지역(대략적 위치)",
+      "lon": -111.66,
+      "lat": 37.1
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Albright, Gillette & Titus",
+      "year": 2007,
+      "ref": "albright-2007",
+      "note": "처음에는 Palmula로 명명했으나 이 이름이 유공충에 이미 쓰여 있어 같은 해 Palmulasaurus로 바꿨다. palmula는 라틴어로 '작은 손바닥'이라는 뜻이다."
+    },
+    "type": null,
+    "strata": "미국 유타주 남부 트로픽 셰일(백악기 후기 튜로니아절).",
+    "traits": [
+      "폴리코틸루스과에 속하는 목이 짧은 수장룡이다.",
+      "팔물라사우루스아과의 기준이 되는 속이다.",
+      "파하사파사우루스와 가까운 것으로 분석된다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 2007,
+        "text": "Palmula quadratus로 명명된 뒤 같은 해 팔물라사우루스로 이름이 바뀌었다.",
+        "refs": [
+          "albright-2007",
+          "albright-2007b"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "폴리코틸루스과 계통 분석에서 파하사파사우루스와 묶였다.",
+        "refs": [
+          "fischer-2018"
+        ]
+      }
+    ]
+  }
+}
