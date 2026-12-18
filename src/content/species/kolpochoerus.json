@@ -1,0 +1,115 @@
+{
+  "id": "kolpochoerus",
+  "order": 1233,
+  "ko": "콜포코에루스",
+  "sci": "Kolpochoerus heseloni",
+  "mean": "'…돼지'라는 뜻의 choerus가 붙은 그리스어식 이름",
+  "era": "qua",
+  "ma": "약 500만~수십만 년 전",
+  "age": 2,
+  "grp": "멧돼지류(돼지아과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "에티오피아·케냐·차드·모로코·남아프리카",
+  "kid": "아프리카 들판에 살던 옛날 돼지예요. 오늘날 숲에 사는 큰숲돼지의 친척일 수 있어요.",
+  "fun": "초기 인류 화석과 함께 자주 나와서, 이 돼지 화석으로 인류 화석이 나온 지층의 나이를 가늠하기도 해요.",
+  "pro": "van Hoepen & van Hoepen(1932)이 세운 아프리카 돼지 속으로, 플라이오세 전기부터 플라이스토세까지 살았다. Geraads(2004)는 모로코 알 알 우글람의 플라이오세 후기 지층에서 K. phacochoeroides의 새 머리뼈를 기재했다. Souron 외(2015)는 에티오피아 미들아와시 약 250만 년 전 지층에서 새 종 K. phillipi를 명명하고, 이 종이 K. majus·현생 큰숲돼지(Hylochoerus)와 한 무리를 이루며 K. majus의 조상 후보라고 보았다.",
+  "debate": "콜포코에루스가 현생 큰숲돼지의 직계 조상 무리인지, 풀을 주로 먹었는지 섞어 먹었는지는 연구마다 해석이 다르다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "diet"
+    ],
+    "note": "풀을 주로 먹었다는 해석과 여러 먹이를 섞어 먹었다는 해석이 엇갈린다."
+  },
+  "silhouette": "deer",
+  "papers": [
+    "souron-2015",
+    "geraads-2004"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "동아프리카와 북아프리카에서 머리뼈와 이빨이 많이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1
+    },
+    "note": "머리뼈와 이빨이 잘 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "에티오피아 미들아와시 마타바이에투",
+      "lon": 40.5,
+      "lat": 10.3
+    },
+    {
+      "name": "모로코 카사블랑카 알 알 우글람",
+      "lon": -7.55,
+      "lat": 33.58
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "van Hoepen & van Hoepen",
+      "year": 1932,
+      "note": "기준종은 Leakey(1943)가 이름 붙인 K. heseloni이다. K. majus, K. phacochoeroides, K. phillipi 등 여러 종이 있다."
+    },
+    "type": null,
+    "strata": "아프리카 플라이오세 전기~플라이스토세 지층(에티오피아 미들아와시, 모로코 알 알 우글람 등).",
+    "traits": [
+      "어금니가 비교적 높고 길다.",
+      "머리뼈가 크고 길쭉하다.",
+      "현생 큰숲돼지와 가까운 종이 있다."
+    ],
+    "numbers": [
+      {
+        "k": "K. phillipi 연대",
+        "v": "약 250만 년 전",
+        "refs": [
+          "souron-2015"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1932,
+        "text": "콜포코에루스 속이 세워졌다.",
+        "refs": []
+      },
+      {
+        "year": 2004,
+        "text": "모로코에서 K. phacochoeroides 머리뼈가 기재되었다.",
+        "refs": [
+          "geraads-2004"
+        ]
+      },
+      {
+        "year": 2015,
+        "text": "에티오피아에서 새 종 K. phillipi가 명명되었다.",
+        "refs": [
+          "souron-2015"
+        ]
+      }
+    ]
+  }
+}

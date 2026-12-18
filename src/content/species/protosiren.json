@@ -1,0 +1,103 @@
+{
+  "id": "protosiren",
+  "order": 1015,
+  "ko": "프로토시렌",
+  "sci": "Protosiren fraasi",
+  "mean": "최초의 바다소(사이렌)",
+  "era": "pal",
+  "ma": "약 4700만~3700만 년 전",
+  "age": 43,
+  "grp": "바다소목(프로토시렌과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "이집트, 파키스탄, 인도, 미국 동남부, 유럽",
+  "kid": "아직 짧은 뒷다리가 남아 있던 옛날 바다소예요. 따뜻한 얕은 바다에서 해초를 먹었어요.",
+  "fun": "이집트 '고래 계곡' 와디 알 히탄에서는 원시 고래 화석과 함께 이 바다소의 뼈가 나와요.",
+  "pro": "중기~후기 에오세 테티스해와 대서양 연안에 널리 퍼진 바다소. 모식종 P. fraasi는 Abel(1904)이 이집트 화석으로 명명했고, Zalmout, Ul-Haq & Gingerich(2003)는 파키스탄에서 가장 오래되고 작은 종 P. eothene을 명명했다. Zalmout & Gingerich(2012)는 와디 알 히탄 바다소들을 정리하며 P. smithae 등을 다루었다. 뒷다리가 작아졌지만 아직 남아 있어, 네발 바다소와 다리 없는 후대 바다소 사이 단계를 보여 준다.",
+  "debate": "P. fraasi·P. sattaensis·P. smithae가 조상-후손으로 이어진 한 계통인지, 따로 갈라진 종들인지 논의된다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "whale",
+  "papers": [
+    "zalmout-2003",
+    "zalmout-2012"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "여러 대륙에서 머리뼈·이빨·뼈대가 수십 점 넘게 알려졌어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "hind": 1
+    },
+    "note": "머리뼈가 잘 남았고, 작아진 골반·넙다리뼈도 알려졌어요."
+  },
+  "sites": [
+    {
+      "name": "이집트 파이윰 와디 알 히탄",
+      "lon": 30.03,
+      "lat": 29.27
+    },
+    {
+      "name": "파키스탄 발루치스탄",
+      "lon": 69.9,
+      "lat": 30.0
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Abel",
+      "year": 1904,
+      "note": "그리스어 protos(최초의)와 siren(바다소)을 합쳤다. 모식종 이름은 독일 고생물학자 프라스(Fraas)를 기렸다."
+    },
+    "type": null,
+    "strata": "이집트·파키스탄 등지의 중기~후기 에오세 해성층.",
+    "traits": [
+      "작아졌지만 뒷다리와 골반이 남아 있다.",
+      "이집트·파키스탄·인도·미국 동남부까지 널리 분포했다.",
+      "같은 시대 에오테로이데스보다 뇌가 컸다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1904,
+        "text": "모식종 P. fraasi가 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 2003,
+        "text": "파키스탄에서 가장 오래된 종 P. eothene이 명명되었다.",
+        "refs": [
+          "zalmout-2003"
+        ]
+      },
+      {
+        "year": 2012,
+        "text": "와디 알 히탄의 에오세 후기 바다소들이 종합 정리되었다.",
+        "refs": [
+          "zalmout-2012"
+        ]
+      }
+    ]
+  }
+}

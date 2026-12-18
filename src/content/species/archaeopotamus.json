@@ -1,0 +1,107 @@
+{
+  "id": "archaeopotamus",
+  "order": 1201,
+  "ko": "아르카이오포타무스",
+  "sci": "Archaeopotamus harvardi",
+  "mean": "강의 옛 동물",
+  "era": "neo",
+  "ma": "약 750만~260만 년 전",
+  "age": 6,
+  "grp": "하마류",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "케냐 투르카나호·빅토리아호 일대, 아랍에미리트 아부다비, 이탈리아 토스카나",
+  "kid": "옛날 아프리카와 아라비아에 살던 하마예요. 지금 하마보다 몸이 날씬한 종도 있었어요.",
+  "fun": "이탈리아에서도 화석이 나와, 이 하마가 아프리카 밖으로 멀리 퍼졌다는 것을 알려 줘요.",
+  "pro": "Boisserie(2005)가 하마과 전체를 분지 분석으로 재검토하면서 세운 속으로, 예전에 Hexaprotodon에 넣던 종들을 옮겼다. Weston(2000)이 케냐 로타감에서 명명한 A. lothagamensis는 현생 하마보다 작고 날씬하지만 피그미하마보다는 훨씬 컸다. A. harvardi의 넙다리뼈는 현생 하마와 비슷한 크기이고, 2023년에는 이탈리아 화석이 A. pantanellii로 이 속에 옮겨졌다.",
+  "debate": "아르카이오포타무스가 하나의 자연스러운 무리인지, 여러 계통이 섞인 속인지는 아직 논의 중이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": "중형",
+    "habitat": [
+      "육상",
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "rhino",
+  "papers": [
+    "boisserie-2005",
+    "weston-2000"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "턱과 이빨, 팔다리뼈 일부가 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1
+    },
+    "note": "머리와 팔다리 일부가 남아 있어요."
+  },
+  "sites": [
+    {
+      "name": "케냐 투르카나호 서쪽 로타감",
+      "lon": 36.05,
+      "lat": 2.9
+    },
+    {
+      "name": "아랍에미리트 아부다비 서부",
+      "lon": 52.8,
+      "lat": 24.0
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Boisserie",
+      "year": 2005,
+      "ref": "boisserie-2005",
+      "note": "그리스어 arkhaios(옛)·potamos(강). A. harvardi(Coryndon, 1977), A. lothagamensis(Weston, 2000) 등이 이 속으로 옮겨졌다."
+    },
+    "type": null,
+    "strata": "동아프리카·아라비아·남유럽 중신세 후기~플라이오세 지층(케냐 로타감 등).",
+    "traits": [
+      "현생 하마보다 날씬한 골격(A. lothagamensis).",
+      "길쭉한 주둥이.",
+      "A. harvardi는 현생 하마와 비슷한 크기."
+    ],
+    "numbers": [
+      {
+        "k": "존속 시기",
+        "v": "약 750만~260만 년 전",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 2000,
+        "text": "로타감 하마가 Hexaprotodon lothagamensis로 명명되었다.",
+        "refs": [
+          "weston-2000"
+        ]
+      },
+      {
+        "year": 2005,
+        "text": "하마과 재검토로 아르카이오포타무스 속이 세워졌다.",
+        "refs": [
+          "boisserie-2005"
+        ]
+      }
+    ]
+  }
+}

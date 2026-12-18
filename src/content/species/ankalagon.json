@@ -1,0 +1,108 @@
+{
+  "id": "ankalagon",
+  "order": 959,
+  "ko": "앙칼라곤",
+  "sci": "Ankalagon saurognathus",
+  "mean": "톨킨 소설 속 용 앙칼라곤",
+  "era": "pal",
+  "ma": "약 6200만 년 전",
+  "age": 62,
+  "grp": "메소닉스류(발굽 달린 육식 포유류)",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "미국 뉴멕시코주 산후안 분지(나시미엔토층)",
+  "kid": "공룡이 사라지고 얼마 안 돼 살았던 커다란 육식 포유류예요. 머리뼈가 불곰만 했어요.",
+  "fun": "이름은 톨킨의 소설에 나오는 가장 큰 용 \"앙칼라곤\"에서 따왔어요. 종명 saurognathus는 \"도마뱀 턱\"이라는 뜻이에요.",
+  "pro": "팔레오세 토레호니아 말(Tj6) 뉴멕시코 나시미엔토층의 메소닉스류로, 팔레오세 북아메리카에서 가장 큰 메소닉스류다. Van Valen(1978)이 처음 Dissacus saurognathus로 기재했고, 1980년 새 속 앙칼라곤으로 옮겼다. O'Leary 외(2000)는 산후안 분지의 새 아래턱과 이빨이 모식 표본보다 작고, 모식 표본의 송곳니가 약 1.5배 크다는 점을 근거로 메소닉스류에 암수 차이가 있었다고 해석했다.",
+  "debate": "계통 분석에서 Dissacus navajovius와 아주 가깝게 나와, 앙칼라곤을 디사쿠스 속에 다시 넣어야 한다는 의견도 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "cat",
+  "papers": [
+    "van-valen-1978",
+    "oleary-2000"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "모식 표본과 새 아래턱 등 몇 점뿐이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 0,
+      "fore": 0,
+      "hind": 0,
+      "tail": 0
+    },
+    "note": "턱과 이빨 위주로 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "미국 뉴멕시코주 산후안 분지",
+      "lon": -107.9,
+      "lat": 36.3
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Van Valen",
+      "year": 1980,
+      "note": "톨킨의 용 Ancalagon에서 따옴. 처음 쓴 이름이 캄브리아기 벌레 속명과 겹쳐 철자를 바꿨다. 종명은 1978년 Dissacus saurognathus로 처음 지어졌다."
+    },
+    "type": null,
+    "strata": "팔레오세 중기 토레호니아 말(Tj6), 뉴멕시코주 나시미엔토층.",
+    "traits": [
+      "팔레오세 북아메리카에서 가장 큰 메소닉스류다.",
+      "머리뼈가 불곰만 하다.",
+      "암수의 턱·송곳니 크기 차이가 컸을 수 있다."
+    ],
+    "numbers": [
+      {
+        "k": "모식 표본 송곳니 크기(새 표본 대비)",
+        "v": "약 1.5배",
+        "refs": [
+          "oleary-2000"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1978,
+        "text": "Dissacus saurognathus로 처음 기재됐다.",
+        "refs": [
+          "van-valen-1978"
+        ]
+      },
+      {
+        "year": 1980,
+        "text": "반 발렌이 새 속 앙칼라곤으로 옮겼다.",
+        "refs": []
+      },
+      {
+        "year": 2000,
+        "text": "새 아래턱으로 암수 차이가 제시됐다.",
+        "refs": [
+          "oleary-2000"
+        ]
+      }
+    ]
+  }
+}

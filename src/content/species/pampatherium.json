@@ -1,0 +1,106 @@
+{
+  "id": "pampatherium",
+  "order": 1331,
+  "ko": "팜파테리움",
+  "sci": "Pampatherium typum",
+  "mean": "팜파스의 짐승",
+  "era": "qua",
+  "ma": "약 250만~1만 년 전",
+  "age": 0,
+  "grp": "빈치류 팜파테리움과(거대 아르마딜로 무리)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "브라질·우루과이·아르헨티나·볼리비아, 멕시코",
+  "kid": "커다란 아르마딜로처럼 생긴 동물이에요. 몸무게가 200 kg이 넘었어요.",
+  "fun": "이름은 남아메리카의 넓은 풀밭 '팜파스'에서 왔어요. 굴속에서 짧은얼굴곰과 싸웠을 거라는 연구도 있어요.",
+  "pro": "플라이스토세 남아메리카의 팜파테리움과로, P. humboldtii는 몸무게 최대 약 210 kg으로 추정된다. 뒤쪽 이빨이 두 갈래(쌍엽형)라 현생 아르마딜로의 말뚝 이빨과 다르고, 뇌머리뼈는 글립토돈류를 닮았다. Scillato-Yané 외(2005)는 남미 플라이스토세 후기 팜파테리움류의 분포를 정리했고, Rodriguez-Bualó 외(2014)는 볼리비아 타리하 표본이 모두 P. humboldtii라고 재분류했다.",
+  "debate": "종 구분(P. typum과 P. humboldtii 등)과 각 종의 분포 범위가 계속 수정되고 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "glypto",
+  "papers": [
+    "scillato-yane-2005",
+    "rodriguez-bualo-2014"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "뼈판과 머리뼈가 여러 나라에서 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "등딱지 뼈판이 가장 흔하게 나와요."
+  },
+  "sites": [
+    {
+      "name": "볼리비아 타리하 계곡",
+      "lon": -64.73,
+      "lat": -21.53
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Gervais & Ameghino",
+      "year": 1880,
+      "note": "'팜파스'+그리스어 therion(짐승). 룬(1839)이 먼저 클라미테리움으로 기재한 표본이 있으며, 속명 저자를 아메기노 1875로 쓰는 문헌도 있다."
+    },
+    "type": null,
+    "strata": "남미 플라이스토세 지층(볼리비아 톨로모사층 등).",
+    "traits": [
+      "뒤쪽 이빨이 두 갈래로 나뉘었다.",
+      "등딱지는 앞·가운데(움직이는 띠)·뒤 세 부분이다.",
+      "뼈판 무늬가 거의 없다."
+    ],
+    "numbers": [
+      {
+        "k": "몸무게(P. humboldtii)",
+        "v": "최대 약 210 kg",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1839,
+        "text": "룬이 브라질 동굴 표본을 클라미테리움으로 기재했다.",
+        "refs": []
+      },
+      {
+        "year": 2005,
+        "text": "남미 팜파테리움류 분포가 정리되었다.",
+        "refs": [
+          "scillato-yane-2005"
+        ]
+      },
+      {
+        "year": 2014,
+        "text": "타리하 표본이 P. humboldtii 한 종으로 정리되었다.",
+        "refs": [
+          "rodriguez-bualo-2014"
+        ]
+      }
+    ]
+  }
+}

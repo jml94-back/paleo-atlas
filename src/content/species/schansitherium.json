@@ -1,0 +1,108 @@
+{
+  "id": "schansitherium",
+  "order": 1179,
+  "ko": "스칸시테리움",
+  "sci": "Schansitherium tafeli",
+  "mean": "산시(山西)의 짐승",
+  "era": "neo",
+  "ma": "약 1000만~700만 년 전",
+  "age": 8,
+  "grp": "기린류(기린과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "중국 산시성·간쑤성",
+  "kid": "목이 짧고 머리에 뿔 같은 혹(오시콘)이 네 개 달린 옛날 기린이에요. 겉모습은 기린보다 큰 사슴이나 영양에 더 가까웠어요.",
+  "fun": "이름을 'Shansitherium'으로 잘못 쓰는 경우가 많은데, 이건 펜이 미끄러진 오기(lapsus calami)예요. 올바른 이름은 Schansitherium이에요.",
+  "pro": "마이오세 후기 중국 북부의 기린과 동물로, 사모테리움과 가깝다. Kilgus(1922)가 산시성 화석으로 명명했고, Bohlin(1926)이 중국 기린류 모노그래프에서 다뤘다. Hou 외(2019)는 간쑤성에서 많이 나오는 S. tafeli 머리뼈를 처음 자세히 기재해, 몸 크기는 사모테리움과 비슷하지만 목이 더 짧고 밑동이 붙은 두 쌍의 오시콘을 가졌음을 보였다.",
+  "debate": "이름 철자(Schansitherium/Shansitherium)가 혼동되어 왔고, 여러 종의 구분과 사모테리움과의 정확한 관계는 아직 연구 중이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "hou-2019",
+    "bohlin-1926"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "간쑤성에서 머리뼈를 포함해 많은 표본이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1
+    },
+    "note": "오시콘이 달린 머리뼈와 목뼈가 잘 알려졌어요."
+  },
+  "sites": [
+    {
+      "name": "중국 간쑤성 허정(린샤 분지)",
+      "lon": 103.33,
+      "lat": 35.43
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Kilgus",
+      "year": 1922,
+      "note": "산시(Schansi, 山西)+그리스어 therion(짐승). 종명은 화석을 모은 타펠(Tafel)을 기렸다."
+    },
+    "type": null,
+    "strata": "중국 북부 마이오세 후기 지층(간쑤성 린샤 분지 등).",
+    "traits": [
+      "머리에 밑동이 붙은 오시콘이 두 쌍(네 개) 있다.",
+      "목이 사모테리움보다 짧다.",
+      "몸 크기는 사모테리움과 비슷하다."
+    ],
+    "numbers": [
+      {
+        "k": "오시콘 수",
+        "v": "2쌍(4개)",
+        "refs": [
+          "hou-2019"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1922,
+        "text": "킬구스가 박사 논문에서 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 1926,
+        "text": "볼린이 중국 기린류 모노그래프에서 다뤘다.",
+        "refs": [
+          "bohlin-1926"
+        ]
+      },
+      {
+        "year": 2019,
+        "text": "간쑤성 머리뼈를 처음 자세히 기재했다.",
+        "refs": [
+          "hou-2019"
+        ]
+      }
+    ]
+  }
+}

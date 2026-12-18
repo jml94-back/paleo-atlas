@@ -1,0 +1,122 @@
+{
+  "id": "hypolagus",
+  "order": 1208,
+  "ko": "히폴라구스",
+  "sci": "Hypolagus balearicus",
+  "mean": "아래(낮은) 토끼",
+  "era": "neo",
+  "ma": "약 530만~360만 년 전",
+  "age": 5,
+  "grp": "토끼목(토끼과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "스페인 발레아레스 제도 마요르카섬·이비사섬",
+  "kid": "오늘날 토끼와 비슷한 멸종한 토끼 무리예요. 지중해 섬에도 작은 종이 살았어요.",
+  "fun": "히폴라구스 무리는 북아메리카에서 생겨나 아시아와 유럽까지 퍼졌어요. 섬에 살던 발레아리쿠스는 이 무리에서 가장 작은 종이에요.",
+  "pro": "히폴라구스는 마이오세 북아메리카에서 나타나 유라시아로 퍼져 유럽에서는 플라이스토세 중기까지 살아남은 토끼과 속이다. Quintana 외(2010)는 마요르카의 플라이오세 초 카르스트 퇴적층에서 섬 고유종 H. balearicus를 명명했다. Quintana Cardona & Moncunill-Solé(2014)는 이비사 섬의 새 화석으로 몸무게를 약 1.3~2.7 kg으로 추정하고, 짧은 머리뼈와 독특한 팔꿈치 구조를 섬 진화 또는 특수한 생활에 대한 적응으로 해석했다. Čermák(2009)은 중부 유럽의 플라이오세~플라이스토세 기록을 정리하며 속의 분류를 검토했다.",
+  "debate": "섬 종의 독특한 앞다리가 섬 환경 때문에 생겼는지, 다른 생태 조건에 대한 적응인지 의견이 갈린다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "cat",
+  "papers": [
+    "quintana-2010",
+    "quintana-cardona-2014",
+    "cermak-2009"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "속 전체로는 북아메리카·유라시아에서 많은 이빨과 뼈가 나와요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 2,
+      "hind": 1,
+      "tail": 0
+    },
+    "note": "머리뼈와 앞다리뼈가 연구되었어요."
+  },
+  "sites": [
+    {
+      "name": "스페인 마요르카섬 마나코르 근처",
+      "lon": 3.21,
+      "lat": 39.57
+    },
+    {
+      "name": "스페인 이비사섬",
+      "lon": 1.4,
+      "lat": 38.98
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Quintana, Bover, Alcover, Agustí & Bailon",
+      "year": 2010,
+      "ref": "quintana-2010",
+      "note": "속 Hypolagus는 Dice(1917)가 세웠다. 그리스어 hypo(아래)·lagos(토끼). 종명은 발레아레스 제도에서 왔다."
+    },
+    "type": null,
+    "strata": "마요르카섬 카르스트 퇴적층(플라이오세 초기).",
+    "traits": [
+      "머리뼈가 짧고 눈구멍이 비교적 작다.",
+      "팔꿈치 구조가 토끼과로서는 독특하다.",
+      "이 속에서 가장 작은 종이다."
+    ],
+    "numbers": [
+      {
+        "k": "몸무게(H. balearicus)",
+        "v": "약 1.3~2.7 kg",
+        "refs": [
+          "quintana-cardona-2014"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1917,
+        "text": "Dice가 속 Hypolagus를 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 2009,
+        "text": "중부 유럽 기록과 속의 분류가 정리되었다.",
+        "refs": [
+          "cermak-2009"
+        ]
+      },
+      {
+        "year": 2010,
+        "text": "마요르카에서 새 종 H. balearicus가 명명되었다.",
+        "refs": [
+          "quintana-2010"
+        ]
+      },
+      {
+        "year": 2014,
+        "text": "이비사 섬의 새 화석으로 몸무게와 앞다리가 연구되었다.",
+        "refs": [
+          "quintana-cardona-2014"
+        ]
+      }
+    ]
+  }
+}

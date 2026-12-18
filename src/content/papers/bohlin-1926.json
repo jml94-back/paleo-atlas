@@ -1,0 +1,11 @@
+{
+  "authors": "Bohlin, B.",
+  "year": 1926,
+  "title": "Die Familie Giraffidae mit besonderer Berücksichtigung der fossilen Formen aus China",
+  "journal": "Palaeontologia Sinica, Series C",
+  "finding": "중국의 화석 기린과 동물을 집대성한 단행본 논문으로, 호난테리움을 명명하고 스칸시테리움 등을 기재",
+  "species": [
+    "honanotherium",
+    "schansitherium"
+  ]
+}

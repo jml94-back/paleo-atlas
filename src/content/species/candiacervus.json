@@ -1,0 +1,122 @@
+{
+  "id": "candiacervus",
+  "order": 1323,
+  "ko": "칸디아케르부스",
+  "sci": "Candiacervus ropalophorus",
+  "mean": "칸디아(크레타)의 사슴",
+  "era": "qua",
+  "ma": "약 30만~1만 년 전",
+  "age": 0,
+  "grp": "사슴류(사슴과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "그리스 크레타섬",
+  "kid": "크레타섬에 살면서 크기가 여러 가지로 갈라진 섬 사슴이에요. 가장 작은 종은 어깨 높이가 40 cm쯤인 꼬마 사슴이었어요.",
+  "fun": "한 섬에 개만 한 사슴부터 붉은사슴만 한 사슴까지 8가지 모습이 함께 살았어요. 가장 작은 종은 몽둥이 모양의 긴 뿔을 뽐냈어요.",
+  "pro": "플라이스토세 중기 후반~후기 크레타섬의 고유 사슴으로, 섬 왜소화와 적응 방산의 대표 사례다. 가장 작은 C. ropalophorus는 어깨높이 약 40 cm, 몸무게 약 28 kg, 가장 큰 C. major는 약 165 cm였다. van der Geer 외(2014)는 포식자 없는 섬에서 어린 개체 사망률이 높고 일부 왜소 개체가 18살까지 살았음을 보였다. van der Geer(2018)는 뿔 형태를 분석해 여러 종을 구분하고 새 종 세 개를 명명했다.",
+  "debate": "모두 한 속인지, Cervus·Megaloceros 등으로 나눌지 논쟁이 있었고, 가까운 친척이 큰뿔사슴(Megaloceros)·다마사슴(Dama)·Praemegaceros 중 무엇인지도 의견이 갈린다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "vandergeer-2014",
+    "vandergeer-2018b"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "크레타 동굴들에서 수천 점의 뼈와 뿔이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fore": 2,
+      "hind": 2
+    },
+    "note": "뿔과 팔다리뼈가 아주 많아 종마다 몸 크기를 비교할 수 있어요."
+  },
+  "sites": [
+    {
+      "name": "그리스 크레타섬 레팀노 일대",
+      "lon": 24.47,
+      "lat": 35.37
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Kuss",
+      "year": 1975,
+      "note": "Candia(크레타의 옛 이름)+라틴어 cervus(사슴). 기준종 C. cretensis는 Simonelli(1907)가 처음 기재했다."
+    },
+    "type": null,
+    "strata": "크레타섬 플라이스토세 중기 후반~후기 동굴 퇴적층('Mus 구간', 약 30만~1만 년 전).",
+    "traits": [
+      "섬에서 여러 크기의 종으로 갈라졌다.",
+      "작은 종은 다리가 짧아졌다.",
+      "C. ropalophorus는 길고 몽둥이 같은 뿔을 가졌다."
+    ],
+    "numbers": [
+      {
+        "k": "어깨높이(C. ropalophorus)",
+        "v": "약 40 cm",
+        "refs": []
+      },
+      {
+        "k": "몸무게(C. ropalophorus)",
+        "v": "약 28 kg",
+        "refs": []
+      },
+      {
+        "k": "어깨높이(C. major)",
+        "v": "약 165 cm",
+        "refs": []
+      },
+      {
+        "k": "왜소 개체 최대 나이",
+        "v": "18살",
+        "refs": [
+          "vandergeer-2014"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1975,
+        "text": "쿠스가 속을 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 2014,
+        "text": "포식자 없는 섬의 사망률 패턴을 분석했다.",
+        "refs": [
+          "vandergeer-2014"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "뿔 형태로 종을 정리하고 새 종 셋을 명명했다.",
+        "refs": [
+          "vandergeer-2018b"
+        ]
+      }
+    ]
+  }
+}

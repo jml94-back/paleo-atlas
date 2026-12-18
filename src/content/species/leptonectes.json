@@ -1,0 +1,134 @@
+{
+  "id": "leptonectes",
+  "order": 336,
+  "ko": "렙토넥테스",
+  "sci": "Leptonectes tenuirostris",
+  "mean": "가느다란 헤엄꾼",
+  "era": "jur",
+  "ma": "약 2억 500만~1억 8500만 년 전",
+  "age": 195,
+  "grp": "어룡(렙토넥테스류)",
+  "diet": "육식",
+  "size": 4,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "ichthy"
+  ],
+  "loc": "영국, 독일, 벨기에, 스페인",
+  "kid": "주둥이가 가늘고 긴 어룡이에요. 트라이아스기 말부터 쥐라기 초까지 유럽 바다를 헤엄쳤어요.",
+  "fun": "첫 종(테누이로스트리스)은 1822년에 이름이 붙어, 가장 일찍 알려진 어룡 가운데 하나예요. 종명은 '가는 주둥이'라는 뜻이에요.",
+  "pro": "후기 트라이아스기 레티아세에서 전기 쥐라기 플라인스바흐절까지 유럽에 살았던 렙토넥테스과 어룡. 모식종 L. tenuirostris(Conybeare 1822)는 최대 약 4 m이며, 더 작은 L. moorei(McGowan & Milner 1999)와 5~6 m에 이르는 L. solei가 있다. Maisch & Reisdorf(2006)는 스위스 플라인스바흐절 표본을 L. tenuirostris로 보아 이 종의 지층 범위가 매우 길다고 주장했지만, 이 표본은 나중에 하우피옵테릭스로 재분류되었다. Fernández 외(2018)는 스페인 아스투리아스에서 첫 기록을 보고했다.",
+  "debate": "스위스 표본처럼 렙토넥테스로 분류되었다가 다른 속으로 옮겨진 사례가 있어, 이 속의 실제 생존 기간을 두고 논쟁이 있다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [
+      "대멸종 생존"
+    ],
+    "disputed": []
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "mcgowan-1999b",
+    "maisch-2006",
+    "fernandez-2018"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "세 종에 걸쳐 여러 점의 골격이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fin": 2,
+      "tail": 1
+    },
+    "note": "세 종의 머리뼈와 골격이 여러 점 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "영국 도싯 해안",
+      "lon": -2.94,
+      "lat": 50.72
+    },
+    {
+      "name": "스페인 아스투리아스 해안",
+      "lon": -5.4,
+      "lat": 43.55
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "McGowan",
+      "year": 1996,
+      "note": "그리스어 leptos(가는)+nektes(헤엄치는 것). 렙토프테리기우스(Huene 1929)는 동물이명으로 본다."
+    },
+    "type": null,
+    "strata": "유럽 각지의 후기 트라이아스기 레티아세~전기 쥐라기 플라인스바흐절 해성층.",
+    "traits": [
+      "주둥이가 가늘고 길다.",
+      "유럽 여러 나라에서 세 종이 알려져 있다.",
+      "트라이아스기 말 대멸종을 넘어 살아남았다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이(L. tenuirostris)",
+        "v": "최대 약 4 m",
+        "refs": []
+      },
+      {
+        "k": "몸길이(L. moorei)",
+        "v": "약 3 m",
+        "refs": []
+      },
+      {
+        "k": "몸길이(L. solei)",
+        "v": "약 5~6 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1822,
+        "text": "Ichthyosaurus tenuirostris로 처음 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 1996,
+        "text": "새 속 이름 렙토넥테스가 붙었다.",
+        "refs": []
+      },
+      {
+        "year": 1999,
+        "text": "도싯에서 L. moorei가 명명되었다.",
+        "refs": [
+          "mcgowan-1999b"
+        ]
+      },
+      {
+        "year": 2006,
+        "text": "스위스 플라인스바흐절 표본이 보고되었다(뒤에 하우피옵테릭스로 재분류).",
+        "refs": [
+          "maisch-2006"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "스페인에서 첫 기록이 보고되었다.",
+        "refs": [
+          "fernandez-2018"
+        ]
+      }
+    ]
+  }
+}

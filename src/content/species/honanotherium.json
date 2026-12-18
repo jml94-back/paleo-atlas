@@ -1,0 +1,98 @@
+{
+  "id": "honanotherium",
+  "order": 1184,
+  "ko": "호난테리움",
+  "sci": "Honanotherium schlosseri",
+  "mean": "허난(河南)의 짐승",
+  "era": "neo",
+  "ma": "약 1000만~700만 년 전",
+  "age": 8,
+  "grp": "기린류(기린과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "중국 허난성, 이란 마라게",
+  "kid": "지금 기린의 가까운 친척인 옛날 기린이에요. 목은 지금 기린보다 짧았어요.",
+  "fun": "처음 발견된 중국 허난성의 이름을 따 '허난의 짐승'이라고 불려요. 2016년에는 이란 마라게에서 새 종이 나왔어요.",
+  "pro": "마이오세 후기 아시아의 기린과 동물로, 현생 기린처럼 사바나의 낮은 나무를 뜯었을 것으로 보이지만 목이 짧아 다른 높이의 식물을 먹었을 수 있다. Bohlin(1926)이 중국 화석 기린류 모노그래프에서 기준종 H. schlosseri를 명명했다. Solounias & Danowitz(2016)는 이란 마라게의 기린류를 다시 검토해 새 종 H. bernori를 기재했다.",
+  "debate": "현생 기린속(Giraffa)과 얼마나 가까운지, 볼리니아 등 다른 '기린 닮은' 속과의 관계는 아직 정리 중이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "bohlin-1926",
+    "solounias-2016"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "중국과 이란에서 이빨·팔다리뼈 등 몇~십여 점이 알려졌어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "fore": 1,
+      "hind": 1
+    },
+    "note": "이빨과 팔다리뼈가 주로 남아 있어요."
+  },
+  "sites": [
+    {
+      "name": "중국 허난성",
+      "lon": 113.6,
+      "lat": 34.7
+    },
+    {
+      "name": "이란 마라게",
+      "lon": 46.25,
+      "lat": 37.39
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Bohlin",
+      "year": 1926,
+      "note": "Honan(허난, 河南)+그리스어 therion(짐승). 종명은 독일 고생물학자 막스 슐로서를 기렸다."
+    },
+    "type": null,
+    "strata": "중국 허난성·이란 마라게 마이오세 후기 지층.",
+    "traits": [
+      "현생 기린과 닮은 긴 다리를 가졌다.",
+      "목은 현생 기린보다 짧다.",
+      "사바나의 낮은 나무 잎을 뜯어 먹었을 것이다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1926,
+        "text": "볼린이 중국 화석으로 명명했다.",
+        "refs": [
+          "bohlin-1926"
+        ]
+      },
+      {
+        "year": 2016,
+        "text": "이란 마라게에서 새 종 H. bernori가 기재되었다.",
+        "refs": [
+          "solounias-2016"
+        ]
+      }
+    ]
+  }
+}

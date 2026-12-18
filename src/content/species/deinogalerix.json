@@ -1,0 +1,128 @@
+{
+  "id": "deinogalerix",
+  "order": 1178,
+  "ko": "데이노갈레릭스",
+  "sci": "Deinogalerix koenigswaldi",
+  "mean": "무서운 갈레릭스(털고슴도치)",
+  "era": "neo",
+  "ma": "약 1000만~700만 년 전",
+  "age": 8,
+  "grp": "고슴도치류(털고슴도치아과)",
+  "diet": "육식",
+  "size": 0.6,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "이탈리아 풀리아주 가르가노 반도(당시 섬)",
+  "kid": "고양이만큼 컸던 거대한 털고슴도치예요. 가시 대신 털이 나 있었어요.",
+  "fun": "옛날 가르가노가 섬이었을 때, 먹이 경쟁자가 적어서 고슴도치 친척이 이렇게 크게 자랐어요. 머리뼈만 약 21 cm예요.",
+  "pro": "마이오세 후기 이탈리아 가르가노 섬(현재 반도)의 섬 고유 털고슴도치아과(Galericinae) 동물. Freudenthal(1972)이 가르가노 틈 퇴적층 화석으로 속과 D. koenigswaldi를 명명했다. D. koenigswaldi는 머리뼈 약 21 cm, 몸길이 약 60 cm로 섬 거대화의 대표 예다. Villier 외(2013)는 새 표본으로 종을 추가하고 섬 안에서 크기가 다양해진 과정을 논했고, Savorelli 외(2017)는 아브루초 스콘트로네에서 새 종을 보고해 가르가노 밖에도 이 속이 있었음을 보였다.",
+  "debate": "큰 종이 곤충 외에 작은 척추동물을 사냥했는지, 주로 썩은 고기를 먹었는지 의견이 갈린다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "diet"
+    ],
+    "note": "곤충 위주였는지 작은 동물 사냥꾼이었는지 논쟁."
+  },
+  "silhouette": "cat",
+  "papers": [
+    "freudenthal-1972",
+    "villier-2013",
+    "savorelli-2017"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "가르가노 틈 퇴적층에서 7종에 걸쳐 많은 뼈가 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈가 잘 남았고 몸뼈는 흩어져 나와요."
+  },
+  "sites": [
+    {
+      "name": "이탈리아 풀리아주 가르가노 반도",
+      "lon": 15.9,
+      "lat": 41.8
+    },
+    {
+      "name": "이탈리아 아브루초주 스콘트로네",
+      "lon": 14.04,
+      "lat": 41.75
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Freudenthal",
+      "year": 1972,
+      "ref": "freudenthal-1972",
+      "note": "그리스어 deinos(무서운)와 털고슴도치 속 Galerix를 합쳤다. 종명은 고생물학자 쾨니히스발트를 기렸다."
+    },
+    "type": null,
+    "strata": "이탈리아 가르가노 반도의 마이오세 후기 카르스트 틈 퇴적층.",
+    "traits": [
+      "가시 없는 털고슴도치 무리다.",
+      "주둥이가 길고 이빨이 크다.",
+      "섬에서 몸집이 커진 대표적 예다."
+    ],
+    "numbers": [
+      {
+        "k": "머리뼈 길이(D. koenigswaldi)",
+        "v": "약 21 cm",
+        "refs": []
+      },
+      {
+        "k": "몸길이(D. koenigswaldi)",
+        "v": "약 60 cm",
+        "refs": []
+      },
+      {
+        "k": "알려진 종 수",
+        "v": "7종",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1972,
+        "text": "가르가노 화석으로 새 속·새 종이 명명되었다.",
+        "refs": [
+          "freudenthal-1972"
+        ]
+      },
+      {
+        "year": 2013,
+        "text": "새 표본과 새 종이 보고되었다.",
+        "refs": [
+          "villier-2013"
+        ]
+      },
+      {
+        "year": 2017,
+        "text": "스콘트로네에서 새 종이 명명되었다.",
+        "refs": [
+          "savorelli-2017"
+        ]
+      }
+    ]
+  }
+}

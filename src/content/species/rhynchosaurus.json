@@ -1,0 +1,107 @@
+{
+  "id": "rhynchosaurus",
+  "order": 213,
+  "ko": "린코사우루스",
+  "sci": "Rhynchosaurus articeps",
+  "mean": "부리 도마뱀",
+  "era": "tri",
+  "ma": "약 2억 4700만~2억 4200만 년 전",
+  "age": 244,
+  "grp": "린코사우루스류",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur"
+  ],
+  "loc": "영국 잉글랜드(타포리 실트암층)",
+  "kid": "입 끝이 새 부리처럼 굽은 초식 파충류예요. 린코사우루스류라는 무리 전체의 이름이 이 동물에서 나왔어요.",
+  "fun": "1842년 리처드 오언이 이름을 붙였어요. 오언은 나중에 '공룡(Dinosauria)'이라는 말을 만든 바로 그 사람이에요.",
+  "pro": "잉글랜드 중기 트라이아스기 머시아 이암층군 타포리 실트암층의 린코사우루스류로, Owen(1842)이 명명했고 린코사우루스과의 이름 바탕이 되었다. Benton(1990)은 이 속의 종들을 재검토하며 R. spenceri와 R. brodiei를 새로 기재했다. 이후 Hone & Benton(2008)은 R. spenceri를 새 속 포도닉스로 옮겼고, R. brodiei도 랑게로닉스로 분리되어 지금은 모식종 R. articeps만 남았다.",
+  "debate": "한때 이 속에 묶였던 종들이 차례로 다른 속으로 옮겨지면서, 린코사우루스속을 어디까지로 볼지가 계속 바뀌어 왔다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "dicyno",
+  "papers": [
+    "benton-1990",
+    "hone-2008"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "잉글랜드 채석장에서 나온 머리뼈와 뼈대 몇 점이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈가 가장 잘 알려진 부분이에요."
+  },
+  "sites": [
+    {
+      "name": "영국 잉글랜드 슈롭셔",
+      "lon": -2.71,
+      "lat": 52.81
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Owen",
+      "year": 1842,
+      "note": "그리스어 rhynchos(부리)·sauros(도마뱀). 굽은 부리 같은 주둥이에서 따왔다."
+    },
+    "type": null,
+    "strata": "영국 잉글랜드 머시아 이암층군 타포리 실트암층(중기 트라이아스기).",
+    "traits": [
+      "주둥이 끝이 부리처럼 아래로 굽었다.",
+      "위턱에 이빨이 여러 줄 난 넓은 판이 있다.",
+      "몸통이 통통한 네발 초식동물이다."
+    ],
+    "numbers": [
+      {
+        "k": "남은 종",
+        "v": "모식종 R. articeps 1종",
+        "refs": [
+          "hone-2008"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1842,
+        "text": "오언이 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 1990,
+        "text": "벤턴이 속의 종들을 재검토했다.",
+        "refs": [
+          "benton-1990"
+        ]
+      },
+      {
+        "year": 2008,
+        "text": "R. spenceri가 새 속 포도닉스로 옮겨졌다.",
+        "refs": [
+          "hone-2008"
+        ]
+      }
+    ]
+  }
+}
