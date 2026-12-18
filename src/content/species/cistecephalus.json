@@ -1,0 +1,110 @@
+{
+  "id": "cistecephalus",
+  "order": 157,
+  "ko": "키스테케팔루스",
+  "sci": "Cistecephalus microrhinus",
+  "mean": "상자 머리",
+  "era": "per",
+  "ma": "약 2억 5600만 년 전",
+  "age": 256,
+  "grp": "디키노돈류(수궁류)",
+  "diet": "초식",
+  "size": 0.6,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther"
+  ],
+  "loc": "남아프리카공화국 카루 분지, 잠비아",
+  "kid": "두더지처럼 땅을 파고 살았던 작은 포유류 먼 친척이에요. 머리가 납작한 쐐기 모양이고 앞발이 아주 튼튼했어요.",
+  "fun": "이 동물 이름을 딴 'Cistecephalus 화석대'라는 지층 구간이 있을 만큼 흔하게 나와요. 처음엔 Kistecephalus로 적혔다가 1890년에 철자가 고쳐졌어요.",
+  "pro": "페름기 후기 카루 분지의 작은 디키노돈류로 몸길이 최대 약 60 cm. Owen(1876)이 대영박물관 남아프리카 파충류 도록에서 명명했다. Cluver(1978)는 골격을 기재하며 옆으로 향한 어깨 관절, 넓은 손, 짧은 목 등을 근거로 땅굴 생활을 제시했다. Nasterlack 외(2012)는 뼈 조직 등을 분석해 이 동물의 생물학적 특징을 새로 살폈다. 앞을 향한 큰 눈구멍은 양안시 가능성을 시사한다.",
+  "debate": "인도 쿤다람층 표본은 한때 이 속으로 분류됐지만 지금은 별개 속(Sauroscaptor)으로 본다. Broom 등이 세운 여러 종은 대부분 C. microrhinus의 동물이명으로 정리되었다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "dicyno",
+  "papers": [
+    "owen-1876",
+    "cluver-1978",
+    "nasterlack-2012"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "Cistecephalus 화석대에서 가장 흔한 동물 가운데 하나예요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 1,
+      "body": 2,
+      "fore": 2,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈와 앞다리가 잘 알려져 땅굴 생활을 연구할 수 있어요."
+  },
+  "sites": [
+    {
+      "name": "남아프리카공화국 카루 분지",
+      "lon": 24.5,
+      "lat": -32.3
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Owen",
+      "year": 1876,
+      "ref": "owen-1876",
+      "note": "그리스어로 '상자(kiste) 머리(kephale)'. 네모난 머리뼈 때문에 붙은 이름이다."
+    },
+    "type": null,
+    "strata": "남아프리카 카루 분지 Cistecephalus 화석대·Tropidostoma 화석대(페름기 후기).",
+    "traits": [
+      "머리가 납작한 쐐기 모양이다.",
+      "앞다리가 튼튼하고 손이 넓다.",
+      "눈구멍이 앞을 향해 크다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "최대 약 60 cm",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1876,
+        "text": "오언이 남아프리카 화석 파충류 도록에서 명명했다.",
+        "refs": [
+          "owen-1876"
+        ]
+      },
+      {
+        "year": 1978,
+        "text": "골격 연구로 땅굴 생활이 제시되었다.",
+        "refs": [
+          "cluver-1978"
+        ]
+      },
+      {
+        "year": 2012,
+        "text": "생물학적 특징을 새로 분석했다.",
+        "refs": [
+          "nasterlack-2012"
+        ]
+      }
+    ]
+  }
+}

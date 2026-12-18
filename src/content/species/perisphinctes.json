@@ -1,0 +1,95 @@
+{
+  "id": "perisphinctes",
+  "order": 353,
+  "ko": "페리스핑크테스",
+  "sci": "Perisphinctes variocostatus",
+  "mean": "둘레를 단단히 조인 (껍데기)",
+  "era": "jur",
+  "ma": "약 1억 6100만~1억 5500만 년 전",
+  "age": 158,
+  "grp": "암모나이트",
+  "diet": "알 수 없음",
+  "size": 0,
+  "clade": [
+    "anim",
+    "lopho"
+  ],
+  "loc": "영국·프랑스·독일·폴란드·인도·마다가스카르·남미 등 전 세계",
+  "kid": "쥐라기 바다에 살던 갈비 주름이 촘촘한 암모나이트예요. 세계 곳곳에서 나와서 지층 나이를 재는 데 쓰여요.",
+  "fun": "같은 종인데도 암컷으로 보이는 큰 껍데기와 수컷으로 보이는 작은 껍데기가 달라서, 옛날엔 서로 다른 종으로 이름 붙이기도 했어요.",
+  "pro": "Waagen(1869)이 세운 속으로 쥐라기 중·후기(특히 옥스퍼드절)의 대표 표준화석이다. 처음 지정된 기준종은 작은 수컷형(microconch) Ammonites biplex였지만, ICZN 의견 303(1954)으로 큰 암컷형(macroconch) A. variocostatus Buckland, 1836이 기준종이 되었다. Callomon & Wright(2016)는 이 결정의 근거는 틀렸지만 대형 기준종이 속을 더 잘 대표하므로 결과는 유지해야 한다고 보았다. 이 속은 거대한 상과 Perisphinctoidea의 이름 바탕이 되는 무리다.",
+  "debate": "암수 형태(대형·소형 껍데기)를 같은 종으로 묶느냐에 따라 종과 속의 구분이 크게 달라져 분류가 자주 바뀌었다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": null,
+    "size": "소형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "disc",
+  "papers": [
+    "waagen-1869",
+    "callomon-2016"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "전 세계 쥐라기 지층에서 아주 흔해요."
+  },
+  "parts": {
+    "found": {
+      "whole": 2
+    },
+    "note": "껍데기가 흔히 통째로 남고 촘촘한 갈비가 잘 보여요."
+  },
+  "sites": [
+    {
+      "name": "영국 잉글랜드 옥스퍼드셔",
+      "lon": -1.26,
+      "lat": 51.75
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Waagen",
+      "year": 1869,
+      "note": "그리스어 peri(둘레)와 sphinctes(단단히 조이는 것)에서 왔으며 촘촘히 감긴 껍데기를 가리킨다."
+    },
+    "type": null,
+    "strata": "쥐라기 중기~후기, 특히 옥스퍼드절.",
+    "traits": [
+      "갈비가 배꼽 쪽에서 둘이나 셋으로 갈라진다.",
+      "배꼽이 넓게 드러나도록 느슨하게 감긴다.",
+      "암컷형은 크고 수컷형은 작으며 입구에 귀 같은 돌기가 있다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1836,
+        "text": "버클랜드가 Ammonites variocostatus를 기재했다.",
+        "refs": []
+      },
+      {
+        "year": 1869,
+        "text": "바겐이 페리스핑크테스 속을 세웠다.",
+        "refs": [
+          "waagen-1869"
+        ]
+      },
+      {
+        "year": 1954,
+        "text": "ICZN 의견 303으로 기준종이 A. variocostatus로 정해졌다.",
+        "refs": []
+      },
+      {
+        "year": 2016,
+        "text": "기준종 지정의 근거가 재검토되었다.",
+        "refs": [
+          "callomon-2016"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "onchopristis",
+  "order": 564,
+  "ko": "온코프리스티스",
+  "sci": "Onchopristis numida",
+  "mean": "갈고리 톱. 그리스어 onkos(갈고리)·pristis(톱, 톱상어)",
+  "era": "cre",
+  "ma": "약 1억 2500만~9400만 년 전(백악기 전기~후기 세노마니세)",
+  "age": 97,
+  "grp": "연골어류(톱가오리류 스클레로링쿠스류)",
+  "diet": "육식",
+  "size": 4.25,
+  "clade": [
+    "anim",
+    "vert",
+    "chond"
+  ],
+  "loc": "모로코 켐켐층, 이집트 바하리야층, 알제리, 튀니지, 미국 텍사스 우드바인층 등",
+  "kid": "주둥이가 길쭉한 톱처럼 생긴 커다란 가오리 친척이에요. 톱날 하나하나에 갈고리 같은 가시가 달려 있었어요.",
+  "fun": "강에서 같이 살던 스피노사우루스의 먹잇감이었을 것으로 여겨져요. 다큐멘터리에서 8~10 m로 그려진 적이 있지만 실제로는 최대 약 4 m였어요.",
+  "pro": "백악기 전기~세노마니세 북아프리카·북아메리카의 스클레로링쿠스류 '톱가오리'. 다른 스클레로링쿠스류와 달리 주둥이 톱니 이빨 뒤쪽에 작은 갈고리가 있다(O. numida는 1개, O. dunklei는 최대 3개). McNulty & Slaughter(1962)는 텍사스 우드바인층에서 두 번째 종 O. dunklei를 기재했다. Villalobos-Segura 외(2021)는 모로코 켐켐층 골격(IPUW 353500 등)을 연구해 민물과 바닷물을 오간 광염성 종으로 보고, 몸길이 약 2.9~4.3 m, 몸무게 약 70~150 kg으로 추정했다.",
+  "debate": "O. numida와 O. dunklei가 변이가 큰 한 종인지 논쟁이 있다. 이집트 다클라층(마스트리흐트세) 표본을 온코프리스티스로 본 Capasso 외(2024)에 Greenfield(2025)가 반론해 늦게까지 살아남았는지도 논쟁 중이다.",
+  "sizeLabel": "몸길이(최대 추정)",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "물가",
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "shark",
+  "papers": [
+    "villalobos-segura-2021",
+    "mcnulty-1962"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "주둥이 톱니 이빨은 북아프리카에서 수천 개가 나오고, 골격은 드물어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 1,
+      "fin": 0,
+      "tail": 0
+    },
+    "note": "대부분 주둥이 톱니 이빨이고, 주둥이·머리·척추 일부 골격이 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "모로코 켐켐층(타우즈 부근)",
+      "lon": -4.0,
+      "lat": 30.9
+    },
+    {
+      "name": "이집트 바하리야 오아시스",
+      "lon": 28.9,
+      "lat": 28.35
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Haug(종) · Stromer(속)",
+      "year": 1905,
+      "note": "Haug(1905)가 Gigantichthys numidus로 처음 기재했고, Stromer(1917)가 속명 Onchopristis를 세웠다. 그리스어 onkos(갈고리)·pristis(톱)."
+    },
+    "type": null,
+    "strata": "모로코 켐켐층, 이집트 바하리야층(세노마니세) 등 백악기 전기~후기 지층.",
+    "traits": [
+      "주둥이가 연골로 된 긴 톱 모양이다.",
+      "톱니 이빨 뒤쪽에 작은 갈고리가 있다.",
+      "민물과 바닷물을 모두 견딘 광염성 물고기였다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이(IPUW 353500)",
+        "v": "약 2.94~4.25 m",
+        "refs": [
+          "villalobos-segura-2021"
+        ]
+      },
+      {
+        "k": "몸무게",
+        "v": "약 70~150 kg",
+        "refs": [
+          "villalobos-segura-2021"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1905,
+        "text": "Haug가 프랑스 사하라 탐사대 보고서에서 Gigantichthys numidus로 기재했다.",
+        "refs": []
+      },
+      {
+        "year": 1917,
+        "text": "Stromer가 속명 온코프리스티스를 새로 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 1962,
+        "text": "텍사스 우드바인층에서 두 번째 종 O. dunklei가 기재되었다.",
+        "refs": [
+          "mcnulty-1962"
+        ]
+      },
+      {
+        "year": 2021,
+        "text": "켐켐층 골격으로 몸 크기와 광염성 생활을 밝혔다.",
+        "refs": [
+          "villalobos-segura-2021"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "brygmophyseter",
+  "order": 931,
+  "ko": "브리그모피세테르",
+  "sci": "Brygmophyseter shigensis",
+  "mean": "이를 가는 향유고래",
+  "era": "neo",
+  "ma": "약 1600만~1400만 년 전",
+  "age": 15,
+  "grp": "원시 향유고래(마크로랩터형 향유고래)",
+  "diet": "육식",
+  "size": 6.5,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam",
+    "ceta"
+  ],
+  "loc": "일본 나가노현 시가무라(벳쇼층)",
+  "kid": "위아래 턱 모두에 튼튼한 이빨이 있던 옛날 향유고래예요. 다른 고래나 물범 같은 큰 동물을 사냥했을 거예요.",
+  "fun": "오늘날 향유고래는 아래턱에만 이빨이 있지만 이 고래는 위턱에도 법랑질 덮인 이빨이 있었어요. 거의 온전한 골격이 일본에서 나왔어요.",
+  "pro": "마이오세 중기 일본 벳쇼층의 원시 향유고래. Hirota & Barnes(1994)가 거의 완전한 골격으로 Scaldicetus shigensis를 명명했고, Kimura 외(2006)가 Scaldicetus를 여러 종을 모아 둔 쓰레기통 분류군으로 보고 새 속 브리그모피세테르를 세웠다. 같은 해 이탈리아 연구진이 제안한 Naganocetus는 한 달 늦게 나와 동물이명이 되었다. Lambert 외(2014)와 Lambert 외(2017)는 이빨과 턱 구조를 근거로 큰 먹이를 잡는 마크로랩터형 포식자 무리로 보았다.",
+  "debate": "해양 포유류를 사냥했다는 해석은 위 내용물이나 물린 자국 없이 이빨 마모와 형태에서 추론한 것이다. 몸길이 추정도 연구자마다 6~7 m로 다르다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "대형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": [
+      "size"
+    ],
+    "note": "몸길이 추정이 6~7 m로 연구자마다 달라요."
+  },
+  "silhouette": "ichthy",
+  "papers": [
+    "hirota-1994",
+    "kimura-2006",
+    "lambert-2014",
+    "lambert-2017"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "거의 완전한 골격 한 개체가 기준 표본이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fin": 1,
+      "tail": 1
+    },
+    "note": "머리뼈·턱·이빨과 등뼈, 어깨뼈까지 거의 온전히 남았어요."
+  },
+  "sites": [
+    {
+      "name": "일본 나가노현 시가무라",
+      "lon": 138.03,
+      "lat": 36.33
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Kimura, Hasegawa & Barnes",
+      "year": 2006,
+      "ref": "kimura-2006",
+      "note": "그리스어 brygmos(이를 갊)·physeter(향유고래). 종은 Hirota & Barnes(1994)가 Scaldicetus shigensis로 처음 명명했고, 종명은 산지 시가무라를 뜻한다."
+    },
+    "type": "SFM-0001(시가 화석박물관 발굴, 현재 군마현립 자연사박물관 전시), 거의 완전한 골격.",
+    "strata": "일본 나가노현 벳쇼층(마이오세 중기 랑기아절).",
+    "traits": [
+      "위아래 턱 모두에 법랑질 덮인 큰 이빨이 있었다.",
+      "머리 위 오목한 분지에 경뇌유 기관이 있었을 것이다.",
+      "어깨뼈가 두껍다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 6~7 m",
+        "refs": []
+      },
+      {
+        "k": "머리뼈 길이",
+        "v": "약 1.5 m",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1988,
+        "text": "시가무라에서 골격이 발굴되었다.",
+        "refs": []
+      },
+      {
+        "year": 1994,
+        "text": "Scaldicetus shigensis로 명명되었다.",
+        "refs": [
+          "hirota-1994"
+        ]
+      },
+      {
+        "year": 2006,
+        "text": "새 속 브리그모피세테르로 옮겨졌다.",
+        "refs": [
+          "kimura-2006"
+        ]
+      },
+      {
+        "year": 2014,
+        "text": "턱 뼈 돌기 연구로 큰 먹이 사냥꾼이라는 해석이 강화되었다.",
+        "refs": [
+          "lambert-2014"
+        ]
+      }
+    ]
+  }
+}

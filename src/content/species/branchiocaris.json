@@ -1,0 +1,103 @@
+{
+  "id": "branchiocaris",
+  "order": 39,
+  "ko": "브란키오카리스",
+  "sci": "Branchiocaris pretiosa",
+  "mean": "아가미 새우",
+  "era": "cam",
+  "ma": "약 5억 800만 년 전",
+  "age": 508,
+  "grp": "두 껍데기 절지동물(히메노카리나목)",
+  "diet": "육식",
+  "size": 0.09,
+  "clade": [
+    "anim",
+    "ecdy",
+    "pana"
+  ],
+  "loc": "캐나다 브리티시컬럼비아주 버제스 셰일",
+  "kid": "접힌 조개껍데기 같은 등딱지에 몸 앞쪽이 덮인 새우 닮은 동물이에요. 마디가 40개 넘는 긴 몸으로 헤엄쳤어요.",
+  "fun": "처음에는 다른 속(프로토카리스)으로 분류됐다가 50년쯤 뒤에 자기 이름을 따로 얻었어요. 집게 같은 부속지로 먹이를 입으로 날랐어요.",
+  "pro": "Resser(1929)가 Protocaris pretiosa로 기재했고 Briggs(1976)가 새 속 Branchiocaris로 옮겼다. 몸길이 8~9 cm, 두 장짜리 등딱지 뒤로 고리 모양 몸마디가 44개 이상 이어지고 갈라진 꼬리로 끝난다. 짧은 마디 더듬이와 먹이를 입으로 옮기는 집게 부속지가 있다. Aria & Caron(2017)은 큰턱을 근거로 토쿰미아와 함께 히메노카리나목의 원시 큰턱류로 보았다.",
+  "debate": "중국 청장의 B.? yunnanensis 등 여러 종이 정말 이 속에 속하는지 불확실하다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "arthro",
+  "papers": [
+    "briggs-1976",
+    "aria-2017b"
+  ],
+  "specimens": null,
+  "parts": {
+    "found": {
+      "head": 2,
+      "app": 2,
+      "body": 2,
+      "tail": 2
+    },
+    "note": "등딱지 아래 몸마디와 부속지가 함께 남았어요."
+  },
+  "sites": [
+    {
+      "name": "캐나다 브리티시컬럼비아주 버제스 셰일",
+      "lon": -116.47,
+      "lat": 51.43
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Briggs",
+      "year": 1976,
+      "ref": "briggs-1976",
+      "note": "그리스어 branchia(아가미)+caris(새우). 종은 Resser(1929)가 Protocaris pretiosa로 처음 기재했다."
+    },
+    "type": null,
+    "strata": "캐나다 버제스 셰일(캄브리아기 중기 우량세).",
+    "traits": [
+      "몸 앞쪽을 두 장짜리 등딱지가 덮는다.",
+      "고리 모양 몸마디가 44개 이상이다.",
+      "짧은 더듬이와 집게 부속지로 먹이를 다뤘다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 8~9 cm",
+        "refs": []
+      },
+      {
+        "k": "몸마디",
+        "v": "44개 이상",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1929,
+        "text": "Protocaris pretiosa로 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 1976,
+        "text": "새 속 브란키오카리스로 옮겨졌다.",
+        "refs": [
+          "briggs-1976"
+        ]
+      },
+      {
+        "year": 2017,
+        "text": "원시 큰턱류로 배치되었다.",
+        "refs": [
+          "aria-2017b"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "loricatosaurus",
+  "order": 317,
+  "ko": "로리카토사우루스",
+  "sci": "Loricatosaurus priscus",
+  "mean": "갑옷 입은 도마뱀",
+  "era": "jur",
+  "ma": "약 1억 6500만 년 전",
+  "age": 165,
+  "grp": "검룡류",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith",
+    "thyreo"
+  ],
+  "loc": "영국 피터버러(옥스퍼드 점토층), 프랑스 노르망디",
+  "kid": "영국과 프랑스에 살던 검룡이에요. 등과 꼬리에 뼈판과 가시가 있었어요.",
+  "fun": "처음엔 스테고사우루스의 한 종, 그다음엔 렉소비사우루스로 불리다가 2008년에야 자기 이름을 얻었어요. 바다 진흙층에서 나온 공룡이라 몸이 바다로 떠내려간 것으로 보여요.",
+  "pro": "쥐라기 중기 칼로비움절 옥스퍼드 점토층의 검룡류. 1901년 앨프리드 리즈가 플레턴 벽돌 채굴장에서 반쯤 이어진 골격(NHMUK R3167)을 모았고, Nopcsa(1911)가 Stegosaurus priscus로 명명했다. 이후 Lexovisaurus로 옮겨졌으나, Maidment 외(2008)는 Lexovisaurus의 기준 표본이 진단 불가라 보고 새 속 Loricatosaurus를 세웠다. Maidment(2010)는 검룡 화석 기록 전반을 정리하며 이 분류를 따랐다.",
+  "debate": "프랑스 칼바도스의 표본(MHBR 001)을 같은 종으로 볼지, 렉소비사우루스 재료와의 관계를 어떻게 정리할지 의견이 갈린다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "stego",
+  "papers": [
+    "maidment-2008",
+    "maidment-2010"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "영국 골격 1점과 프랑스 표본 등 몇 점이에요."
+  },
+  "parts": {
+    "found": {
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈 없이 몸·다리 뼈와 가시·골판 일부가 남았어요."
+  },
+  "sites": [
+    {
+      "name": "영국 피터버러 플레턴 벽돌 채굴장",
+      "lon": -0.24,
+      "lat": 52.55
+    },
+    {
+      "name": "프랑스 칼바도스 르프렌다르장스",
+      "lon": -0.2,
+      "lat": 49.12
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Maidment, Norman, Barrett & Upchurch",
+      "year": 2008,
+      "ref": "maidment-2008",
+      "note": "라틴어 loricatus(갑옷 입은)+그리스어 sauros. 종명 priscus(옛날의)는 Nopcsa(1911)가 붙였다."
+    },
+    "type": "NHMUK R3167 (영국 런던 자연사박물관), 부분 골격.",
+    "strata": "영국 옥스퍼드 점토층(쥐라기 중기 칼로비움절); 프랑스 표본은 칼로비움절 초기 해성층.",
+    "traits": [
+      "몸에 뼈판과 가시를 함께 지녔다.",
+      "바다 퇴적층(옥스퍼드 점토층)에서 발견됐다.",
+      "영국과 프랑스 양쪽에서 화석이 나온다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1901,
+        "text": "리즈가 플레턴 채굴장에서 골격을 모았다.",
+        "refs": []
+      },
+      {
+        "year": 1911,
+        "text": "놉차가 Stegosaurus priscus로 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 2008,
+        "text": "새 속 로리카토사우루스가 세워졌다.",
+        "refs": [
+          "maidment-2008"
+        ]
+      },
+      {
+        "year": 2010,
+        "text": "검룡 화석 기록 종합 검토에 포함됐다.",
+        "refs": [
+          "maidment-2010"
+        ]
+      }
+    ]
+  }
+}
