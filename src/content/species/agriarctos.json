@@ -1,0 +1,116 @@
+{
+  "id": "agriarctos",
+  "order": 1156,
+  "ko": "아그리아르크토스",
+  "sci": "Agriarctos",
+  "mean": "들곰(그리스어 agrios 야생의 + arktos 곰)",
+  "era": "neo",
+  "ma": "약 1800만~800만 년 전",
+  "age": 10,
+  "grp": "곰과 판다아과(대왕판다 계통)",
+  "diet": "잡식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "헝가리, 불가리아 등 유럽",
+  "kid": "대왕판다의 먼 친척인 옛날 곰이에요. 유럽 숲에서 살았어요.",
+  "fun": "지금 판다는 중국에만 살지만, 판다의 옛 친척은 유럽에 먼저 나타났어요.",
+  "pro": "마이오세 중·후기 유럽의 판다아과(Ailuropodinae) 곰. Kretzoi(1942)가 헝가리 하트반 등의 판노니아층 화석으로 속과 A. gaali·A. vighi를 명명했다. Abella 외(2011)는 스페인 놈브레비야 2 화석을 A. beatrix로 보고했지만 이 종은 이후 별도 속 Kretzoiarctos로 옮겨졌다. Jiangzuo & Spassov(2022)는 불가리아 투롤리아 후기 화석으로 A. nikolovi를 명명하며 판다 계통이 유럽에서 아시아로 퍼졌을 가능성을 논의했다.",
+  "debate": "어떤 종을 아그리아르크토스에 넣을지(예: A. beatrix를 Kretzoiarctos로 분리)와 판다 계통이 어디서 기원했는지는 아직 논쟁 중이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "잡식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "diet"
+    ],
+    "note": "판다 계통이라 식물을 많이 먹었을 수 있지만 대나무 전문가였는지는 확실하지 않다."
+  },
+  "silhouette": "cat",
+  "papers": [
+    "kretzoi-1942",
+    "abella-2011",
+    "jiangzuo-2022b"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "주로 이빨과 턱 조각 몇 점이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 0,
+      "fore": 0,
+      "hind": 0,
+      "tail": 0
+    },
+    "note": "이빨과 턱 조각만 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "헝가리 하트반",
+      "lon": 19.67,
+      "lat": 47.67
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Kretzoi",
+      "year": 1942,
+      "ref": "kretzoi-1942",
+      "note": "그리스어 agrios(야생의)+arktos(곰). 모식종 A. gaali는 헝가리 하트반 산."
+    },
+    "type": null,
+    "strata": "마이오세 중기~후기, 헝가리 판노니아층 등.",
+    "traits": [
+      "대왕판다 계통의 초기 곰이다.",
+      "어금니가 넓어 식물을 갈기 좋았다.",
+      "유럽에서 여러 종이 알려져 있다."
+    ],
+    "numbers": [
+      {
+        "k": "알려진 종",
+        "v": "4종(A. gaali, A. vighi, A. depereti, A. nikolovi)",
+        "refs": [
+          "kretzoi-1942",
+          "jiangzuo-2022b"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1942,
+        "text": "크레초이가 헝가리 화석으로 속을 명명했다.",
+        "refs": [
+          "kretzoi-1942"
+        ]
+      },
+      {
+        "year": 2011,
+        "text": "스페인에서 A. beatrix가 보고됐다(뒤에 다른 속으로 이동).",
+        "refs": [
+          "abella-2011"
+        ]
+      },
+      {
+        "year": 2022,
+        "text": "불가리아에서 A. nikolovi가 명명됐다.",
+        "refs": [
+          "jiangzuo-2022b"
+        ]
+      }
+    ]
+  }
+}

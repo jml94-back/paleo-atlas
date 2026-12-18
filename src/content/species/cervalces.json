@@ -1,0 +1,99 @@
+{
+  "id": "cervalces",
+  "order": 1244,
+  "ko": "케르발케스",
+  "sci": "Cervalces latifrons",
+  "mean": "사슴+말코손바닥사슴",
+  "era": "qua",
+  "ma": "약 260만~1만 년 전",
+  "age": 1,
+  "grp": "사슴류(말코손바닥사슴 무리)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "유럽·아시아(프랑스 세네즈 등), 북아메리카",
+  "kid": "지금의 말코손바닥사슴(무스)과 아주 닮은 옛날 사슴이에요. 뿔이 무스보다 훨씬 옆으로 넓게 퍼졌어요.",
+  "fun": "북아메리카에 살던 케르발케스 스코티는 '수사슴무스(stag-moose)'라는 별명으로 불려요. 무스와 사슴을 섞은 듯한 얼굴이었거든요.",
+  "pro": "플라이오세~플라이스토세 유라시아와 북아메리카의 말코손바닥사슴류로, 얼굴뼈와 뿔 모양으로 현생 Alces와 구별된다. 뿔은 Alces보다 훨씬 넓게 퍼진다. Breda(2001)는 프랑스 세네즈의 C. gallicus 기준 표본을 다시 기재하며 이름과 계통 문제를 다뤘고, Breda(2008)는 유라시아 Cervalces의 고생태와 행동을 종합했다. 유라시아에는 C. carnutorum·C. latifrons, 북아메리카에는 C. scotti가 살았다.",
+  "debate": "Cervalces가 현생 Alces의 조상 무리(측계통군)라서 두 속을 합쳐야 한다는 주장이 있고, C. gallicus를 Libralces로 볼지도 정리되지 않았다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "breda-2001",
+    "breda-2008"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "유럽과 북아메리카 여러 곳에서 뿔과 머리뼈, 뼈대가 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1
+    },
+    "note": "넓게 퍼진 뿔과 머리뼈가 연구의 중심이에요."
+  },
+  "sites": [
+    {
+      "name": "프랑스 오트루아르주 세네즈",
+      "lon": 3.48,
+      "lat": 45.27
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Scott",
+      "year": 1885,
+      "note": "라틴어 cervus(사슴)·alces(말코손바닥사슴). 사슴과 무스의 특징을 함께 가졌다는 뜻이다."
+    },
+    "type": null,
+    "strata": "유라시아·북아메리카 플라이오세 후기~플라이스토세 지층.",
+    "traits": [
+      "현생 무스와 몸 생김새가 비슷하다.",
+      "뿔이 무스보다 옆으로 훨씬 넓게 퍼진다.",
+      "얼굴뼈 모양이 현생 무스와 다르다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1885,
+        "text": "스콧이 속을 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 2001,
+        "text": "세네즈의 C. gallicus 기준 표본을 다시 기재했다.",
+        "refs": [
+          "breda-2001"
+        ]
+      },
+      {
+        "year": 2008,
+        "text": "유라시아 케르발케스의 고생태와 행동을 종합했다.",
+        "refs": [
+          "breda-2008"
+        ]
+      }
+    ]
+  }
+}

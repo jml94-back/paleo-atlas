@@ -1,0 +1,110 @@
+{
+  "id": "nyanzachoerus",
+  "order": 1203,
+  "ko": "니안자코에루스",
+  "sci": "Nyanzachoerus syrticus",
+  "mean": "니안자(빅토리아호 일대)의 돼지",
+  "era": "neo",
+  "ma": "약 800만~350만 년 전",
+  "age": 6,
+  "grp": "멧돼지류(테트라코노돈아과)",
+  "diet": "잡식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "차드·우간다·케냐·에티오피아·남아프리카 등 아프리카",
+  "kid": "아프리카에 살던 커다란 옛날 돼지예요. 수컷은 주둥이에 혹이 있고 광대뼈가 옆으로 넓게 퍼졌어요.",
+  "fun": "초기 인류 조상이 살던 시기와 장소에서 화석이 자주 나와서, 돼지 화석으로 지층 나이를 맞추는 데 쓰이기도 해요.",
+  "pro": "Leakey(1958)가 세운 속으로 기준종은 Leonardi(1952)가 리비아 화석으로 명명한 N. syrticus이다. 오늘날 멧돼지보다 크고, 수컷은 주둥이 혹과 옆으로 벌어진 광대뼈를 가졌다. Pickford(1989)는 우간다 기준 산지에서 N. waylandi 새 표본을 기재했고, Boisserie 외(2014)는 차드 토로스메날라에서 새 종 N. khinzir를 명명했다.",
+  "debate": "니안자코에루스의 여러 종이 노토코에루스로 이어지는 계보에서 어떻게 배열되는지, 일부 종을 같은 종으로 묶을지는 논쟁이 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "잡식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "boisserie-2014",
+    "pickford-1989"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "아프리카 여러 산지에서 머리뼈와 이빨이 많이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1
+    },
+    "note": "머리뼈와 이빨이 잘 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "차드 쥐라브 사막 토로스메날라",
+      "lon": 17.5,
+      "lat": 16.2
+    },
+    {
+      "name": "우간다 앨버트호 열곡 냐부로고",
+      "lon": 30.8,
+      "lat": 1.5
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Leakey",
+      "year": 1958,
+      "note": "기준종은 Leonardi(1952)가 Sus syrticus로 처음 이름 붙인 종이다. 2014년 N. khinzir, 2020년 N. nakaliensis가 추가되었다."
+    },
+    "type": null,
+    "strata": "아프리카 중신세 후기~플라이오세 전기 지층(차드 토로스메날라, 케냐 카나포이 등).",
+    "traits": [
+      "수컷 주둥이 위에 큰 혹이 있다.",
+      "광대뼈가 옆으로 넓게 벌어진다.",
+      "현생 멧돼지보다 몸집이 크다."
+    ],
+    "numbers": [
+      {
+        "k": "알려진 종 수",
+        "v": "10종 안팎",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1958,
+        "text": "니안자코에루스 속이 세워졌다.",
+        "refs": []
+      },
+      {
+        "year": 1989,
+        "text": "우간다 기준 산지에서 N. waylandi 새 표본이 기재되었다.",
+        "refs": [
+          "pickford-1989"
+        ]
+      },
+      {
+        "year": 2014,
+        "text": "차드에서 새 종 N. khinzir가 명명되었다.",
+        "refs": [
+          "boisserie-2014"
+        ]
+      }
+    ]
+  }
+}

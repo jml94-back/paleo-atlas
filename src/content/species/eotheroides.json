@@ -1,0 +1,102 @@
+{
+  "id": "eotheroides",
+  "order": 1012,
+  "ko": "에오테로이데스",
+  "sci": "Eotheroides aegyptiacum",
+  "mean": "새벽의 짐승을 닮은 것",
+  "era": "pal",
+  "ma": "약 4700만~3700만 년 전",
+  "age": 45,
+  "grp": "바다소목(듀공과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "이집트 카이로(모카탐층), 마다가스카르, 인도",
+  "kid": "듀공 무리 중에서도 아주 이른 시기에 살았던 바다소예요. 아프리카와 인도 근처 따뜻한 바다에서 해초를 먹었어요.",
+  "fun": "마다가스카르에서 나온 종 E. lambondrano는 그 섬에서 처음 이름 붙은 신생대 고(古)포유류 화석이에요. '작은 바다소'로도 소개됐어요.",
+  "pro": "중기~후기 에오세 테티스해 연안의 초기 듀공과 바다소. 모식종은 Owen이 1875년 카이로 모카탐층 머리뼈로 Eotherium이라 명명했으나, 이름이 이미 쓰여 1899년 Eotheroides로 바뀌었다. Samonds 외(2009)는 마다가스카르에서 E. lambondrano를 명명했고, Zalmout & Gingerich(2012)는 이집트 와디 알 히탄의 에오세 후기 종들을 정리했다. 같은 시대 프로토시렌보다 뇌가 작았다.",
+  "debate": "여러 종이 이 속에 들어가 있지만, 모두 한 속으로 묶이는 무리인지는 재검토가 필요하다는 의견이 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "whale",
+  "papers": [
+    "samonds-2009",
+    "zalmout-2012"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "이집트·인도·마다가스카르에서 머리뼈와 이빨 등이 여러 점 알려졌어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1
+    },
+    "note": "머리뼈와 이빨이 중심이고 갈비뼈 등도 알려졌어요."
+  },
+  "sites": [
+    {
+      "name": "이집트 카이로 모카탐",
+      "lon": 31.28,
+      "lat": 30.03
+    },
+    {
+      "name": "마다가스카르 마하장가 분지",
+      "lon": 46.32,
+      "lat": -15.72
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Owen",
+      "year": 1875,
+      "note": "처음 이름 Eotherium(새벽의 짐승)이 이미 다른 동물에 쓰여, '에오테리움을 닮은 것'이라는 뜻의 Eotheroides로 바뀌었다."
+    },
+    "type": null,
+    "strata": "이집트 모카탐층(중기 에오세 루테티아절).",
+    "traits": [
+      "초기 듀공과 바다소다.",
+      "같은 시대 프로토시렌보다 뇌 부피가 작다.",
+      "종에 따라 어금니 크기가 다르다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1875,
+        "text": "카이로 머리뼈가 Eotherium aegyptiacum으로 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 2009,
+        "text": "마다가스카르에서 새 종 E. lambondrano가 명명되었다.",
+        "refs": [
+          "samonds-2009"
+        ]
+      },
+      {
+        "year": 2012,
+        "text": "와디 알 히탄의 에오세 후기 종들이 정리되었다.",
+        "refs": [
+          "zalmout-2012"
+        ]
+      }
+    ]
+  }
+}

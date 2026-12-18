@@ -1,0 +1,109 @@
+{
+  "id": "tetraconodon",
+  "order": 1157,
+  "ko": "테트라코노돈",
+  "sci": "Tetraconodon magnum",
+  "mean": "네 개의 원뿔 이빨",
+  "era": "neo",
+  "ma": "약 1600만~530만 년 전",
+  "age": 10,
+  "grp": "멧돼지류(테트라코노돈아과)",
+  "diet": "잡식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "인도·파키스탄·미얀마·태국",
+  "kid": "아시아 남쪽에 살던 옛날 돼지예요. 작은어금니가 아주 크고 두꺼워서 딱딱한 것도 부술 수 있었어요.",
+  "fun": "한때 하마나 코뿔소만큼 컸다고 여겨졌지만, 화석이 더 나오면서 그보다는 작은 '큰 돼지'로 정리됐어요.",
+  "pro": "Falconer(1868)가 인도 시왈리크 화석으로 명명한 테트라코노돈아과 돼지. 작은어금니(특히 P4)가 크게 부풀어 있는 것이 특징이다. Thaung-Htike 외(2005)는 미얀마 화석을 재검토해 가장 작고 원시적인 T. malensis를 명명하고, 이 속이 중신세 중기 Conohyus 무리에서 미얀마에서 갈라져 나왔을 가능성을 제시했다. Thaung-Htike 외(2007)는 미얀마 중신세 후기에서 대형 종을 추가로 기재했다.",
+  "debate": "부푼 작은어금니로 뼈·견과처럼 딱딱한 먹이를 깨 먹었는지, 그 밖의 식성이었는지는 아직 분명하지 않다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "잡식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "thaung-htike-2005",
+    "thaung-htike-2007"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "주로 이빨과 턱뼈 조각이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 1
+    },
+    "note": "이빨과 아래턱 위주로 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "미얀마 중부 이라와디강 유역",
+      "lon": 94.9,
+      "lat": 20.1
+    },
+    {
+      "name": "파키스탄 포트와르 고원(시왈리크)",
+      "lon": 72.3,
+      "lat": 33.1
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Falconer",
+      "year": 1868,
+      "note": "tetra(넷)·konos(원뿔)·odon(이빨). 기준종은 T. magnum이고 T. minor, T. intermedius, T. malensis 등이 있다."
+    },
+    "type": null,
+    "strata": "남아시아 시왈리크층군(파키스탄 독파탄층 등), 미얀마 이라와디층 등 중신세 중기~후기 지층.",
+    "traits": [
+      "넷째 작은어금니가 매우 크게 부풀었다.",
+      "T. magnum이 가장 크고 T. malensis가 가장 작다.",
+      "테트라코노돈아과에 속하는 돼지류."
+    ],
+    "numbers": [
+      {
+        "k": "알려진 종 수",
+        "v": "4종",
+        "refs": [
+          "thaung-htike-2005"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1868,
+        "text": "Falconer의 유고집에서 테트라코노돈이 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 2005,
+        "text": "미얀마에서 새 종 T. malensis가 명명되었다.",
+        "refs": [
+          "thaung-htike-2005"
+        ]
+      },
+      {
+        "year": 2007,
+        "text": "미얀마에서 대형 새 종이 기재되었다.",
+        "refs": [
+          "thaung-htike-2007"
+        ]
+      }
+    ]
+  }
+}

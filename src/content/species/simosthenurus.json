@@ -1,0 +1,113 @@
+{
+  "id": "simosthenurus",
+  "order": 1321,
+  "ko": "시모스테누루스",
+  "sci": "Simosthenurus occidentalis",
+  "mean": "들창코 스테누루스",
+  "era": "qua",
+  "ma": "플라이스토세(약 4만 2천 년 전까지)",
+  "age": 0,
+  "grp": "유대류(캥거루과 스테누루스아과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "서오스트레일리아 매머드 동굴, 남오스트레일리아 빅토리아 화석 동굴, 태즈메이니아 등",
+  "kid": "얼굴이 짧고 머리가 단단한 멸종 캥거루예요. 판다처럼 질긴 식물을 꽉 깨물어 먹었어요.",
+  "fun": "머리뼈가 자이언트판다와 비슷하게 생겨서 '유대류 판다'라는 별명이 붙었어요.",
+  "pro": "종은 Glauert(1910)가 서오스트레일리아 매머드 동굴의 아래턱으로 Sthenurus occidentalis라 기재했고, Tedford(1966)가 Simosthenurus 속을 세웠다. 어른 몸무게는 약 118 kg으로 추정된다. Mitchell(2019)은 빅토리아 화석 동굴의 머리뼈(SAMA P16648)를 유한요소 분석해, 넓은 광대활에 붙은 큰 근육이 어금니로 세게 깨물 때 턱관절을 지켜 주었다고 보았다. Janis 외(2014)는 스테누루스류가 뛰기보다 두 다리로 걸었을 가능성을 제시했다.",
+  "debate": "태즈메이니아에서 약 4만 6천~5만 년 전 화석이 나와, 사람과 기후 중 무엇이 멸종에 더 큰 영향을 주었는지 논쟁이 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "sloth",
+  "papers": [
+    "mitchell-2019",
+    "janis-2014"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "여러 동굴에서 머리뼈와 턱뼈가 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈가 잘 남아 무는 힘을 분석할 수 있었어요."
+  },
+  "sites": [
+    {
+      "name": "서오스트레일리아 매머드 동굴",
+      "lon": 115.03,
+      "lat": -34.06
+    },
+    {
+      "name": "남오스트레일리아 나라쿠트 빅토리아 화석 동굴",
+      "lon": 140.8,
+      "lat": -37.03
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Tedford",
+      "year": 1966,
+      "note": "종은 Glauert(1910)가 Sthenurus occidentalis로 기재했다. occidentalis는 '서쪽의'라는 뜻으로 서오스트레일리아 발견을 가리킨다. 기준 표본은 매머드 동굴에서 나온 어른 개체의 좌우 아래턱이다."
+    },
+    "type": null,
+    "strata": "오스트레일리아 남부·태즈메이니아의 플라이스토세 동굴 퇴적층.",
+    "traits": [
+      "얼굴이 매우 짧고 머리뼈가 튼튼하다.",
+      "광대활이 넓게 벌어져 있다.",
+      "어금니가 크고 단단하다."
+    ],
+    "numbers": [
+      {
+        "k": "어른 몸무게",
+        "v": "약 118 kg",
+        "refs": [
+          "mitchell-2019"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1910,
+        "text": "매머드 동굴의 아래턱이 Sthenurus occidentalis로 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 2014,
+        "text": "두 다리 걷기 가설이 제시되었다.",
+        "refs": [
+          "janis-2014"
+        ]
+      },
+      {
+        "year": 2019,
+        "text": "머리뼈의 무는 힘을 유한요소로 분석했다.",
+        "refs": [
+          "mitchell-2019"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "obdurodon",
+  "order": 1125,
+  "ko": "오브두로돈",
+  "sci": "Obdurodon insignis",
+  "mean": "오래 남는 이빨",
+  "era": "neo",
+  "ma": "올리고세 후기~플라이스토세 초기",
+  "age": 15,
+  "grp": "단공류(오리너구리과)",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "남오스트레일리아 티라리 사막 에타두나층, 퀸즐랜드주 리버슬리",
+  "kid": "이빨이 있는 옛날 오리너구리예요. 지금 오리너구리는 어른이 되면 이빨이 없어지지만, 오브두로돈은 평생 어금니가 있었어요.",
+  "fun": "가장 큰 종 O. tharalkooschild는 몸길이가 1 m쯤으로 지금 오리너구리의 두 배가 넘었고, 거북처럼 단단한 먹이도 깨물었을지 몰라요.",
+  "pro": "Woodburne & Tedford(1975)가 에타두나층의 어금니 하나(SAM P18087)로 명명한 오스트레일리아 최초의 신생대 단공류다. 이름은 어른이 되어도 어금니가 남는 데서 왔다. 리버슬리의 O. dicksoni는 거의 온전한 머리뼈로 알려져 오리너구리 부리의 진화를 보여 준다. Pian 외(2013)는 리버슬리 투 트리스 산지의 어금니로 몸길이 약 1 m의 거대 종 O. tharalkooschild를 명명했다.",
+  "debate": "O. tharalkooschild가 나온 투 트리스 산지의 연대가 마이오세인지 플라이오세인지 확실하지 않다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "amph",
+  "papers": [
+    "woodburne-1975",
+    "pian-2013"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "이빨 몇 개와 O. dicksoni의 머리뼈가 대표 화석이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 0,
+      "hind": 0,
+      "tail": 0
+    },
+    "note": "이빨과 머리뼈가 중심이에요."
+  },
+  "sites": [
+    {
+      "name": "남오스트레일리아 티라리 사막",
+      "lon": 138.5,
+      "lat": -28.5
+    },
+    {
+      "name": "오스트레일리아 퀸즐랜드주 리버슬리",
+      "lon": 138.65,
+      "lat": -19.03
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Woodburne & Tedford",
+      "year": 1975,
+      "ref": "woodburne-1975",
+      "note": "라틴어 obdurare(견디다)·그리스어 odon(이빨). 어른이 되어도 어금니가 남는 데서 왔다. insignis는 '놀라운'."
+    },
+    "type": "SAM P18087 (남오스트레일리아 박물관), 오른쪽 위 어금니.",
+    "strata": "남오스트레일리아 에타두나층(올리고세 후기). 다른 종은 리버슬리 마이오세 지층.",
+    "traits": [
+      "어른도 어금니가 있다.",
+      "숟가락 모양의 넓은 부리가 있다.",
+      "어깨뼈 구조가 오리너구리처럼 헤엄치기에 알맞다."
+    ],
+    "numbers": [
+      {
+        "k": "최대 종 몸길이",
+        "v": "약 1 m",
+        "refs": [
+          "pian-2013"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1971,
+        "text": "에타두나층에서 어금니가 발견되었다.",
+        "refs": []
+      },
+      {
+        "year": 1975,
+        "text": "오스트레일리아 첫 신생대 단공류로 명명되었다.",
+        "refs": [
+          "woodburne-1975"
+        ]
+      },
+      {
+        "year": 2013,
+        "text": "거대 종 O. tharalkooschild가 명명되었다.",
+        "refs": [
+          "pian-2013"
+        ]
+      }
+    ]
+  }
+}

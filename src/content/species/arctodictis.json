@@ -1,0 +1,100 @@
+{
+  "id": "arctodictis",
+  "order": 1103,
+  "ko": "아르크토딕티스",
+  "sci": "Arctodictis munizi",
+  "mean": "곰 같은 육식 동물",
+  "era": "neo",
+  "ma": "마이오세 전기",
+  "age": 17,
+  "grp": "후수류(스파라소돈트목 보르히아이나과)",
+  "diet": "육식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "아르헨티나 파타고니아 산타크루스층 등",
+  "kid": "남아메리카 마이오세의 커다란 육식 유대류 친척이에요. 같은 시대 포식자 가운데 가장 큰 먹이를 사냥했을 거예요.",
+  "fun": "보르히아이나의 가까운 친척이지만 몸이 더 육중하고 달리기는 조금 느렸어요.",
+  "pro": "Mercerat(1891)가 명명한 보르히아이나과 동물로, A. sinclairi(Marshall, 1978)도 이 속에 넣는다. Forasiepi(2009)는 A. sinclairi의 골격을 단행본 분량으로 기재하고 남아메리카 육식 후수류 전체의 계통을 분석했다. Ercoli 외(2014)는 산타크루스층 포식자들을 비교해 A. munizi가 포유류 포식자 가운데 가장 큰 먹이를 노렸다고 보았다. 다방면 사냥꾼으로, 보르히아이나보다는 덜 빠르지만 꽤 잘 달렸을 것이다.",
+  "debate": "아르크토딕티스와 보르히아이나 등 큰 스파라소돈트가 공포새와 어떻게 먹이를 나눴는지는 아직 연구 중이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "cat",
+  "papers": [
+    "forasiepi-2009",
+    "ercoli-2014"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "A. sinclairi의 비교적 온전한 골격 등 몇 점이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 0
+    },
+    "note": "머리뼈와 일부 몸 뼈가 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "아르헨티나 산타크루스주",
+      "lon": -69.0,
+      "lat": -50.0
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Mercerat",
+      "year": 1891,
+      "note": "그리스어 arktos(곰)·iktis(족제비류 육식 동물)를 합친 이름이다."
+    },
+    "type": null,
+    "strata": "아르헨티나 산타크루스층(마이오세 전기) 등.",
+    "traits": [
+      "머리가 크고 몸이 육중하다.",
+      "고기를 자르는 칼날 같은 어금니가 있다.",
+      "다방면 사냥꾼이었다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1891,
+        "text": "메르세라트가 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 2009,
+        "text": "A. sinclairi의 골격이 자세히 기재되었다.",
+        "refs": [
+          "forasiepi-2009"
+        ]
+      },
+      {
+        "year": 2014,
+        "text": "산타크루스층 포식자 무리에서 가장 큰 먹이를 노렸다고 분석되었다.",
+        "refs": [
+          "ercoli-2014"
+        ]
+      }
+    ]
+  }
+}
