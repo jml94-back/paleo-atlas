@@ -1,0 +1,103 @@
+{
+  "id": "galeamopus",
+  "order": 344,
+  "ko": "갈레아모푸스",
+  "sci": "Galeamopus hayi",
+  "mean": "투구가 필요한 자(머리 보호가 필요한)",
+  "era": "jur",
+  "ma": "약 1억 5500만~1억 5000만 년 전",
+  "age": 152,
+  "grp": "용각류(디플로도쿠스류)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "sauropodo"
+  ],
+  "loc": "미국 와이오밍주·콜로라도주",
+  "kid": "디플로도쿠스와 아주 닮은 목 긴 공룡이에요. 오랫동안 디플로도쿠스의 한 종으로 여겨졌어요.",
+  "fun": "이름에 '투구가 필요하다'는 뜻이 들어 있어요. 스위스 박물관에는 두 번째 종 갈레아모푸스 팝스티의 조립 골격이 서 있어요.",
+  "pro": "원래 Diplodocus hayi였던 종을 Tschopp 외(2015)가 표본 단위 계통 분석으로 디플로도쿠스와 다른 새 속 Galeamopus로 옮겼다. 기준종 G. hayi의 기준 표본은 HMNS 175(예전 CM 662)다. Tschopp & Mateus(2017)는 와이오밍 하우-스콧 채석장의 SMA 0011로 G. pabsti를 명명하고, 이 개체가 성적으로 성숙했는데도 척추 봉합이 덜 닫혔음을 보여 봉합 상태가 나이 지표로 믿기 어렵다고 했다.",
+  "debate": "갈레아모푸스를 디플로도쿠스에서 떼어 낸 분류는 표본 단위 분석에 기대므로, 다른 연구자들이 같은 결과를 얻을지는 지켜볼 일이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "sauropod",
+  "papers": [
+    "tschopp-2015",
+    "tschopp-2017"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "두 종에 걸쳐 부분 골격과 머리뼈 몇 점이 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "G. pabsti는 머리뼈가 포함된 비교적 완전한 골격이에요."
+  },
+  "sites": [
+    {
+      "name": "미국 와이오밍주 하우 랜치(하우-스콧 채석장)",
+      "lon": -107.78,
+      "lat": 44.55
+    },
+    {
+      "name": "미국 콜로라도주 가든 파크 펠치 채석장",
+      "lon": -105.2,
+      "lat": 38.55
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Tschopp, Mateus & Benson",
+      "year": 2015,
+      "ref": "tschopp-2015",
+      "note": "원래 Diplodocus hayi로 불리던 종을 새 속으로 옮기며 지은 이름이다."
+    },
+    "type": "HMNS 175 (예전 CM 662; 기준종 G. hayi), 와이오밍주 파우더강 레드포크.",
+    "strata": "미국 모리슨층(쥐라기 후기).",
+    "traits": [
+      "디플로도쿠스와 닮았지만 머리뼈 세부가 다르다.",
+      "목 마지막 척추에서 등 첫 척추로 가며 척추 몸통이 짧아진다.",
+      "목뼈 속이 공기주머니로 많이 비어 있다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 2015,
+        "text": "Diplodocus hayi가 새 속 갈레아모푸스로 옮겨졌다.",
+        "refs": [
+          "tschopp-2015"
+        ]
+      },
+      {
+        "year": 2017,
+        "text": "두 번째 종 G. pabsti가 명명되었다.",
+        "refs": [
+          "tschopp-2017"
+        ]
+      }
+    ]
+  }
+}

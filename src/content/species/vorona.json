@@ -1,0 +1,96 @@
+{
+  "id": "vorona",
+  "order": 693,
+  "ko": "보로나",
+  "sci": "Vorona berivotrensis",
+  "mean": "새",
+  "era": "cre",
+  "ma": "약 7000만 년 전",
+  "age": 70,
+  "grp": "원시 조류(계통 위치 논쟁)",
+  "diet": "알려지지 않음",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero",
+    "avia"
+  ],
+  "loc": "마다가스카르 북서부(마에바라노층)",
+  "kid": "마다가스카르에서 처음 발견된 공룡 시대 새예요. 다리뼈 몇 개로만 알려진 수수께끼 새랍니다.",
+  "fun": "이름 vorona는 마다가스카르 말로 그냥 '새'라는 뜻이에요.",
+  "pro": "백악기 후기 마스트리흐트절 마에바라노층에서 나온 새로, Forster 외(1996)가 마다가스카르 최초의 백악기 새로 명명했다. 다리뼈 일부로만 알려져 정확한 계통 위치를 정하기 어렵다. O'Connor & Forster(2010)는 마에바라노층의 새 화석을 정리해 보로나 외에도 여러 새가 같은 시기 마다가스카르에 살았음을 보였다.",
+  "debate": "화석이 다리뼈뿐이라 반대새에 가까운지, 조류형 새에 가까운지 분석마다 위치가 바뀐다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": null,
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [
+      "깃털"
+    ],
+    "disputed": []
+  },
+  "silhouette": "bird",
+  "papers": [
+    "forster-1996",
+    "oconnor-2010"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "다리뼈 몇 점만 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "hind": 1
+    },
+    "note": "다리뼈 일부만 남았어요."
+  },
+  "sites": [
+    {
+      "name": "마다가스카르 마하장가 분지 베리보트라",
+      "lon": 46.5,
+      "lat": -15.9
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Forster, Chiappe, Krause & Sampson",
+      "year": 1996,
+      "ref": "forster-1996",
+      "note": "말라가시어 vorona(새). 종명은 발견지 베리보트라에서 따왔다."
+    },
+    "type": null,
+    "strata": "마다가스카르 마에바라노층(백악기 후기 마스트리흐트절).",
+    "traits": [
+      "다리뼈로만 알려졌다.",
+      "마다가스카르 최초의 백악기 새다.",
+      "계통 위치가 불확실하다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1996,
+        "text": "마다가스카르 최초의 백악기 새로 명명되었다.",
+        "refs": [
+          "forster-1996"
+        ]
+      },
+      {
+        "year": 2010,
+        "text": "마에바라노층의 새 화석들이 함께 정리되었다.",
+        "refs": [
+          "oconnor-2010"
+        ]
+      }
+    ]
+  }
+}

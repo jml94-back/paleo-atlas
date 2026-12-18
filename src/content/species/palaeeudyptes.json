@@ -1,0 +1,113 @@
+{
+  "id": "palaeeudyptes",
+  "order": 775,
+  "ko": "팔라이에우딥테스",
+  "sci": "Palaeeudyptes klekowskii",
+  "mean": "옛 훌륭한 잠수부",
+  "era": "pal",
+  "ma": "약 3700만~3400만 년 전",
+  "age": 36,
+  "grp": "펭귄류(거대 펭귄)",
+  "diet": "육식",
+  "size": 2,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero",
+    "avia"
+  ],
+  "loc": "남극 시모어섬(라메세타층)",
+  "kid": "'메가 펭귄'이라는 별명이 붙은 남극의 거대 펭귄이에요. 부리부터 발끝까지 2 m나 되었을 거예요.",
+  "fun": "당시 남극은 지금보다 따뜻해서 숲이 있었고, 바다에는 여러 종류의 큰 펭귄이 함께 살았어요.",
+  "pro": "Myrcha 외(1990)가 남극 시모어섬 라메세타층의 뼈로 명명한 에오세 후기 펭귄이다. Acosta Hospitaleche(2014)는 서브메세타층의 거대한 발목뼈(부척골)를 이 종으로 보고 지금까지 알려진 가장 크고 무거운 펭귄 뼈라고 했다. 최대 몸길이 약 2 m, 몸무게 약 116 kg까지 추정된다. Acosta Hospitaleche & Reguero(2014)는 남극 에오세~올리고세 펭귄 가운데 가장 잘 보존된 골격을 이 종으로 기재했다.",
+  "debate": "뼈 하나로 추정한 '역대 최대' 크기는 다른 거대 펭귄과의 비교 방법에 따라 달라질 수 있다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "해양"
+    ],
+    "traits": [
+      "역대 최대급"
+    ],
+    "disputed": [
+      "size"
+    ],
+    "note": "발목뼈 하나로 추정한 크기라 불확실성이 크다."
+  },
+  "silhouette": "bird",
+  "papers": [
+    "acosta-hospitaleche-2014",
+    "acosta-hospitaleche-2014b"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "시모어섬에서 여러 뼈와 부분 골격이 알려져 있어요."
+  },
+  "parts": {
+    "found": {
+      "head": 0,
+      "neck": 1,
+      "body": 1,
+      "wing": 1,
+      "hind": 2,
+      "tail": 0
+    },
+    "note": "발목뼈와 날개뼈가 주로 남았고 부분 골격도 있어요."
+  },
+  "sites": [
+    {
+      "name": "남극 시모어(마람비오)섬",
+      "lon": -56.75,
+      "lat": -64.28
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Myrcha, Tatur & del Valle",
+      "year": 1990,
+      "note": "그리스어 palaios(옛)·eu(좋은)·dyptes(잠수부)."
+    },
+    "type": null,
+    "strata": "남극 시모어섬 라메세타층·서브메세타층(에오세 후기).",
+    "traits": [
+      "지금 황제펭귄보다 훨씬 크고 무거웠다.",
+      "발목뼈(부척골)가 아주 굵다.",
+      "깊이 잠수해 물고기를 잡았다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "최대 약 2 m",
+        "refs": []
+      },
+      {
+        "k": "몸무게",
+        "v": "최대 약 116 kg",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1990,
+        "text": "시모어섬의 뼈로 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 2014,
+        "text": "가장 큰 펭귄 발목뼈와 가장 잘 보존된 골격이 보고되었다.",
+        "refs": [
+          "acosta-hospitaleche-2014",
+          "acosta-hospitaleche-2014b"
+        ]
+      }
+    ]
+  }
+}

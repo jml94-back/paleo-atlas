@@ -1,0 +1,107 @@
+{
+  "id": "sphaerotholus",
+  "order": 687,
+  "ko": "스파에로톨루스",
+  "sci": "Sphaerotholus goodwini",
+  "mean": "공 모양 돔",
+  "era": "cre",
+  "ma": "약 7500만~6600만 년 전",
+  "age": 70,
+  "grp": "후두류(박치기 공룡)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith",
+    "cera"
+  ],
+  "loc": "미국 뉴멕시코주 산후안 분지(커틀랜드층), 미국 몬태나주(헬크리크층)",
+  "kid": "머리 꼭대기가 공처럼 둥글게 솟은 박치기 공룡이에요. 두꺼운 머리뼈 돔만 주로 남아 있어요.",
+  "fun": "머리 돔은 아주 단단해서 몸의 다른 뼈가 다 사라져도 잘 남아요. 그래서 이 공룡도 거의 머리 돔으로만 알려져 있어요.",
+  "pro": "북아메리카 서부의 파키케팔로사우루스아과. Williamson & Carr(2002)가 뉴멕시코 커틀랜드층의 S. goodwini(기준 종)와 S. buchholtzae를 묶어 새 속으로 명명했다. Sullivan(2006)은 몽골의 프레노케팔레와 구별되지 않는다며 동물이명으로 보고 종들을 프레노케팔레로 옮겼다. 반면 Woodruff 외(2021)는 S. buchholtzae의 성장 단계별 돔 변화와 개체 차이를 분석하며 스파에로톨루스 속 안의 종 관계를 정리했다.",
+  "debate": "스파에로톨루스를 독립된 속으로 볼지, 프레노케팔레에 합칠지가 가장 큰 논쟁이다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "pachy",
+  "papers": [
+    "williamson-2002",
+    "sullivan-2006",
+    "woodruff-2021"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "머리 돔 여러 점이 알려졌어요."
+  },
+  "parts": {
+    "found": {
+      "head": 1
+    },
+    "note": "거의 머리 돔과 머리뼈 지붕만 알려졌어요."
+  },
+  "sites": [
+    {
+      "name": "미국 뉴멕시코주 산후안 분지",
+      "lon": -108.1,
+      "lat": 36.3
+    },
+    {
+      "name": "미국 몬태나주 헬크리크층 산지",
+      "lon": -106.5,
+      "lat": 47.5
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Williamson & Carr",
+      "year": 2002,
+      "ref": "williamson-2002",
+      "note": "라틴어 sphaera(공)와 그리스어 tholos(둥근 지붕). 종명은 후두류 연구자 마크 굿윈을 기렸다."
+    },
+    "type": "NMMNH P-27403 (미국 뉴멕시코 자연사과학박물관), 머리뼈 지붕.",
+    "strata": "미국 뉴멕시코주 커틀랜드층(캄파니아절 후기). 다른 종은 몬태나주 헬크리크층 등(마스트리흐트절).",
+    "traits": [
+      "머리 꼭대기가 공처럼 둥글게 부풀었다.",
+      "돔 가장자리에 작은 혹이 줄지어 있다.",
+      "측두창이 돔에 덮여 닫혀 있다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 2002,
+        "text": "뉴멕시코와 몬태나의 돔으로 새 속이 명명되었다.",
+        "refs": [
+          "williamson-2002"
+        ]
+      },
+      {
+        "year": 2006,
+        "text": "프레노케팔레의 동물이명이라는 주장이 나왔다.",
+        "refs": [
+          "sullivan-2006"
+        ]
+      },
+      {
+        "year": 2021,
+        "text": "S. buchholtzae의 성장과 변이가 분석되었다.",
+        "refs": [
+          "woodruff-2021"
+        ]
+      }
+    ]
+  }
+}

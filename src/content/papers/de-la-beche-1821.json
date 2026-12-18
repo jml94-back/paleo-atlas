@@ -1,0 +1,11 @@
+{
+  "authors": "De la Beche, H. T. & Conybeare, W. D.",
+  "year": 1821,
+  "title": "Notice of the discovery of a new fossil animal, forming a link between the Ichthyosaurus and crocodile, together with general remarks on the osteology of the Ichthyosaurus",
+  "journal": "Transactions of the Geological Society of London",
+  "finding": "이크티오사우루스의 뼈를 정리하고, 새로 찾은 뼈로 플레시오사우루스 속을 세움",
+  "species": [
+    "plesiosaurus",
+    "ichthyosaurus"
+  ]
+}

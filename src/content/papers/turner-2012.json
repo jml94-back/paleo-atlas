@@ -1,0 +1,18 @@
+{
+  "authors": "Turner, A. H., Makovicky, P. J. & Norell, M. A.",
+  "year": 2012,
+  "title": "A review of dromaeosaurid systematics and paravian phylogeny",
+  "journal": "Bulletin of the American Museum of Natural History",
+  "finding": "드로마이오사우루스류와 근연 무리의 계통을 크게 정리하고, 진펑옵테릭스 등을 묶어 진펑옵테릭스아과를 세움",
+  "species": [
+    "jinfengopteryx",
+    "adasaurus",
+    "atrociraptor",
+    "achillobator",
+    "graciliraptor",
+    "linheraptor",
+    "pyroraptor",
+    "shanag",
+    "tsaagan"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "eohippus",
+  "order": 750,
+  "ko": "에오히푸스",
+  "sci": "Eohippus angustidens",
+  "mean": "새벽의 말",
+  "era": "pal",
+  "ma": "약 5500만~5000만 년 전",
+  "age": 52,
+  "grp": "기제류(말과)",
+  "diet": "초식",
+  "size": 0.3,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "syn",
+    "ther",
+    "mam"
+  ],
+  "loc": "미국 서부 에오세 초기 지층",
+  "kid": "여우만 한 아주 작은 옛날 말이에요. 앞발에 발가락 4개, 뒷발에 3개가 있었어요.",
+  "fun": "오랫동안 영국에서 이름 붙은 '히라코테리움'과 같은 동물로 여겨졌지만, 2002년 연구로 '새벽의 말'이라는 이름을 되찾았어요.",
+  "pro": "에오세 초기(입레스절) 북아메리카의 초기 말. Cope(1875)가 Orohippus angustidens로, Marsh(1876)가 Eohippus validus로 기재했고 두 이름이 같은 종으로 정리되어 E. angustidens가 되었다. 한동안 히라코테리움의 동의어로 묶였으나 Froehlich(2002)가 초기 말들을 다시 분류하며 에오히푸스를 되살렸다. MacFadden(2005)은 이런 작은 초기 말에서 현생 말에 이르는 변화를 진화의 대표 사례로 정리했다. 어깨높이 약 30 cm.",
+  "debate": "에오히푸스와 히라코테리움을 따로 볼지, 그리고 초기 말들을 몇 속으로 나눌지는 여전히 연구자마다 다르다.",
+  "sizeLabel": "어깨높이",
+  "tags": {
+    "diet": "초식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "deer",
+  "papers": [
+    "froehlich-2002",
+    "macfadden-2005"
+  ],
+  "specimens": {
+    "tier": 4,
+    "note": "에오세 초기 지층에서 이빨과 뼈가 아주 많이 나와요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 1
+    },
+    "note": "골격이 잘 알려졌어요."
+  },
+  "sites": [
+    {
+      "name": "미국 와이오밍주 빅혼 분지(어림)",
+      "lon": -108.2,
+      "lat": 44.4
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Marsh",
+      "year": 1876,
+      "note": "그리스어 ēōs(새벽)·hippos(말). 종명 angustidens(좁은 이빨)는 코프가 1875년 Orohippus angustidens로 붙인 이름에서 왔다."
+    },
+    "type": null,
+    "strata": "북아메리카 에오세 초기(입레스절) 지층.",
+    "traits": [
+      "앞발가락 4개, 뒷발가락 3개 끝에 작은 발굽이 있다.",
+      "송곳니가 비교적 크다.",
+      "어금니가 낮아 부드러운 잎을 먹었다."
+    ],
+    "numbers": [
+      {
+        "k": "어깨높이",
+        "v": "약 30 cm",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1875,
+        "text": "코프가 Orohippus angustidens로 기재했다.",
+        "refs": []
+      },
+      {
+        "year": 1876,
+        "text": "마시가 Eohippus validus로 기재했다.",
+        "refs": []
+      },
+      {
+        "year": 2002,
+        "text": "초기 말 재분류로 에오히푸스 이름이 되살아났다.",
+        "refs": [
+          "froehlich-2002"
+        ]
+      }
+    ]
+  }
+}

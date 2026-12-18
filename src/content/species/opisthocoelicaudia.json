@@ -1,0 +1,117 @@
+{
+  "id": "opisthocoelicaudia",
+  "order": 678,
+  "ko": "오피스토코엘리카우디아",
+  "sci": "Opisthocoelicaudia skarzynskii",
+  "mean": "뒤가 오목한 꼬리",
+  "era": "cre",
+  "ma": "약 7천만 년 전",
+  "age": 70,
+  "grp": "용각류(티타노사우루스류)",
+  "diet": "초식",
+  "size": 12,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "sauropodo"
+  ],
+  "loc": "몽골 남고비 알탄울(네메그트층)",
+  "kid": "머리와 목이 없는 채로 발견된 몽골의 목긴 공룡이에요. 몸 나머지는 거의 다 남아 있었어요.",
+  "fun": "골반과 넙다리뼈에 육식공룡의 이빨 자국이 있어요. 머리와 목은 육식동물이 끌고 갔을지도 몰라요.",
+  "pro": "백악기 후기 네메그트층의 티타노사우루스류로 1965년 폴란드-몽골 탐사대가 찾았고 Borsuk-Białynicka(1977)가 명명했다. 앞쪽 꼬리뼈가 뒤쪽이 오목한(후요형) 독특한 모양이라 이름이 붙었고, 꼬리를 세 번째 다리 삼아 일어섰을 수 있다고 제안됐다. Averianov & Lopatin(2019)은 네메그트층 용각류 다양성을 검토하며 머리뼈만 아는 네메그토사우루스와의 관계를 논의했다.",
+  "debate": "머리뼈만 알려진 네메그토사우루스와 같은 동물일 수 있다는 주장이 있다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "초식",
+    "size": "대형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": [
+      "size"
+    ],
+    "note": "몸무게 추정이 8 t에서 25 t까지 크게 엇갈려요."
+  },
+  "silhouette": "sauropod",
+  "papers": [
+    "borsuk-bialynicka-1977",
+    "averianov-2019"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "머리 없는 거의 완전한 골격 하나가 중심이에요."
+  },
+  "parts": {
+    "found": {
+      "head": 0,
+      "neck": 0,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 2
+    },
+    "note": "머리와 목만 빼고 거의 다 남았어요."
+  },
+  "sites": [
+    {
+      "name": "몽골 남고비 알탄울",
+      "lon": 100.6,
+      "lat": 43.6
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Borsuk-Białynicka",
+      "year": 1977,
+      "ref": "borsuk-bialynicka-1977",
+      "note": "그리스어 opisthe(뒤)+koilos(오목한)+라틴어 cauda(꼬리). 종명은 표본을 손질한 스카르진스키를 기렸다."
+    },
+    "type": "MPC-D 100/404 (몽골 고생물학센터), 머리·목 없는 골격.",
+    "strata": "몽골 네메그트층(백악기 후기 마스트리히트절 무렵).",
+    "traits": [
+      "앞쪽 꼬리뼈가 뒤쪽이 오목하다.",
+      "등뼈 신경가시가 두 갈래다.",
+      "골반이 뒷다리로 일어서기에 알맞다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 11.4~13 m",
+        "refs": []
+      },
+      {
+        "k": "몸무게",
+        "v": "약 8.4~25.4 t(연구마다 다름)",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1965,
+        "text": "폴란드-몽골 탐사대가 골격을 발견했다.",
+        "refs": []
+      },
+      {
+        "year": 1977,
+        "text": "명명되었다.",
+        "refs": [
+          "borsuk-bialynicka-1977"
+        ]
+      },
+      {
+        "year": 2019,
+        "text": "네메그트층 용각류 다양성이 재검토되었다.",
+        "refs": [
+          "averianov-2019"
+        ]
+      }
+    ]
+  }
+}

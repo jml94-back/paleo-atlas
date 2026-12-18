@@ -1,0 +1,106 @@
+{
+  "id": "gilmoreosaurus",
+  "order": 502,
+  "ko": "길모레오사우루스",
+  "sci": "Gilmoreosaurus mongoliensis",
+  "mean": "길모어의 도마뱀",
+  "era": "cre",
+  "ma": "약 9600만~8500만 년 전",
+  "age": 96,
+  "grp": "조각류(하드로사우루스상과)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "ornith"
+  ],
+  "loc": "중국 내몽골 이렌다바수층",
+  "kid": "박트로사우루스와 같은 곳에서 나온 오리주둥이 공룡의 친척이에요. 이 공룡 뼈에서도 종양 흔적이 발견됐어요.",
+  "fun": "처음엔 '만주사우루스'의 한 종으로 이름 붙었다가, 그 속과 다르다는 게 밝혀져 발견자 길모어의 이름을 딴 새 속이 되었어요.",
+  "pro": "Gilmore(1933)가 이렌다바수층 뼈로 Mandschurosaurus mongoliensis를 명명했고, 1979년 브렛-서먼이 새 속 길모레오사우루스로 옮겼다. Prieto-Márquez & Norell(2010)은 골격을 다시 기재해 하드로사우루스과 바깥의 원시 하드로사우루스상과로 보았다. Rothschild 외(2003)는 이 속의 척추뼈에서도 종양을 보고했다.",
+  "debate": "같은 층의 박트로사우루스 뼈와 섞여 있어, 어떤 뼈가 길모레오사우루스 것인지 구분하기 어렵다는 지적이 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "hadro",
+  "papers": [
+    "gilmore-1933b",
+    "prieto-marquez-2010b",
+    "rothschild-2003"
+  ],
+  "specimens": null,
+  "parts": {
+    "found": {
+      "head": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "흩어진 뼈들로 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "중국 내몽골 얼롄하오터 근처 이렌다바수",
+      "lon": 112.0,
+      "lat": 43.6
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Brett-Surman",
+      "year": 1979,
+      "note": "미국 고생물학자 찰스 길모어를 기렸다. 종은 Gilmore(1933)가 Mandschurosaurus mongoliensis로 처음 이름 붙였다."
+    },
+    "type": null,
+    "strata": "중국 내몽골 이렌다바수층(백악기 후기).",
+    "traits": [
+      "하드로사우루스과 바로 바깥의 원시 친척이다.",
+      "박트로사우루스와 같은 층에서 나온다.",
+      "척추뼈에 종양 흔적이 있다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1933,
+        "text": "Mandschurosaurus mongoliensis로 명명되었다.",
+        "refs": [
+          "gilmore-1933b"
+        ]
+      },
+      {
+        "year": 1979,
+        "text": "새 속 길모레오사우루스로 옮겨졌다.",
+        "refs": []
+      },
+      {
+        "year": 2003,
+        "text": "척추뼈에서 종양이 보고되었다.",
+        "refs": [
+          "rothschild-2003"
+        ]
+      },
+      {
+        "year": 2010,
+        "text": "골격이 다시 기재되었다.",
+        "refs": [
+          "prieto-marquez-2010b"
+        ]
+      }
+    ]
+  }
+}

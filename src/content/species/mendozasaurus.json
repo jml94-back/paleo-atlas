@@ -1,0 +1,97 @@
+{
+  "id": "mendozasaurus",
+  "order": 531,
+  "ko": "멘도사사우루스",
+  "sci": "Mendozasaurus neguyelap",
+  "mean": "멘도사의 도마뱀",
+  "era": "cre",
+  "ma": "약 9000만~8500만 년 전",
+  "age": 88,
+  "grp": "용각류(티타노사우루스류)",
+  "diet": "초식",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "sauropodo"
+  ],
+  "loc": "아르헨티나 멘도사주 남부",
+  "kid": "아르헨티나 멘도사주에서 처음 이름 붙은 티타노사우루스예요. 몸에 뼈 갑옷 조각이 있었어요.",
+  "fun": "속명에 발견지 멘도사주의 이름이 그대로 들어 있어요. 한 곳에서 여러 마리분의 뼈가 섞여 나왔어요.",
+  "pro": "멘도사주 남부 백악기 후기 지층에서 나온 티타노사우루스류로 González Riga(2003)가 명명했다. González Riga 외(2018)는 여러 개체분의 뼈를 다시 기재하고, 계통 분석에서 원시 티타노사우루스류 사이의 관계를 정리했다. 등에 박힌 골편도 함께 알려져 있다.",
+  "debate": "멘도사사우루스가 롱콘코사우루스류(거대 티타노사우루스 무리)에 속하는지는 분석마다 결과가 다르다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "초식",
+    "size": null,
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "sauropod",
+  "papers": [
+    "gonzalez-riga-2003",
+    "gonzalez-riga-2018"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "여러 개체분의 뼈가 섞여 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "neck": 1,
+      "body": 1,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "목·등·꼬리뼈와 팔다리뼈, 골편이 알려져 있어요."
+  },
+  "sites": [
+    {
+      "name": "아르헨티나 멘도사주 남부",
+      "lon": -68.8,
+      "lat": -37.0
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "González Riga",
+      "year": 2003,
+      "ref": "gonzalez-riga-2003",
+      "note": "발견지 멘도사주 이름을 땄다."
+    },
+    "type": null,
+    "strata": "아르헨티나 멘도사주 남부 네우켄층군(백악기 후기).",
+    "traits": [
+      "여러 개체분의 뼈가 함께 나왔다.",
+      "등에 골편이 있었다.",
+      "원시 티타노사우루스류 관계를 푸는 데 중요한 종이다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 2003,
+        "text": "멘도사사우루스로 명명되었다.",
+        "refs": [
+          "gonzalez-riga-2003"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "골격 전체가 다시 기재되었다.",
+        "refs": [
+          "gonzalez-riga-2018"
+        ]
+      }
+    ]
+  }
+}

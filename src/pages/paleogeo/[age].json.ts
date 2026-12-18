@@ -24,6 +24,7 @@ export const GET: APIRoute = async ({ props }) => {
     age,
     land: landPath(await load()),
     dots: species.flatMap((d) => {
+      if (!d.sites.length) return []; // 산지 불명인 종은 sites.json 에도 없습니다
       const rec = sites[d.id];
       if (!rec || rec.age !== age || rec.sites.length !== d.sites.length)
         throw new Error(`${d.id}: sites.json 이 종 데이터와 맞지 않습니다. npm run paleogeo 를 돌리세요.`);

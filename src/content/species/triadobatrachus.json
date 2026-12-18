@@ -1,0 +1,112 @@
+{
+  "id": "triadobatrachus",
+  "order": 151,
+  "ko": "트리아도바트라쿠스",
+  "sci": "Triadobatrachus massinoti",
+  "mean": "트라이아스기 개구리",
+  "era": "tri",
+  "ma": "약 2억 5000만 년 전",
+  "age": 250,
+  "grp": "원시 개구리류(살리엔티아)",
+  "diet": "육식",
+  "size": 0.1,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra"
+  ],
+  "loc": "마다가스카르 북부 베치아카 근처",
+  "kid": "가장 오래된 개구리 친척 가운데 하나예요. 아직 짧은 꼬리가 있고 개구리처럼 멀리 뛰지는 못했어요.",
+  "fun": "척추뼈가 적어도 26개예요. 오늘날 개구리는 4~9개뿐이라, 개구리가 진화하며 몸통이 얼마나 짧아졌는지 보여 줘요.",
+  "pro": "트라이아스기 전기 인두아절 마다가스카르 사카메나층의 원시 개구리류. Piveteau(1936)가 Protobatrachus massinoti로 처음 기재했고 Kuhn(1962)이 현재 속명을 세웠다. Rage & Roček(1989)이 다시 기재했고, Ascarrunz 외(2016)는 마이크로CT로 척추와 머리뼈를 재조사해 개구리 무리에서 몸통이 짧아진 과정을 분석했다. 뒷다리로 물을 차며 헤엄쳤을 것으로 보며 점프는 못 했을 것으로 본다.",
+  "debate": "육상 식물과 함께 바다 퇴적층에서 나와 원래 어디서 살았는지, 그리고 이미 뛰는 능력이 있었는지가 논의된다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "물가"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "amph",
+  "papers": [
+    "rage-1989",
+    "ascarrunz-2016"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "표본이 아주 적어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "body": 2,
+      "fore": 1,
+      "hind": 1,
+      "tail": 1
+    },
+    "note": "머리뼈와 몸통이 이어진 채 남았어요."
+  },
+  "sites": [
+    {
+      "name": "마다가스카르 북부 베치아카",
+      "lon": 49.2,
+      "lat": -13.15
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Piveteau(종), Kuhn(속)",
+      "year": 1936,
+      "note": "처음 이름은 Protobatrachus였고 1962년 Kuhn이 '트라이아스기 개구리'라는 뜻의 Triadobatrachus로 바꿨다. 2025년에 옛 이름이 유효하다는 주장도 나왔다."
+    },
+    "type": null,
+    "strata": "마다가스카르 사카메나층군 중부 사카메나층(트라이아스기 전기 인두아절).",
+    "traits": [
+      "척추뼈가 적어도 26개다.",
+      "짧은 꼬리가 남아 있다.",
+      "머리뼈는 얇은 뼈가 격자처럼 짜여 현생 개구리와 닮았다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 10 cm",
+        "refs": []
+      },
+      {
+        "k": "척추뼈 수",
+        "v": "적어도 26개",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1936,
+        "text": "Protobatrachus massinoti로 처음 기재되었다.",
+        "refs": []
+      },
+      {
+        "year": 1962,
+        "text": "Kuhn이 지금의 속명을 세웠다.",
+        "refs": []
+      },
+      {
+        "year": 1989,
+        "text": "다시 기재되었다.",
+        "refs": [
+          "rage-1989"
+        ]
+      },
+      {
+        "year": 2016,
+        "text": "마이크로CT로 재조사되었다.",
+        "refs": [
+          "ascarrunz-2016"
+        ]
+      }
+    ]
+  }
+}

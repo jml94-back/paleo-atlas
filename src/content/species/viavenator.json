@@ -1,0 +1,105 @@
+{
+  "id": "viavenator",
+  "order": 542,
+  "ko": "비아베나토르",
+  "sci": "Viavenator exxoni",
+  "mean": "길의 사냥꾼",
+  "era": "cre",
+  "ma": "약 8600만~8400만 년 전",
+  "age": 85,
+  "grp": "아벨리사우루스과 수각류",
+  "diet": "육식",
+  "size": 5.6,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "arch",
+    "dino",
+    "thero"
+  ],
+  "loc": "아르헨티나 네우켄주(바호 데 라 카르파층)",
+  "kid": "얼굴이 짧고 머리가 단단한 아르헨티나의 육식 공룡이에요. 머리를 재빨리 돌리며 먹이를 쫓았을 거예요.",
+  "fun": "이름 '길의 사냥꾼'은 화석이 도로 근처에서 발견됐기 때문이에요. 종명은 발굴을 지원한 석유 회사에서 따왔어요.",
+  "pro": "네우켄주 바호 데 라 카르파층(산토니아절)의 아벨리사우루스과. Filippi 외(2016)가 뇌머리뼈와 목·몸통 척추로 명명하고, 비대한 척추 구조를 근거로 백악기 말 아벨리사우루스과의 새 무리 푸릴레우사우루스류를 세웠다. Paulina-Carabajal & Filippi(2018)는 CT로 뇌 본과 속귀를 복원해 빠른 머리 움직임과 시선 안정에 기대는 사냥꾼으로 해석했다. 몸길이는 약 5.6 m로 추정된다.",
+  "debate": "푸릴레우사우루스류가 독립된 무리인지, 카르노타우루스아과 안의 한 갈래인지 의견이 갈린다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "중형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "theropod",
+  "papers": [
+    "filippi-2016",
+    "grillo-2017",
+    "paulina-carabajal-2018"
+  ],
+  "specimens": {
+    "tier": 1,
+    "note": "부분 골격 하나예요."
+  },
+  "parts": {
+    "found": {
+      "head": 1,
+      "neck": 1,
+      "body": 1,
+      "tail": 1
+    },
+    "note": "뇌머리뼈와 목·몸통 척추가 중심이에요."
+  },
+  "sites": [
+    {
+      "name": "아르헨티나 네우켄주",
+      "lon": -68.9,
+      "lat": -38.4
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Filippi, Méndez, Juárez Valieri & Garrido",
+      "year": 2016,
+      "ref": "filippi-2016",
+      "note": "라틴어 via(길)와 venator(사냥꾼)."
+    },
+    "type": null,
+    "strata": "아르헨티나 네우켄층군 바호 데 라 카르파층(백악기 후기 산토니아절).",
+    "traits": [
+      "목과 몸통 척추의 돌기가 유난히 크다.",
+      "뇌 모양이 아우카사우루스와 닮았다.",
+      "머리를 빠르게 움직이는 데 알맞은 속귀를 가졌다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 5.6 m",
+        "refs": [
+          "grillo-2017"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 2016,
+        "text": "명명되고 푸릴레우사우루스류가 세워졌다.",
+        "refs": [
+          "filippi-2016"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "뇌 본과 속귀가 CT로 복원되었다.",
+        "refs": [
+          "paulina-carabajal-2018"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "authors": "Figueirido, B. 외",
+  "year": 2011,
+  "title": "Body mass estimation in amphicyonid carnivoran mammals: a multiple regression approach from the skull and skeleton",
+  "journal": "Acta Palaeontologica Polonica",
+  "finding": "머리뼈와 골격 치수로 곰개(암피키온과) 여러 종의 몸무게를 추정하는 회귀식을 만듦",
+  "species": [
+    "amphicyon"
+  ]
+}

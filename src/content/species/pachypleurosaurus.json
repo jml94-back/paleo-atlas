@@ -1,0 +1,104 @@
+{
+  "id": "pachypleurosaurus",
+  "order": 173,
+  "ko": "파키플레우로사우루스",
+  "sci": "Pachypleurosaurus edwardsii",
+  "mean": "두꺼운 갈비뼈 도마뱀",
+  "era": "tri",
+  "ma": "약 2억 4000만 년 전",
+  "age": 240,
+  "grp": "파키플레우로사우루스류(원시 기룡류)",
+  "diet": "육식(물고기)",
+  "size": 0,
+  "clade": [
+    "anim",
+    "vert",
+    "sarc",
+    "tetra",
+    "amn",
+    "saur",
+    "plesio"
+  ],
+  "loc": "스위스·이탈리아 국경 몬테산조르조",
+  "kid": "갈비뼈가 두툼한 작은 바다 파충류예요. 무거운 뼈 덕분에 물속에 쉽게 가라앉아 헤엄쳤어요.",
+  "fun": "이 무리 전체 이름(파키플레우로사우루스류)이 바로 이 동물에서 나왔어요. 몬테산조르조는 유네스코 세계유산이에요.",
+  "pro": "Cornalia(1854)가 롬바르디아 트라이아스기 지층 표본을 Pachypleura edwardsii로 명명했고, 이후 Pachypleurosaurus로 불렸다. Carroll & Gaskill(1985)은 이 동물의 골격을 자세히 기재하며 수장룡 기원 문제와 연결해 논의했다. Sander(1989)는 몬테산조르조의 파키플레우로사우루스류 대량 표본을 정리했다. 굵은 갈비뼈(골경화)는 부력을 줄여 얕은 바다에서 잠수하는 데 쓰였다고 본다.",
+  "debate": "이 종을 독립 속 Pachypleurosaurus로 둘지, 네우스티코사우루스(Neusticosaurus)에 넣을지 의견이 갈려 최근에는 Neusticosaurus edwardsii로 쓰는 연구도 있다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "육식",
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "plesio",
+  "papers": [
+    "cornalia-1854",
+    "carroll-1985",
+    "sander-1989"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "몬테산조르조에서 여러 표본이 나왔어요."
+  },
+  "parts": {
+    "found": {
+      "head": 2,
+      "neck": 2,
+      "body": 2,
+      "fore": 2,
+      "hind": 2,
+      "tail": 2
+    },
+    "note": "관절된 골격이 잘 보존돼요."
+  },
+  "sites": [
+    {
+      "name": "스위스·이탈리아 몬테산조르조",
+      "lon": 8.95,
+      "lat": 45.91
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Cornalia",
+      "year": 1854,
+      "ref": "cornalia-1854",
+      "note": "그리스어 pachys(두꺼운)·pleura(갈비뼈)."
+    },
+    "type": null,
+    "strata": "몬테산조르조 중기 트라이아스기 지층(주로 카시나층 일대).",
+    "traits": [
+      "갈비뼈가 두껍고 단단하다.",
+      "몸이 작고 목이 길다.",
+      "머리가 작고 이빨이 촘촘하다."
+    ],
+    "numbers": [],
+    "history": [
+      {
+        "year": 1854,
+        "text": "Cornalia가 Pachypleura edwardsii로 명명했다.",
+        "refs": [
+          "cornalia-1854"
+        ]
+      },
+      {
+        "year": 1985,
+        "text": "골격이 자세히 재기재되었다.",
+        "refs": [
+          "carroll-1985"
+        ]
+      },
+      {
+        "year": 1989,
+        "text": "몬테산조르조 파키플레우로사우루스류가 정리되었다.",
+        "refs": [
+          "sander-1989"
+        ]
+      }
+    ]
+  }
+}
