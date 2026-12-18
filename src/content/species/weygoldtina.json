@@ -1,0 +1,114 @@
+{
+  "id": "weygoldtina",
+  "order": 179,
+  "ko": "베이골트티나",
+  "sci": "Weygoldtina anglica",
+  "mean": "바이골트(Weygoldt)의 것",
+  "era": "car",
+  "ma": "약 3억 1000만 년 전",
+  "age": 310,
+  "grp": "채찍거미(무편모목)",
+  "diet": "육식",
+  "size": 0.013,
+  "clade": [
+    "anim",
+    "ecdy",
+    "pana",
+    "cheli"
+  ],
+  "loc": "영국 잉글랜드 스태퍼드셔 코슬리(석탄층)",
+  "kid": "석탄기 늪 숲에 살던 채찍거미예요. 가시 돋은 집게 같은 앞다리로 작은 벌레를 붙잡아 먹었어요.",
+  "fun": "오랫동안 '그라에오포누스'라는 이름으로 불렸는데, 2018년에 새 이름 베이골트티나를 얻었어요. 오늘날 채찍거미 가운데 원시적인 무리인 파라카론과 비슷한 앞다리를 가졌어요.",
+  "pro": "영국 석탄층(Middle Coal Measures)의 채찍거미. Pocock(1911)이 Graeophonus anglicus로 명명했다. Dunlop 외(2007)는 이를 재기재해 등판 가운데의 깊은 오목(위 근육 부착)과 가시 달린 포식용 더듬이다리를 확인했고, Garwood 외(2017)는 CT 자료로 화석 채찍거미 계통을 분석했다. Dunlop(2018)이 새 속 베이골트티나를 세워 앙글리카와 북미 메이즌 크리크의 스쿠데리를 옮기고 베이골트티나과를 만들었다.",
+  "debate": "그라에오포누스의 기준 표본은 상태가 나빠 처음엔 잠자리 애벌레로 기재될 정도였기 때문에, 이 이름을 쓸 종들을 새 속으로 옮겨야 했다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "육상"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "arthro",
+  "papers": [
+    "dunlop-2007",
+    "dunlop-2018",
+    "garwood-2017"
+  ],
+  "specimens": {
+    "tier": 2,
+    "note": "앙글리카는 영국 자연사박물관에 약 10점이 있어요."
+  },
+  "parts": {
+    "found": {
+      "body": 2,
+      "fore": 2,
+      "hind": 1
+    },
+    "note": "등판과 가시 달린 더듬이다리가 잘 남았어요."
+  },
+  "sites": [
+    {
+      "name": "영국 잉글랜드 웨스트미들랜즈 코슬리",
+      "lon": -2.09,
+      "lat": 52.55
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Dunlop",
+      "year": 2018,
+      "ref": "dunlop-2018",
+      "note": "채찍거미 연구자 페터 바이골트(Peter Weygoldt)를 기렸다. 종 자체는 Pocock(1911)이 Graeophonus anglicus로 처음 명명했다."
+    },
+    "type": null,
+    "strata": "영국 중부 석탄층(Middle Coal Measures, 석탄기 후기).",
+    "traits": [
+      "등판 앞쪽에 배 모양의 눈 돌기가 있다.",
+      "등판 가운데에 깊은 오목이 있다.",
+      "더듬이다리에 큰 가시가 두 개씩 있다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이(완전한 표본)",
+        "v": "약 11~13 mm",
+        "refs": []
+      },
+      {
+        "k": "영국 자연사박물관 표본 수",
+        "v": "약 10점",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1911,
+        "text": "포콕이 Graeophonus anglicus로 명명했다.",
+        "refs": []
+      },
+      {
+        "year": 2007,
+        "text": "재기재로 채찍거미의 특징이 확인되었다.",
+        "refs": [
+          "dunlop-2007"
+        ]
+      },
+      {
+        "year": 2017,
+        "text": "CT 자료로 화석 채찍거미 계통이 분석되었다.",
+        "refs": [
+          "garwood-2017"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "새 속 베이골트티나로 옮겨졌다.",
+        "refs": [
+          "dunlop-2018"
+        ]
+      }
+    ]
+  }
+}

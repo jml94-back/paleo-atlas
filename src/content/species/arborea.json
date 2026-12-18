@@ -1,0 +1,115 @@
+{
+  "id": "arborea",
+  "order": 11,
+  "ko": "아르보레아",
+  "sci": "Arborea arborea",
+  "mean": "나무(라틴어 arbor) 같은 것",
+  "era": "edi",
+  "ma": "약 5억 5500만 년 전",
+  "age": 555,
+  "grp": "아르보레오모프(에디아카라 잎 모양 생물)",
+  "diet": "기타",
+  "size": 0,
+  "clade": [
+    "anim",
+    "ediacara"
+  ],
+  "loc": "오스트레일리아 남부 플린더스산맥(에디아카라 부층)",
+  "kid": "바다 바닥에 뿌리를 박고 선 커다란 깃털 잎처럼 생긴 생물이에요. 잎 사이로 물이 흘러 지나가게 해 영양분을 얻었을 거예요.",
+  "fun": "처음엔 랑게아의 한 종으로, 나중엔 찰니오디스쿠스의 한 종으로 옮겨 다니다가 다시 독립된 속 '아르보레아'로 돌아왔어요.",
+  "pro": "Glaessner(Glaessner & Daily 1959)가 Rangea arborea로 처음 기재했고 Glaessner & Wade(1966)가 Arborea 속으로 옮겼으나, 오랫동안 Charniodiscus arboreus로 불렸다. Laflamme 외(2018)는 닐페나의 입체 보존 표본을 포함한 84점을 분석해, 1차 가지마다 중심축에 타원형 2차 가지가 붙는 구조가 랑게오모프·에르니에토모프와 다르다고 보고 Arborea arborea를 되살렸다. 2차 가지끼리 떨어져 있어 사이로 물이 흐르며 영양분을 흡수했다고 해석했다. Pérez-Pinedo 외(2022)는 찰니오디스쿠스와 아르보레아가 별개 속임을 다시 확인했다.",
+  "debate": "찰니오디스쿠스와 같은 속인지를 두고 오래 논쟁이 있었고, 지금은 별개 속으로 보는 쪽이 우세하다.",
+  "sizeLabel": "",
+  "tags": {
+    "diet": "기타",
+    "size": null,
+    "habitat": [
+      "해양"
+    ],
+    "traits": [],
+    "disputed": []
+  },
+  "silhouette": "disc",
+  "papers": [
+    "glaessner-1959",
+    "glaessner-1966",
+    "laflamme-2018",
+    "perez-pinedo-2022"
+  ],
+  "specimens": {
+    "tier": 3,
+    "note": "남오스트레일리아 박물관에만 입체 표본을 포함해 84점이 있어요."
+  },
+  "parts": {
+    "found": {
+      "whole": 2
+    },
+    "note": "납작한 자국 화석이 많고, 모래에 입체로 찍힌 표본도 있어요."
+  },
+  "sites": [
+    {
+      "name": "오스트레일리아 남부 닐페나 에디아카라 국립공원",
+      "lon": 138.23,
+      "lat": -31.03
+    },
+    {
+      "name": "오스트레일리아 남부 에디아카라 언덕",
+      "lon": 138.13,
+      "lat": -30.8
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Glaessner (Glaessner & Daily)",
+      "year": 1959,
+      "ref": "glaessner-1959",
+      "note": "처음엔 Rangea arborea로 기재되었고, 1966년 Arborea 속으로 옮겨졌다. 라틴어 arbor(나무)에서 왔다."
+    },
+    "type": "P12891 (남오스트레일리아 박물관)",
+    "strata": "남오스트레일리아 플린더스산맥 윌페나층군 파운드아층군 론슬리 규암층 에디아카라 부층(에디아카라기 후기).",
+    "traits": [
+      "1차 가지마다 중심축에 타원형 2차 가지가 붙는다.",
+      "2차 가지들이 서로 붙지 않아 사이로 물이 흐른다.",
+      "잎이 평평하고 뒤쪽에 받침막이 있었던 것으로 본다."
+    ],
+    "numbers": [
+      {
+        "k": "재기재에 쓰인 표본",
+        "v": "84점",
+        "refs": [
+          "laflamme-2018"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "year": 1959,
+        "text": "Rangea arborea로 처음 기재되었다.",
+        "refs": [
+          "glaessner-1959"
+        ]
+      },
+      {
+        "year": 1966,
+        "text": "Arborea 속으로 옮겨졌다.",
+        "refs": [
+          "glaessner-1966"
+        ]
+      },
+      {
+        "year": 2018,
+        "text": "입체 보존 표본으로 재기재되며 Arborea arborea가 되살아났다.",
+        "refs": [
+          "laflamme-2018"
+        ]
+      },
+      {
+        "year": 2022,
+        "text": "찰니오디스쿠스와 별개 속임이 다시 확인되었다.",
+        "refs": [
+          "perez-pinedo-2022"
+        ]
+      }
+    ]
+  }
+}

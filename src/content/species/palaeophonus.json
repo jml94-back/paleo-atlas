@@ -1,0 +1,106 @@
+{
+  "id": "palaeophonus",
+  "order": 104,
+  "ko": "팔라이오포누스",
+  "sci": "Palaeophonus nuncius",
+  "mean": "옛 살해자",
+  "era": "sil",
+  "ma": "약 4억 3000만~4억 2000만 년 전",
+  "age": 425,
+  "grp": "전갈류",
+  "diet": "육식",
+  "size": 0.08,
+  "clade": [
+    "anim",
+    "ecdy",
+    "pana",
+    "cheli"
+  ],
+  "loc": "스웨덴 고틀란드섬, 영국 스코틀랜드",
+  "kid": "실루리아기에 살던 아주 오래된 전갈이에요. 오늘날 전갈과 달리 다리 끝이 발톱 없이 뾰족했어요.",
+  "fun": "이 전갈은 눈이 없었어요. 1880년대에 발견됐을 때 '가장 오래된 공기 호흡 동물'일지 모른다며 큰 관심을 받았어요.",
+  "pro": "스웨덴 고틀란드 실루리아기 지층에서 나온 전갈. Thorell & Lindström(1885)이 명명했다(명명 연도는 흔히 1884년으로 적는다). 다리가 짧고 끝이 발톱 없이 뾰족해 현생 전갈과 다르며 눈이 없었다. 스코틀랜드의 P. caledonicus(Hunter 1886)도 유효한 종으로 본다. Dunlop & Garwood(2023)는 이 속으로 분류됐던 화석 두 점(P. arctus, P. lightbodyi)을 의심명으로 정리하고, Allopalaeophonus를 팔라이오포누스의 동의어로 보았다.",
+  "debate": "짧고 뾰족한 다리 때문에 물속 생활을 했다는 견해가 있지만, 초기 전갈의 서식지는 여전히 논쟁 중이다.",
+  "sizeLabel": "몸길이",
+  "tags": {
+    "diet": "육식",
+    "size": "소형",
+    "habitat": [
+      "물가"
+    ],
+    "traits": [],
+    "disputed": [
+      "habitat"
+    ],
+    "note": "초기 전갈이 물에서 살았는지 땅에서 살았는지 논쟁이 있다."
+  },
+  "silhouette": "arthro",
+  "papers": [
+    "thorell-1885",
+    "dunlop-2023"
+  ],
+  "specimens": null,
+  "parts": {
+    "found": {
+      "body": 2,
+      "hind": 1,
+      "tail": 2
+    },
+    "note": "몸통과 꼬리가 잘 남았고 다리 끝 모양도 보여요."
+  },
+  "sites": [
+    {
+      "name": "스웨덴 고틀란드섬",
+      "lon": 18.5,
+      "lat": 57.45
+    },
+    {
+      "name": "영국 스코틀랜드",
+      "lon": -3.9,
+      "lat": 55.6
+    }
+  ],
+  "detail": {
+    "named": {
+      "by": "Thorell & Lindström",
+      "year": 1884,
+      "ref": "thorell-1885",
+      "note": "그리스어 palaios(옛)·phonos(살해)에서 왔다. 종명 nuncius는 라틴어로 '전령'이라는 뜻이다."
+    },
+    "type": null,
+    "strata": "스웨덴 고틀란드의 실루리아기 지층.",
+    "traits": [
+      "다리가 짧고 끝이 발톱 없이 뾰족하다.",
+      "눈이 없다.",
+      "스코틀랜드에도 같은 속의 종(P. caledonicus)이 있다."
+    ],
+    "numbers": [
+      {
+        "k": "몸길이",
+        "v": "약 6.4~8.9 cm",
+        "refs": []
+      }
+    ],
+    "history": [
+      {
+        "year": 1884,
+        "text": "고틀란드의 실루리아기 전갈로 명명되었다.",
+        "refs": [
+          "thorell-1885"
+        ]
+      },
+      {
+        "year": 1886,
+        "text": "스코틀랜드 종 P. caledonicus가 명명되었다.",
+        "refs": []
+      },
+      {
+        "year": 2023,
+        "text": "속에 속한 의심스러운 종들이 정리되었다.",
+        "refs": [
+          "dunlop-2023"
+        ]
+      }
+    ]
+  }
+}
