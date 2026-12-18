@@ -1,0 +1,20 @@
+---
+import Silhouette from './Silhouette.astro';
+import { url } from '../lib/util';
+import type { Big } from '../data/browse';
+import { subName, restName } from '../data/browse';
+interface Props { b: Big; n: number; subs: [string, number][]; rest: number }
+const { b, n, subs, rest } = Astro.props;
+---
+<div class="gtile">
+  <a class="gt-h" href={url(`/groups/${b.k}/`)}>
+    <Silhouette kind={b.sil} />
+    <span><b>{b.n}</b> <small>{n}종</small><em>{b.kid}</em></span>
+  </a>
+  {subs.length > 0 && (
+    <div class="gt-subs">
+      {subs.map(([k, c]) => <a href={url(`/groups/${b.k}/#${k}`)}>{subName(k)} <small>{c}</small></a>)}
+      {rest > 0 && <a href={url(`/groups/${b.k}/#etc`)}>{restName(b)} <small>{rest}</small></a>}
+    </div>
+  )}
+</div>

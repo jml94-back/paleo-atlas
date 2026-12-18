@@ -22,7 +22,8 @@ npm run preview  # 빌드 결과 미리보기
 | `src/lib/map.ts` | Natural Earth 해안선으로 빌드 때 세계지도 SVG 계산, 옛 해안선도 같은 도법으로 변환 |
 | `src/data/paleogeo/` | 종별 시점(`age`)의 옛 해안선(`coast-<Ma>.json`)과 복원한 산지 좌표(`sites.json`). `npm run paleogeo`로 생성 |
 | `src/pages/paleogeo/[age].json.ts` | 옛 지도 한 장(해안선 경로+산지 점)을 정적 JSON으로 내보냄. "그 시대 지도"를 켤 때만 받아 옴 |
-| `src/pages/index.astro` | 홈: 시대 띠, 도감(시대별/계통별/전체), 발견 지도, 용어 |
+| `src/pages/index.astro` | 홈: 시대 띠, 도감(무리별/시대별/계통수 둘러보기, 조건을 고르면 `/catalog.json`으로 카드 그림), 발견 지도, 용어 |
+| `src/pages/groups/[k].astro` | 큰 무리 페이지 10개(`src/data/browse.ts`의 BIG). 세부 무리별로 카드 |
 | `src/pages/species/[id].astro` | 항목별 페이지 (`/species/trex/` 등) |
 | `src/pages/papers.astro` | 논문 서재 |
 | `src/scripts/catalog.ts` | 홈의 검색·필터·보기 전환 (브라우저에서 실행되는 유일한 큰 스크립트) |
@@ -36,7 +37,7 @@ npm run preview  # 빌드 결과 미리보기
 1. 근거 논문마다 `src/content/papers/<저자-연도>.json`을 만듭니다.
 2. `src/content/species/<id>.json`을 만들고 `papers`에 논문 키를 적습니다. 기존 파일을 복사해서 고치면 편해요. `tags`(먹이·크기·사는 곳·특징)는 `src/data/tags.ts`의 기준을 따르고, 학계에서 논쟁 중인 묶음은 `disputed`와 `note`에 적습니다.
 3. 깊이 탐구 모드의 `detail`(명명, 기준 표본, 지층, 특징, 숫자, 연구사)을 채웁니다. 숫자와 연구사 항목에는 근거 논문 키(`refs`)를 답니다. 근거 논문이 서재에 없으면 숫자 옆에 출처를 직접 적습니다.
-4. 계통수에 새 가지가 필요하면 `src/data/tree.ts`에 추가하고, 항목의 `clade` 배열 마지막 값을 그 가지 키로 둡니다.
+4. 항목의 `clade` 배열은 `src/data/tree.ts`의 뿌리(anim)부터 가장 깊은 맞는 가지까지의 경로입니다. 공룡·포유류·악어 무리처럼 아래 가지가 있는 무리는 아래 가지까지 내려가야 합니다(예: 티라노사우루스 `[..., "dino", "thero", "tyran"]`). 큰 무리와 세부 무리는 `src/data/browse.ts`가 이 경로로 정합니다. 새 가지가 필요하면 tree.ts에 넣고 browse.ts의 `subs`에도 추가합니다.
 5. `age`(옛 지도 시점, Ma 정수)를 정하고 `npm run paleogeo`로 옛 해안선과 산지 좌표를 받습니다(인터넷 필요, 결과 파일을 함께 커밋).
 6. `npm run build`가 스키마 오류 없이 끝나는지 확인합니다.
 

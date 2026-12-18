@@ -1,0 +1,7 @@
+---
+/** 실루엣 모음. 브라우저에서 그리는 카드가 <use href="#sil-이름">으로 가져다 쓴다 */
+import { SIL } from '../data/silhouettes';
+---
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  {Object.entries(SIL).map(([k, d]) => <symbol id={`sil-${k}`} viewBox="0 0 200 100"><path d={d} fill="currentColor" fill-rule="evenodd" stroke="currentColor" stroke-width="2" stroke-linejoin="round" /></symbol>)}
+</svg>

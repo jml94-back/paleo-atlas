@@ -1,19 +1,18 @@
 ---
-import Silhouette from './Silhouette.astro';
-import { ERA } from '../data/eras';
 import { url } from '../lib/util';
+import { BIG } from '../data/browse';
 import type { Clade } from '../data/tree';
 interface Props { node: Clade; species: any[] }
 const { node, species } = Astro.props;
 const count = species.filter((d) => d.clade.includes(node.k)).length;
-const here = species.filter((d) => d.clade[d.clade.length - 1] === node.k);
+/** 이 가지를 보여 주는 무리 페이지: 세부 무리면 그 자리, 큰 무리의 뿌리면 그 페이지 */
+const asSub = BIG.find((b) => b.subs.includes(node.k));
+const asBig = BIG.find((b) => b.inc.length === 1 && b.inc[0] === node.k);
+const href = asSub ? url(`/groups/${asSub.k}/#${node.k}`) : asBig ? url(`/groups/${asBig.k}/`) : null;
 ---
+{count > 0 && (
 <li>
-  <div class="node"><b>{node.n}</b><small>{node.l}</small>{node.d && <em>{node.d}</em>}<em>· {count}종</em></div>
-  {here.length > 0 && (
-    <div class="leafs">
-      {here.map((d) => <a class="leaf" href={url(`/species/${d.id}/`)} data-id={d.id}><span class="sw" style={`background:${ERA[d.era].c}`}></span><Silhouette kind={d.silhouette} />{d.ko}</a>)}
-    </div>
-  )}
+  <div class="node" data-clade={node.k}>{href ? <a href={href}><b>{node.n}</b></a> : <b>{node.n}</b>}<small>{node.l}</small>{node.d && <em>{node.d}</em>}<em class="cnt">· <span>{count}</span>종</em></div>
   {node.c && <ul>{node.c.map((c) => <Astro.self node={c} species={species} />)}</ul>}
 </li>
+)}

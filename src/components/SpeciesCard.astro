@@ -9,7 +9,7 @@ const { d } = Astro.props;
 const e = ERA[d.era];
 const first = d.kid.split('. ')[0].replace(/\.$/, '') + '.';
 ---
-<a class="card" href={url(`/species/${d.id}/`)} data-id={d.id}>
+<a class="card" href={url(`/species/${d.id}/`)} data-id={d.id} data-era={d.era}>
   <div class="pic" style={`background:${e.c}`}><Silhouette kind={d.silhouette} /></div>
   <div class="tx">
     <h3>{d.ko}</h3>

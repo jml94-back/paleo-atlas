@@ -1,0 +1,78 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import SpeciesCard from '../../components/SpeciesCard.astro';
+import { BIG, bigOf, subOf, subName, restName } from '../../data/browse';
+import { CLADES } from '../../data/tree';
+import { ERAS } from '../../data/eras';
+import { url } from '../../lib/util';
+
+export async function getStaticPaths() {
+  return BIG.map((b) => ({ params: { k: b.k }, props: { b } }));
+}
+const { b } = Astro.props;
+const all = (await getCollection('species')).map((s) => s.data).sort((a, b) => a.order - b.order);
+const mine = all.filter((d) => bigOf(d.clade) === b.k);
+/** 소제목('#…')과 세부 무리를 순서대로. 종이 없는 세부 무리는 뺀다 */
+type Row = { head: string } | { k: string; n: string; l: string; list: typeof mine };
+const rows: Row[] = [];
+for (const s of b.subs) {
+  if (s.startsWith('#')) { rows.push({ head: s.slice(1) }); continue; }
+  const list = mine.filter((d) => subOf(d.clade) === s);
+  if (list.length) rows.push({ k: s, n: subName(s), l: CLADES[s]?.l ?? '', list });
+}
+const etc = mine.filter((d) => !subOf(d.clade));
+if (etc.length) rows.push({ k: 'etc', n: b.subs.length ? restName(b) : b.n, l: '', list: etc });
+/** 바로 뒤에 세부 무리가 없는 소제목은 지운다 */
+const shown = rows.filter((r, i) => !('head' in r) || (rows[i + 1] && !('head' in rows[i + 1])));
+const eras = ERAS.filter((e) => mine.some((d) => d.era === e.k));
+const secs = shown.filter((r): r is Exclude<Row, { head: string }> => !('head' in r));
+---
+<Base title={`${b.n} 도감`} description={`${b.n}(${b.kid}) ${mine.length}종을 세부 무리별로 모았어요. 모든 항목에 근거 논문이 붙어 있어요.`}>
+<section class="band">
+  <div class="wrap">
+    <a class="back" href={url('/#catalog')}>← 도감으로</a>
+    <h1 style="margin:10px 0 4px">{b.n} <small class="muted" style="font-size:.55em">{mine.length}종</small></h1>
+    <p class="lead" style="margin-top:0">{b.kid}</p>
+    <nav class="grp-nav" aria-label="세부 무리">
+      {shown.map((r) => ('head' in r ? <span class="gh">{r.head}</span> : <a href={`#${r.k}`}>{r.n} <small>{r.list.length}</small></a>))}
+    </nav>
+    {eras.length > 1 && (
+      <div class="grp-era" role="group" aria-label="시대로 거르기">
+        <span class="tgn">시대</span>
+        <button type="button" data-era="" aria-pressed="true">전체</button>
+        {eras.map((e) => <button type="button" data-era={e.k} aria-pressed="false"><i style={`background:${e.c}`}></i>{e.n} <small>{mine.filter((d) => d.era === e.k).length}</small></button>)}
+      </div>
+    )}
+    {shown.map((r) => ('head' in r
+      ? <h2 class="grp-head">{r.head}</h2>
+      : <section class="grp-sec" id={r.k} data-sec>
+          <div class="era-h" style="border-color:var(--acc)"><h3>{r.n}</h3>{r.l && <span class="muted"><i class="sci">{r.l}</i></span>}<span class="muted">· {r.list.length}종</span></div>
+          {CLADES[r.k]?.d && <p class="muted" style="margin:-6px 0 12px">{CLADES[r.k].d}</p>}
+          <div class="grid">{r.list.map((d) => <SpeciesCard d={d} />)}</div>
+        </section>))}
+    <p class="note">세부 무리는 여러 연구의 합의를 단순화한 계통수 가지입니다. 학계에서 위치가 갈리는 무리는 설명에 "논쟁"이라고 적었어요. 한 종이 어느 가지에 드는지는 각 종 페이지의 "계통 위치"에서 볼 수 있어요.</p>
+    <nav class="grp-other" aria-label="다른 무리">{BIG.filter((x) => x.k !== b.k).map((x) => <a href={url(`/groups/${x.k}/`)}>{x.n}</a>)}</nav>
+  </div>
+</section>
+<script>
+  const bar = document.querySelector('.grp-era');
+  bar?.addEventListener('click', (ev) => {
+    const btn = (ev.target as HTMLElement).closest<HTMLButtonElement>('button');
+    if (!btn) return;
+    const era = btn.dataset.era!;
+    bar.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === btn)));
+    document.querySelectorAll<HTMLElement>('.card[data-era]').forEach((c) => (c.hidden = !!era && c.dataset.era !== era));
+    document.querySelectorAll<HTMLElement>('[data-sec]').forEach((s) => (s.hidden = !s.querySelector('.card:not([hidden])')));
+    document.querySelectorAll<HTMLElement>('.grp-head').forEach((h) => {
+      let n = h.nextElementSibling as HTMLElement | null, any = false;
+      while (n && n.matches('[data-sec]')) { any ||= !n.hidden; n = n.nextElementSibling as HTMLElement | null; }
+      h.hidden = !any;
+    });
+    document.querySelectorAll<HTMLElement>('.grp-nav a').forEach((a) => {
+      const s = document.getElementById(a.getAttribute('href')!.slice(1));
+      a.hidden = !!s?.hidden;
+    });
+  });
+</script>
+</Base>
