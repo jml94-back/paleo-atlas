@@ -4,10 +4,10 @@
  */
 type Tag = [string, string, number];
 type Item = {
-  id: string; ko: string; sci: string; era: string; grp: string; sil: string; big: string; sub: string; c: string[];
+  id: string; ko: string; sci: string; era: string; grp: string; sil: string; art: number; big: string; sub: string; c: string[];
   kid: string; ma: string; loc: string; size: string; tier: number; np: number; tags: Tag[]; note: string; t: string;
 };
-type Ctx = { src: string; sp: string; eras: Record<string, [string, string]>; bigs: [string, string, [string, string][], string][]; tier: string[] };
+type Ctx = { src: string; sp: string; art: string; eras: Record<string, [string, string]>; bigs: [string, string, [string, string][], string][]; tier: string[] };
 
 const PAGE = 60;
 
@@ -44,7 +44,7 @@ export function initCatalog() {
     const [en, ec] = ctx.eras[d.era];
     const tt = d.tags.map(([, v, dis]) => `<span class="${dis ? 'tt dis' : 'tt'}"${dis ? ` title="${esc(d.note)}"` : ''}>#${esc(v)}${dis ? '?' : ''}</span>`).join('');
     return `<a class="card" href="${ctx.sp}${d.id}/" data-id="${d.id}">
-      <div class="pic" style="background:${ec}"><svg viewBox="0 0 200 100" aria-hidden="true"><use href="#sil-${d.sil}"></use></svg></div>
+      <div class="pic" style="background:${ec}">${d.art ? `<img src="${ctx.art}${d.id}.svg" alt="" loading="lazy" decoding="async" width="200" height="100">` : `<svg viewBox="0 0 200 100" aria-hidden="true"><use href="#sil-${d.sil}"></use></svg>`}</div>
       <div class="tx"><h3>${esc(d.ko)}</h3><div class="sub"><i class="sci">${esc(d.sci)}</i></div>
         <p class="kidonly">${esc(d.kid)}</p><p class="proonly">${esc(d.ma)} · ${esc(d.loc)}</p>
         <div class="tags"><span class="tag">${en}</span><span class="tag">${esc(d.grp)}</span>${d.size ? `<span class="tag">${esc(d.size)}</span>` : ''}${d.tier ? `<span class="tag">표본 ${ctx.tier[d.tier]}</span>` : ''}<span class="tag proonly">논문 ${d.np}편</span></div>

@@ -1,5 +1,8 @@
 ---
 import Silhouette from './Silhouette.astro';
+import { artFor, artSvg } from '../lib/species-art';
+/** 공룡 무리는 그림 엔진의 티라노사우루스로 */
+const DINO = ['anim', 'vert', 'sarc', 'tetra', 'amn', 'saur', 'arch', 'dino', 'thero', 'tyran'];
 import { url } from '../lib/util';
 import type { Big } from '../data/browse';
 import { subName, restName } from '../data/browse';
@@ -8,7 +11,7 @@ const { b, n, subs, rest } = Astro.props;
 ---
 <div class="gtile">
   <a class="gt-h" href={url(`/groups/${b.k}/`)}>
-    <Silhouette kind={b.sil} />
+    {b.k === 'dino' ? <Fragment set:html={artSvg(artFor({ id: 'trex', clade: DINO, size: 12.3 })!)} /> : <Silhouette kind={b.sil} />}
     <span><b>{b.n}</b> <small>{n}종</small><em>{b.kid}</em></span>
   </a>
   {subs.length > 0 && (

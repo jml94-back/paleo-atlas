@@ -149,7 +149,7 @@ const events = species.filter((d) => !d.clade.length);
 </section>
 
 <script type="application/json" id="cat-ctx" set:html={JSON.stringify({
-  src: url('/catalog.json'), sp: url('/species/'),
+  src: url('/catalog.json'), sp: url('/species/'), art: url('/art/'),
   eras: Object.fromEntries(ERAS.map((e) => [e.k, [e.n, e.c]])),
   bigs: BIG.map((b) => [b.k, b.n, b.subs.filter((s) => !s.startsWith('#')).map((s) => [s, subName(s)]), restName(b)]),
   tier: TIER,
