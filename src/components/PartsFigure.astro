@@ -1,9 +1,13 @@
 ---
 import { SIL, REG, PART_LABEL } from '../data/silhouettes';
-interface Props { id: string; kind: string; parts: { found: Record<string, number>; note: string } }
-const { id, kind, parts } = Astro.props;
+import type { Art } from '../lib/dino-art';
+interface Props { id: string; kind: string; parts: { found: Record<string, number>; note: string }; art?: Art | null }
+const { id, kind, parts, art } = Astro.props;
 const R = REG[kind] ?? {};
-const keys = Object.keys(parts.found).filter((k) => R[k]);
+// 공룡 그림은 부위별 모양을 따로 가지고 있어 그 모양을 그대로 칠한다. 앞다리·목·돛 정보가 없으면 몸통 것을 따른다
+const AP = art?.parts ?? {};
+const lvl = (k: string) => parts.found[k] ?? (k === 'fore' || k === 'neck' || k === 'sail' ? parts.found.body : undefined);
+const keys = art ? Object.keys(parts.found).filter((k) => AP[k] || (k === 'sail' && AP.sail)) : Object.keys(parts.found).filter((k) => R[k]);
 const order = [...keys].sort((a, b) => parts.found[a] - parts.found[b]).filter((k) => parts.found[k] > 0);
 const col = (l: number) => (l > 1 ? 'var(--acc)' : '#f2a08c');
 const label = (k: string) => PART_LABEL[k.replace(/2$/, '')];
@@ -15,9 +19,10 @@ const STATE = ['없음', '일부', '발견'];
   <h4>어느 부위가 발견됐을까?</h4>
   <div class="parts">
     <svg viewBox="-6 0 212 100" role="img" aria-label="발견된 몸 부위 그림">
+      {art ? Object.keys(AP).map((k) => { const l = lvl(k); return l ? <path d={AP[k]} fill={col(l)} stroke={col(l)} stroke-width="1" stroke-linejoin="round" /> : <path d={AP[k]} fill="var(--line)" stroke="var(--soft)" stroke-width="1" stroke-dasharray="3 2" stroke-linejoin="round" />; }) : <>
       <defs>{keys.map((k) => { const [x, y, w, h] = R[k]; return <clipPath id={`c-${id}-${k}`}><rect x={x} y={y} width={w} height={h} /></clipPath>; })}</defs>
       <path d={SIL[kind]} fill="var(--line)" fill-rule="evenodd" stroke="var(--soft)" stroke-width="1.5" stroke-dasharray="4 3" stroke-linejoin="round" />
-      {order.map((k) => <g clip-path={`url(#c-${id}-${k})`}><path d={SIL[kind]} fill={col(parts.found[k])} fill-rule="evenodd" stroke={col(parts.found[k])} stroke-width="2" stroke-linejoin="round" /></g>)}
+      {order.map((k) => <g clip-path={`url(#c-${id}-${k})`}><path d={SIL[kind]} fill={col(parts.found[k])} fill-rule="evenodd" stroke={col(parts.found[k])} stroke-width="2" stroke-linejoin="round" /></g>)}</>}
     </svg>
     <div>
       <div class="pcs">{chips.map((k) => <span class={`pc l${parts.found[k]}`}>{label(k)} · {STATE[parts.found[k]]}</span>)}</div>

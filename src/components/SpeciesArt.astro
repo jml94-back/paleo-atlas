@@ -1,0 +1,10 @@
+---
+/** 종 그림: 공룡은 그림 엔진으로, 나머지는 기존 실루엣 */
+import Silhouette from './Silhouette.astro';
+import { artFor, artSvg } from '../lib/species-art';
+import { url } from '../lib/util';
+interface Props { d: { id: string; clade: string[]; size: number; silhouette: string }; inline?: boolean }
+const { d, inline } = Astro.props;
+const a = artFor(d);
+---
+{a ? (inline ? <Fragment set:html={artSvg(a)} /> : <img src={url(`/art/${d.id}.svg`)} alt="" loading="lazy" decoding="async" width="200" height="100" />) : <Silhouette kind={d.silhouette} />}

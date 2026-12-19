@@ -1,5 +1,5 @@
 ---
-import Silhouette from './Silhouette.astro';
+import SpeciesArt from './SpeciesArt.astro';
 import { ERA } from '../data/eras';
 import { TIER } from '../data/specimens';
 import { fmtSize, url } from '../lib/util';
@@ -10,7 +10,7 @@ const e = ERA[d.era];
 const first = d.kid.split('. ')[0].replace(/\.$/, '') + '.';
 ---
 <a class="card" href={url(`/species/${d.id}/`)} data-id={d.id} data-era={d.era}>
-  <div class="pic" style={`background:${e.c}`}><Silhouette kind={d.silhouette} /></div>
+  <div class="pic" style={`background:${e.c}`}><SpeciesArt d={d} /></div>
   <div class="tx">
     <h3>{d.ko}</h3>
     <div class="sub"><i class="sci">{d.sci}</i></div>

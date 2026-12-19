@@ -1,8 +1,9 @@
 ---
 import { getCollection, getEntries } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import Silhouette from '../../components/Silhouette.astro';
+import SpeciesArt from '../../components/SpeciesArt.astro';
 import PartsFigure from '../../components/PartsFigure.astro';
+import { artFor } from '../../lib/species-art';
 import WorldMap from '../../components/WorldMap.astro';
 import { ERAS, ERA } from '../../data/eras';
 import { CLADES } from '../../data/tree';
@@ -48,7 +49,7 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
         <h1 style="margin:10px 0 6px">{d.ko}</h1>
         <div><i class="sci">{d.sci}</i> · 이름 뜻: {d.mean}</div>
       </div>
-      <Silhouette kind={d.silhouette} />
+      <SpeciesArt d={d} inline />
     </div>
   </div>
   <div class="sp-body">
@@ -75,7 +76,7 @@ const maxSize = Math.max(...sizeRows.map((r) => r[1]));
       </section>
     )}
 
-    {d.parts && <PartsFigure id={d.id} kind={d.silhouette} parts={d.parts} />}
+    {d.parts && <PartsFigure id={d.id} kind={d.silhouette} parts={d.parts} art={artFor(d)} />}
 
     {d.sites.length > 0 && (
       <section>
